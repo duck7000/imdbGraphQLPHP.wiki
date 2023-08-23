@@ -1,4 +1,4 @@
-This will list all Person class methods, descriptions and what they return
+Here is a list of all methods, with descriptions and what data they return
 
 # Person class
 
