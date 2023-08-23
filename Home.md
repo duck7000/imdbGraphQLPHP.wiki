@@ -125,7 +125,7 @@ Here is a list of all methods, with descriptions and what they output
 * Returns array() with each index a crazy credit
 
 ### episode()
-* This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown)
+* This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown) There seems to be a limit on max episodes per season of 250! This may also be true for year based tv series!
 * @param $yearbased gives the user control over output in seasons or years, default is seasonbased
 * Returns  array episodes (array[0..n] of array(
 * imdb: string
