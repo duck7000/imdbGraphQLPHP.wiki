@@ -3,210 +3,210 @@ Welcome to the imdbphp6 wiki!
 Here is a list of all methods, with descriptions and what they output
 
 ### movietype()
-This method gets movietype as displayed on title page. If not present Movie is returned so this is allways set.
-Possible return values: TV Series, Movie, TV Episode, TV Special, TV Movie, TV Mini  Series, Video Game, TV Short, Video
+* This method gets movietype as displayed on title page. If not present Movie is returned so this is allways set.
+* Possible return values: TV Series, Movie, TV Episode, TV Special, TV Movie, TV Mini  Series, Video Game, TV Short, Video
 
 ### title()
-This method gets title as displayed on title page.
-Returns string title
+* This method gets title as displayed on title page.
+* Returns string title
 
 ### year()
-This method gets release year as displayed on title page.
-Returns int year or empty string
+* This method gets release year as displayed on title page.
+* Returns int year or empty string
 
 ### endyear()
-This method gets release end year as displayed on title page. Usually this is only the case for tv series.
-Returns int | null
+* This method gets release end year as displayed on title page. Usually this is only the case for tv series.
+* Returns int | null
 
 ### runtime()
-This method gets all runtimes as displayed on title/technical page.
-Returns array of array (time: int, country: string|null, annotations: array())
+* This method gets all runtimes as displayed on title/technical page.
+* Returns array of array (time: int, country: string|null, annotations: array())
 
 ### rating()
-This method gets imdb rating as displayed on title page
-Returns int/float or 0
+* This method gets imdb rating as displayed on title page
+* Returns int/float or 0
 
 ### votes()
-This method gets imdb rating votes as displayed on title page
-Returns int or 0
+* This method gets imdb rating votes as displayed on title page
+* Returns int or 0
 
 ### metacritic()
-This method gets metacritic rank as displayed on title page
-Returns int or 0
+* This method gets metacritic rank as displayed on title page
+* Returns int or 0
 
 ### recommendation()
-This method gets 12 recommended titles related to the current title.
-Returns:  array of array(title: string, imdbid: numberic string, rating: int| null, img: string|'', year: int|null)
+* This method gets 12 recommended titles related to the current title.
+* Returns:  array of array(title: string, imdbid: numeric string, rating: int| null, img: string|'', year: int|null)
 
 ### language()
-This method gets all languages spoken in this title
-Returns array (array[0..n] of strings) for each language
+* This method gets all languages spoken in this title
+* Returns array (array[0..n] of strings) for each language
 
 ### genre()
-This method gets all genres this title is registered for
-Returns array (array[0..n] of strings) for each genre
+* This method gets all genres this title is registered for
+* Returns array (array[0..n] of strings) for each genre
 
 ### plotoutline()
-This method gets the main Plot outline for this movie as displayed on top of title page.
-Returns string
+* This method gets the main Plot outline for this movie as displayed on top of title page.
+* Returns string
 
 ### photo()
-This method gets the main photo image url for thumbnail or full size
-Returns string url or false
+* This method gets the main photo image url for thumbnail or full size
+* Returns string url or false
 
 ### savephoto() (untested!)
-This method will save image to disk
-@param $path = location where to save
-@param $thumb = thumbnail or full image
-returns true if succesful, or false
+* This method will save image to disk
+* @param $path = location where to save
+* @param $thumb = thumbnail or full image
+* returns true if succesful, or false
 
 ### photo_localurl() (untested!)
-This method will check if photodir is directory, photodir exists, photodir is writable and save image to photodir in config and returns saved image url so it becomes a local url
-@param $thumb = thumbnail or full image
+* This method will check if photodir is directory, photodir exists, photodir is writable and save image to photodir in config and returns saved image url so it becomes a local url
+* @param $thumb = thumbnail or full image
 
 ### country()
-This method gets all countries from this title
-Returns array[0..n] of strings for each country
+* This method gets all countries from this title
+* Returns array[0..n] of strings for each country
 
 ### alsoknow()
-This method gets title alternative names based on different countries as shown on releaseinfo page. First item in output array will be original title
-Returns array of array(title: string, country: string|unknown)
-Ordered Ascending by Country
+* This method gets title alternative names based on different countries as shown on releaseinfo page. First item in output array will be original title
+* Returns array of array(title: string, country: string|unknown)
+* Ordered Ascending by Country
 
 ### mpaa()
-This method Gets the MPAA rating / Parental Guidance / Age rating for this title by country
-Returns array of array(country: string , rating: string ,comment: array())
+* This method Gets the MPAA rating / Parental Guidance / Age rating for this title by country
+* Returns array of array(country: string , rating: string ,comment: array())
 
 ### top250()
-This method gets the position of a movie or tv show in the top 250 ranked movies or tv shows
-Returns int or 0
+* This method gets the position of a movie or tv show in the top 250 ranked movies or tv shows
+* Returns int or 0
 
 ### plot()
-This method gets all title plots without Synopsis
-Returns array of array(plot: string , author: string)
+* This method gets all title plots without Synopsis
+* Returns array of array(plot: string , author: string)
 
 ### tagline()
-This method gets all taglines from this title
-Returns array[0..n] of strings for each tagline
+* This method gets all taglines from this title
+* Returns array[0..n] of strings for each tagline
 
 ### principalcredits()
-This method gets prinicipal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available, TV series has Creator instead of Writer
-Returns array[category] of array(name: string , imdbid: string)
+* This method gets prinicipal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available, TV series has Creator instead of Writer
+* Returns array[category] of array(name: string , imdbid: string)
 
 ### cast()
-This method gets all cast members, their played characters, Image url and comments
-Returns array cast (array[0..n] of array(
-imdb: string
-name: string
-name_alias: string
-credited: true|false (true if credited, false if stated uncredited)
-array character (all characters this person plays in this title)
-array comments (all comments like archive or voice)
-thumb: string url))
+* This method gets all cast members, their played characters, Image url and comments
+* Returns array cast (array[0..n] of array(
+* imdb: string
+* name: string
+* name_alias: string
+* credited: true|false (true if credited, false if stated uncredited)
+* array character (all characters this person plays in this title)
+* array comments (all comments like archive or voice)
+* thumb: string url))
 
 ### director()
-This method gets all directors of this title
-Returns array of array(imdb: string , name: string , role: string)
+* This method gets all directors of this title
+* Returns array of array(imdb: string , name: string , role: string)
 
 ### writer()
-This method gets all writers of this title
-Returns array of array(imdb: string , name: string , role: string)
+* This method gets all writers of this title
+* Returns array of array(imdb: string , name: string , role: string)
 
 ### producer()
-This method gets all producers of this title
-Returns array of array(imdb: string , name: string , role: string)
+* This method gets all producers of this title
+* Returns array of array(imdb: string , name: string , role: string)
 
 ### composer()
-This method gets all composers of this title
-Returns array of array(imdb: string , name: string , role: string)
+* This method gets all composers of this title
+* Returns array of array(imdb: string , name: string , role: string)
 
 ### crazyCredit()
-This method gets all crazy credits of this title
-Returns array() with each index a crazy credit
+* This method gets all crazy credits of this title
+* Returns array() with each index a crazy credit
 
 ### episode()
-This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown)
-@param $yearbased gives the user control over output in seasons or years, default is seasonbased
-Returns  array episodes (array[0..n] of array(
-imdb: string
-title: string
-airdate: string
-plot: string
-season: int can be seasonnumber, year or -1 (unknown)
-episode: int can be episodenumber can be 0( pilot episode) or -1 (unknown)
-img_url: string url))
+* This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown)
+* @param $yearbased gives the user control over output in seasons or years, default is seasonbased
+* Returns  array episodes (array[0..n] of array(
+* imdb: string
+* title: string
+* airdate: string
+* plot: string
+* season: int can be seasonnumber, year or -1 (unknown)
+* episode: int can be episodenumber can be 0( pilot episode) or -1 (unknown)
+* img_url: string url))
 
 ### isongoing()
-This method gets info about if a tv series is ongoing or ended.
-Returns true (still running), false (ended) or null (not a tv series)
+* This method gets info about if a tv series is ongoing or ended.
+* Returns true (still running), false (ended) or null (not a tv series)
 
 ### goof()
-This method gets all goofs from goofs page of this title
-Returns array of array(type: string , content: string)
+* This method gets all goofs from goofs page of this title
+* Returns array of array(type: string , content: string)
 
 ### quote()
-This method gets all quotes from quotes page of this title.
-Returns array , every index is a quote.
+* This method gets all quotes from quotes page of this title.
+* Returns array , every index is a quote.
 
 ### trivia()
-This method gets all trivia from trivia page of this title. Default spoilers are excluded.
-@param $spoil false: exclude spoilers, true: include spoilers
-Returns array  with every index a string trivia.
+* This method gets all trivia from trivia page of this title. Default spoilers are excluded.
+* @param $spoil false: exclude spoilers, true: include spoilers
+* Returns array  with every index a string trivia.
 
 ### Soundtrack()
-This method gets all soundtracks listed at the soundtrack page of this title.
-Returns array of array(soundtrack: string|Unknown , credits: array of strings)
+* This method gets all soundtracks listed at the soundtrack page of this title.
+* Returns array of array(soundtrack: string|Unknown , credits: array of strings)
 
 ### location()
-This method gets all filming locations listed at the locations page of this title.
-Returns array of array(real: string , movie: array of strings)
-real: the actual real location.
-movie: the scene in the movie
+* This method gets all filming locations listed at the locations page of this title.
+* Returns array of array(real: string , movie: array of strings)
+* real: the actual real location.
+* movie: the scene in the movie
 
 ### prodcompany()
-This method gets all production companies that worked on this title
-Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
+* This method gets all production companies that worked on this title
+* Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
 
 ### distcompany()
-This method gets all distribution companies that worked on this title
-Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
+* This method gets all distribution companies that worked on this title
+* Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
 
 ### specialcompany()
-This method gets all special effects companies that worked on this title
-Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
+* This method gets all special effects companies that worked on this title
+* Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
 
 ### othercompany()
-This method gets all miscellaneous companies that worked on this title
-Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
+* This method gets all miscellaneous companies that worked on this title
+* Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
 
 ### budget()
-This method gets production budget
-Returns array(amount, currency)
+* This method gets production budget
+* Returns array(amount, currency)
 
 ### gross()
-This method gets Info about Grosses, ranked by amount
-Returns array (areatype, amount, currency)
-areatype: part of the world for this gross (world wide, domestic etc)
+* This method gets Info about Grosses, ranked by amount
+* Returns array (areatype, amount, currency)
+* areatype: part of the world for this gross (world wide, domestic etc)
 
 ### keyword()
-This method gets all keywords listed at keywords page of this title
-Returns array keywords
+* This method gets all keywords listed at keywords page of this title
+* Returns array keywords
 
 ### alternateversion()
-This method gets all alternative versions of this title
-Returns array strings
+* This method gets all alternative versions of this title
+* Returns array strings
 
 ### mainphoto()
-This method gets (default 6) photo’s from photo page of this title
-@parameter $amount controls how many photos are returned (max 9999)
-Returns array of strings image urls
+* This method gets (default 6) photo’s from photo page of this title
+* @parameter $amount controls how many photos are returned (max 9999)
+* Returns array of strings image urls
 
 ### trailer()
-This method gets (currently max 3) trailer urls and image urls from trailer page of this title
-Returns array(videoUrl: string , imageUrl: string)
-videoUrl: url is tested to work in iframe (won’t work in html5 video tag)
-imageUrl: image for this videoUrl including all text in the image like trailer, length etc
+* This method gets (currently max 3) trailer urls and image urls from trailer page of this title
+* Returns array(videoUrl: string , imageUrl: string)
+* videoUrl: url is tested to work in iframe (won’t work in html5 video tag)
+* imageUrl: image for this videoUrl including all text in the image like trailer, length etc
 
 ### mainaward()
-This method gets prestigious Award Summary. Those are the listed on the title page, it includes only prestigious ones.
-Returns array ([award]: string , [nomination]: int , [wins]: int)
+* This method gets prestigious Award Summary. Those are the listed on the title page, it includes only prestigious ones.
+* Returns array ([award]: string , [nomination]: int , [wins]: int)
