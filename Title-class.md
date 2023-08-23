@@ -1,5 +1,3 @@
-Welcome to the imdbphp6 wiki!
-
 Here is a list of all methods, with descriptions and what data they return
 
 # Title class
