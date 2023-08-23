@@ -1,6 +1,8 @@
 Welcome to the imdbphp6 wiki!
 
-Here is a list of all methods, with descriptions and what they output
+Here is a list of all methods, with descriptions and what data they return
+
+# Title class
 
 ### movietype()
 * This method gets movietype as displayed on title page. If not present Movie is returned so this is allways set.
