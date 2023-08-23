@@ -1,6 +1,4 @@
-Here is a list of all methods, with descriptions and what data they return
-
-# Person class
+List of all methods, with descriptions and what data they return
 
 ### name()
 * This method gets person name.
