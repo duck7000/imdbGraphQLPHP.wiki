@@ -2,7 +2,7 @@ Welcome to the imdbphp6 wiki!
 
 Here is a list of all methods, with descriptions and what they output
 
-### # movietype()
+### movietype()
 This method gets movietype as displayed on title page. If not present Movie is returned so this is allways set.
 Possible return values: TV Series, Movie, TV Episode, TV Special, TV Movie, TV Mini  Series, Video Game, TV Short, Video
 
