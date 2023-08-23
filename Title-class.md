@@ -1,6 +1,4 @@
-Here is a list of all methods, with descriptions and what data they return
-
-# Title class
+List of all methods, with descriptions and what data they return
 
 ### movietype()
 * This method gets movietype as displayed on title page. If not present Movie is returned so this is allways set.
