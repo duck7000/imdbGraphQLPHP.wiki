@@ -52,16 +52,6 @@ List of all methods, with descriptions and what data they return
 * This method gets the main photo image url for thumbnail or full size
 * Returns string url or false
 
-### savephoto() (untested!)
-* This method will save image to disk
-* @param $path = location where to save
-* @param $thumb = thumbnail or full image
-* returns true if succesful, or false
-
-### photo_localurl() (untested!)
-* This method will check if photodir is directory, photodir exists, photodir is writable and save image to photodir in config and returns saved image url so it becomes a local url
-* @param $thumb = thumbnail or full image
-
 ### country()
 * This method gets all countries from this title
 * Returns array[0..n] of strings for each country
