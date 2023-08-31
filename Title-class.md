@@ -77,7 +77,7 @@ List of all methods, with descriptions and what data they return
 * This method gets all taglines from this title
 * Returns array[0..n] of strings for each tagline
 
-### principalcredits()
+### principalCredits()
 * This method gets prinicipal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available, TV series has Creator instead of Writer
 * Returns array[category] of array(name: string , imdbid: string)
 
@@ -124,7 +124,7 @@ List of all methods, with descriptions and what data they return
 * episode: int can be episodenumber can be 0( pilot episode) or -1 (unknown)
 * img_url: string url))
 
-### isongoing()
+### isOngoing()
 * This method gets info about if a tv series is ongoing or ended.
 * Returns true (still running), false (ended) or null (not a tv series)
 
