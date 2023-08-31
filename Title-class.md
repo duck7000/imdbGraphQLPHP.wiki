@@ -141,7 +141,7 @@ List of all methods, with descriptions and what data they return
 * @param $spoil false: exclude spoilers, true: include spoilers
 * Returns array  with every index a string trivia.
 
-### Soundtrack()
+### soundtrack()
 * This method gets all soundtracks listed at the soundtrack page of this title.
 * Returns array of array(soundtrack: string|Unknown , credits: array of strings)
 
