@@ -6,9 +6,9 @@ List of all methods, with descriptions and what data they return
 
 ### photo()
 * This method gets person image:
-  small (height 98px, default)
-  medium (height 931px)
-  large (maximum available)
+* small (height 98px, default)
+* medium (height 931px)
+* large (maximum available)
 * @parameter $size small, medium, large
 * Returns string URL
 
