@@ -5,8 +5,11 @@ List of all methods, with descriptions and what data they return
 * Returns string
 
 ### photo()
-* This method gets person image, thumb or full
-* @parameter $thumb true or false
+* This method gets person image:
+  small (height 98px, default)
+  medium (height 931px)
+  large (maximum available)
+* @parameter $size small, medium, large
 * Returns string URL
 
 ### birthname()
