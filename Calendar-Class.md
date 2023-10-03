@@ -7,7 +7,7 @@ It returns a array of titles found within the given date span with a (possible?)
 * This method gets info from upcoming releases.
 * @parameter $region This defines which country's releases are returned like DE, NL, US, etc. Default is set to "US"
 
-* @parameter $type This defines which type is returned, MOVIE, TV or TV_EPISODE (Only one type possible) Default is set to MOVIE
+* @parameter $type This defines which type is returned, MOVIE, TV or TV_EPISODE<br>(Only one type possible)<br>Default is set to MOVIE
 
 * @parameter $startDateOverride This defines the startDate override like +3 or -5. Start is current date (for example 2023-10-05), With this parameter you can alter the start day so day can be +5 (example will become 2023-10-10) or -3 (example will become 2023-10-02). EndDate is fixed set to one year ahead of the startDate Including startDateOverride.
 
