@@ -3,12 +3,12 @@ This describes the working of Calendar class with description of the used method
 Calendar class get information of upcoming releases like IMDb displays on their calendar page: https://www.imdb.com/calendar/
 It returns a array of titles found within the given date span with a (possible?) limit of 100 titles.<br>
 Return array contains this fields:<br>
-title (string)<br>
-imdbid (string)<br>
-releaseDate array(day|null, mon|null, year|null)<br>
-genres array[]<br>
-cast array[]<br>
-imgUrl (string)<br>
+* title (string)<br>
+* imdbid (string)<br>
+* releaseDate array(day|null, mon|null, year|null)<br>
+* genres array[]<br>
+* cast array[]<br>
+* imgUrl (string)<br>
 
 ### comingSoon()
 * @parameter $region<br>This defines which country/region releases are returned like DE, NL, US, etc.<br>Default is set to US
