@@ -12,8 +12,8 @@ It returns a array of titles found within the given date span with a (possible?)
 
 * @parameter $filter<br>This defines if disablePopularityFilter is set or not<br>Set to true shows all releases<br>Set to false only returns popular releases so the results within the given date span are far less in that case.<br>Default is set to true.
 
-* @parameter $thumb<br>This defines if imgUrl contains thumb or full image<br>Set to true gets thumb image url (50x74)<br>Set to false gets full image url (can be very large!)
+* @parameter $thumb<br>This defines if imgUrl contains thumb or full image<br>Set to true gets thumb image url (50x74)<br>Set to false gets full image url (can be very large in pixels and storage size)
 
-* there seems to be a limit of 100 titles in documentation but more titles seems to be possible. Maybe this limit has to do whether $filter is set or not?
+* there seems to be a limit of 100 titles in the documentation but more titles seems to be possible. Maybe this limit has to do whether $filter is set or not?
  
 * @return array of array(title| string, imdbid|string, releaseDate|array, genres|array, cast|array, imgUrl|string)
