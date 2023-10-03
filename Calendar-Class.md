@@ -2,13 +2,6 @@ This describes the working of Calendar class with description of the used method
 
 Calendar class get information of upcoming releases like IMDb displays on their calendar page: https://www.imdb.com/calendar/
 It returns a array of titles found within the given date span with a (possible?) limit of 100 titles.<br>
-Return array contains this fields:<br>
-* title (string)<br>
-* imdbid (string)<br>
-* releaseDate array(day|null, mon|null, year|null)<br>
-* genres array()<br>
-* cast array()<br>
-* imgUrl (string)<br>
 
 ### comingSoon()
 * @parameter $region<br>This defines which country/region releases are returned like DE, NL, US, etc.<br>Default is set to US
@@ -22,3 +15,11 @@ Return array contains this fields:<br>
 * @parameter $thumb<br>This defines if imgUrl contains thumb or full image.<br>Set to true gets thumb image url (50x74)<br>Set to false gets full image url (can be very large in pixels and storage size)<br>Default is set to true
 
 * There seems to be a limit of 100 titles in the documentation but getting more titles seems to be possible. Maybe this limit has to do whether $filter is set or not?
+
+Return array contains this fields:<br>
+* title (string)<br>
+* imdbid (string)<br>
+* releaseDate array(day|null, mon|null, year|null)<br>
+* genres array()<br>
+* cast array()<br>
+* imgUrl (string)<br>
