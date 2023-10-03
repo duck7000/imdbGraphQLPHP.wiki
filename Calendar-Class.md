@@ -14,6 +14,6 @@ It returns a array of titles found within the given date span with a (possible?)
 
 * @parameter $thumb<br>This defines if imgUrl contains thumb or full image.<br>Set to true gets thumb image url (50x74)<br>Set to false gets full image url (can be very large in pixels and storage size)
 
-* there seems to be a limit of 100 titles in the documentation but more titles seems to be possible. Maybe this limit has to do whether $filter is set or not?
+* There seems to be a limit of 100 titles in the documentation but getting more titles seems to be possible. Maybe this limit has to do whether $filter is set or not?
  
 * @return array of array(title| string, imdbid|string, releaseDate|array, genres|array, cast|array, imgUrl|string)
