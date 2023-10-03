@@ -6,8 +6,8 @@ Return array contains this fields:<br>
 * title (string)<br>
 * imdbid (string)<br>
 * releaseDate array(day|null, mon|null, year|null)<br>
-* genres array[]<br>
-* cast array[]<br>
+* genres array()<br>
+* cast array()<br>
 * imgUrl (string)<br>
 
 ### comingSoon()
