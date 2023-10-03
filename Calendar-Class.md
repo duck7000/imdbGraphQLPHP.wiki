@@ -8,7 +8,7 @@ It returns a array of titles found within the given date span with a (possible?)
 
 * @parameter $type<br>This defines which type is returned MOVIE, TV or TV_EPISODE (Only one type possible)<br>Default is set to MOVIE
 
-* @parameter $startDateOverride<br>This defines the startDate override like +3 or -5.<br>Start is current date (for example 2023-10-05)<br>With this parameter you can alter the start day<br>Day can be +5 (example will become 2023-10-10)<br>Or -3 (example will become 2023-10-02).<br>EndDate is fixed set to one year ahead of the startDate Including startDateOverride.<br>Default is set to 0
+* @parameter $startDateOverride<br>This defines the startDate override like +3 or -5.<br>Start is current date (for example 2023-10-05)<br>Day can be +5 (example will become 2023-10-10)<br>Or -3 (example will become 2023-10-02).<br>EndDate is fixed set to one year ahead of the startDate Including startDateOverride.<br>Default is set to 0
 
 * @parameter $filter<br>This defines if disablePopularityFilter is set or not<br>Set to false shows all releases<br>Set to true only returns popular releases so the results within the given date span are far less in that case.<br>Default is set to true.
 
