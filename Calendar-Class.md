@@ -4,7 +4,7 @@ Calendar class get information of upcoming releases like IMDb displays on their 
 It returns a array of titles found within the given date span with a (possible?) limit of 100 titles.
 
 ### comingSoon()
-* @parameter $region<br>This defines which country/region releases are returned like DE, NL, US, etc. Default is set to "US"
+* @parameter $region<br>This defines which country/region releases are returned like DE, NL, US, etc.<br>Default is set to "US"
 
 * @parameter $type<br>This defines which type is returned, MOVIE, TV or TV_EPISODE (Only one type possible)<br>Default is set to MOVIE
 
