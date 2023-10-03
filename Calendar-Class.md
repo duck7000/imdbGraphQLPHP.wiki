@@ -5,7 +5,7 @@ It returns a array of titles found within the given date span with a (possible?)
 
 ### comingSoon()
 * This method gets info from upcoming releases.
-* @parameter $region This defines which country's releases are returned like DE, NL, US, must be double quoted. Default is set to "US"
+* @parameter $region This defines which country's releases are returned like DE, NL, US, etc. Default is set to "US"
 
 * @parameter $type This defines which type is returned, MOVIE, TV or TV_EPISODE (Only one type possible) Default is set to MOVIE
 
