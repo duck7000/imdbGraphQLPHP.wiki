@@ -193,7 +193,7 @@ List of all methods, with descriptions and what data they return
 * This method gets (currently max 3) trailer urls and image urls from trailer page of this title
 * Returns array(videoUrl: string , imageUrl: string)
 * videoUrl: url is tested to work in iframe (won’t work in html5 video tag)
-* imageUrl: image for this videoUrl including all text in the image like trailer, length etc
+* imageUrl: image for this videoUrl including all text in the image like trailer, provider, length, title, HDicon and play button fused in the image. (If anyone only wants the thumbnail image without all those text let me know through a issue)
 
 ### mainaward()
 * This method gets prestigious Award Summary. Those are the listed on the title page, it includes only prestigious ones.
