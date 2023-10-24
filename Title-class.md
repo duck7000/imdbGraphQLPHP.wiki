@@ -6,7 +6,11 @@ List of all methods, with descriptions and what data they return
 
 ### title()
 * This method gets title as displayed on title page.
-* Returns string title
+* Returns string main_title
+
+### originalTitle()
+* This method gets original title as displayed on title page.
+* Returns string main_original_title
 
 ### year()
 * This method gets release year as displayed on title page.
