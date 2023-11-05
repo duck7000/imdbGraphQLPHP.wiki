@@ -11,6 +11,7 @@ List of all methods, with descriptions and what data they return
 * large (maximum available)
 * @parameter $size small, medium, large
 * Returns string URL
+* Note if url from small or medium results in 404 or 401 (this will be checked) the full image url is returned!
 
 ### birthname()
 * This method gets person birth name
