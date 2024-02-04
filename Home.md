@@ -4,7 +4,7 @@ About localization that i recently added.<br>
 First of all a big thanks to @paxter for his help to make this possible!<br>
 Localization is available for Title and Person class but is disabled by default.<br>
 
-Localization is available in this languages:
+### Localization is available in this languages:
 * fr-CA (French Canada)
 * fr-FR (French France)
 * de-DE (German Germany)
@@ -14,7 +14,7 @@ Localization is available in this languages:
 * es-ES (Spanish Spain)
 * es-MX (Spanish Mexico)
 
-And for this countries:
+### And for this countries:
 * CA (Canada)
 * FR (France)
 * DE (Germany)
@@ -32,7 +32,7 @@ So far it only seems to work for this values:
 *  plotoutline()
 *  recommendation()  (titles only)
 
-To enable localization
+### To enable localization
 open /src/GraphQL.php in your favorite editor.<br>
 * At line 25 replace false with true to enable localization
 * At line 39 choose the desired country (available options are in the phpdoc). Leave the double quotes as they are.
