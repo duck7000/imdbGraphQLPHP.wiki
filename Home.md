@@ -2,7 +2,7 @@ Welcome to the imdbphp6 wiki!
 
 About localization that i recently added.<br>
 First of all a big thanks to @paxter for his help to make this possible!<br>
-Localization is available for Title and Person class but is disabled by default.<br>
+Localization is available for Title and Person (Not sure which methods are affected) class but is disabled by default.<br>
 
 ### Localization is available in this languages:
 * fr-CA (French Canada)
