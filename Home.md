@@ -29,6 +29,7 @@ Don't mix those countries and languages as they belong together.<br>
 At the moment it does not always work as some data is not translated or not available in the chosen language, but that might change if IMDb adds it.<br>
 So far it only seems to work for this methods:
 *  title()
+*  photo() (Image is different and has localized text)
 *  plotoutline()
 *  recommendation()  (titles only)
 
