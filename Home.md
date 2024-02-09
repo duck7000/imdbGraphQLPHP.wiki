@@ -32,25 +32,25 @@ So far it only seems to work for this methods:
 *  plotoutline()
 *  recommendation()  (titles only)
 
-### To enable localization
-open /src/config.php in your favorite editor.<br>
-* At line 71 replace false with true to enable localization
-* At line 85 choose the desired country (available options are in the phpdoc). Leave the double quotes as they are.
-* At line 99 choose the desired language (available options are in the phpdoc). Leave the double quotes as they are.
+### Enable localization
+All configuration options are in /src/config.php:<br>
+* $useLocalization = false; (set to true to enable localization, leave to false if you want US English) 
+* $country = "DE"; (set the desired country) All available options are in the phpdoc, leave double quotes as they are.
+* $language = "de-DE"; (set the desired language) All available options are in the phpdoc, leave double quotes as they are.
 
 That is it, if you search for a movie title(), plotoutline() and recommendations() (titles only) are now in the chosen language
 
 
 ### Caching system
+Caching system is been re added and all configuration options are in /src/config.php<br>
+Caching is based on per method, when cache is enabled every method will create a cache file<br>
 
-Caching system is been re added and all configuration options are in /src/config.php:<br>
-
-$cacheDir = './cache/'; (set a directory with write permission by the web server user)<br>
-$useCache = false; (set to true to enable caching)<br>
-$storeCache = false; (set to true enables storing the cached info)<br>
-$cacheUseZip = true; (set to enable or disable the use of zip compression)<br>
-$cacheConvertZip = false; (set to true if you have used gzip in the past but now want to use zip)<br>
-$cacheExpire = 604800; (default cache time in seconds) 604800 == 7 days
+* $cacheDir = './cache/'; (set a directory with write permission by the web server user)
+* $useCache = false; (set to true to enable caching)
+* $storeCache = false; (set to true enables storing the cached info)
+* $cacheUseZip = true; (set to enable or disable the use of zip compression)
+* $cacheConvertZip = false; (set to true if you have used gzip in the past but now want to use zip)
+* $cacheExpire = 604800; (default cache time in seconds) 604800 == 7 days
 
 
 
