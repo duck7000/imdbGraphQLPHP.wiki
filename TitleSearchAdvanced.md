@@ -1,7 +1,8 @@
 ### Description of the working
 You can use this class to make advanced searches on imdb GraphQL API
 
-The default parameters are all empty as you need to provide search input, without any parameters the results are random.
+The default parameters are all empty as you need to provide search input, without any parameters the results are randomly.<br>
+At least one parameter has to be provided!
 
 ### Calling the class
 
@@ -13,17 +14,26 @@ There are 3 fixed options:<br>
 Results: 250<br>
 SortBy: POPULARITY<br>
 SortOrder: ASC<br>
-Those options possible will be in config but for now it will do<br>
+Those options will possibly be added to the config but for now it will do<br>
 
 ### Search parameters
 
-* $genres: search on specific genres (can be more then one, separate by , without quotes) (Horror,Action etc) It works by using genreId's:<br>
->           Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
->           Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
->           History, Horror, Music, Musical, Mystery, News, Reality-TV,
->           Romance, Sci-Fi, Short, Sport, Talk-Show, Thriller, War, Western
+* genres: search on specific genres (can be more then one, separate by ,) (Horror,Action etc) It works by using genreId's:<br>
+>            Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
+>            Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
+>            History, Horror, Music, Musical, Mystery, News, Reality-TV,
+>            Romance, Sci-Fi, Short, Sport, Talk-Show, Thriller, War, Western
 
 
-* $types: search on specific titleTypes (can be more then one, separate by , without quotes) (movie,tvSeries etc) It works by using titleTypeId's:<br>
->             movie, tvSeries, short, tvEpisode, tvMiniSeries, tvMovie, tvSpecial,
->             tvShort, videoGame, video, musicVideo, podcastSeries, podcastEpisode
+* types: search on specific titleTypes (can be more then one, separate by ,) (movie,tvSeries etc) It works by using titleTypeId's:<br>
+>            movie, tvSeries, short, tvEpisode, tvMiniSeries, tvMovie, tvSpecial,
+>            tvShort, videoGame, video, musicVideo, podcastSeries, podcastEpisode
+
+* creditId: search on specific person (actor or producer etc) single person id only, it works by using creditId's:<br>
+>            Example Peter Fonda has creditId nm0001228 so use 'nm0001228' as creditId
+
+* ReleaseDate: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01' (year-month-day)<br>
+>            $startDate: if provided search start at this date until present date (1950 - present date)
+>            $endDate: if provided search start at this date and earlier (1955 - older)
+>            If both $startDate and $endDate are provided search will be limited within this date period
+             If no $startDate or $endDate is provided search will use a date span of (0001-01-01 - present date)
