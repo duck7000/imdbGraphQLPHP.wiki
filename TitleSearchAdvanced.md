@@ -36,4 +36,4 @@ Those options will possibly be added to the config but for now it will do<br>
 >            $startDate: if provided search start at this date until present date (1950 - present date)
 >            $endDate: if provided search start at this date and earlier (1955 - older)
 >            If both $startDate and $endDate are provided search will be limited within this date period
-             If no $startDate or $endDate is provided search will use a date span of (0001-01-01 - present date)
+>            If no $startDate or $endDate is provided search will use a date span of (0001-01-01 - present date)
