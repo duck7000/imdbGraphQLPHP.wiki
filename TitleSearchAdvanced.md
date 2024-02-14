@@ -37,3 +37,17 @@ Those options will possibly be added to the config but for now it will do<br>
 >            $endDate: if provided search start at this date and earlier (1955 - older)
 >            If both $startDate and $endDate are provided search will be limited within this date period
 >            If no $startDate or $endDate is provided search will use (0001-01-01 - present server date)
+
+### Results
+
+@return Title[] array of Titles<br>
+     array[]
+>           ['imdbid']          string      imdbid from the found title<br>
+>           ['originalTitle']   string      originalTitle from the found title<br>
+>           ['title']           string      title from the found title<br>
+>           ['year']            string      year or year span from the found title<br>
+>           ['movietype']       string      titleType from the found title<br>
+>           ['rank']            int         rank number from the found title<br>
+>           ['rating']          float/int   rating from the found title<br>
+>           ['plot']            string      plot from the found title<br>
+>           ['imgUrl']          string      image url from the found title (full image)<br>
