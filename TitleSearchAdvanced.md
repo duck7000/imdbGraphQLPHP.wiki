@@ -1,4 +1,4 @@
-### Discription of the working of titleSearchAdvanced class
+### Description of the working
 You can use this class to make advanced searches on imdb GraphQL API
 
 The default parameters are all empty as you need to provide search input, it won't work without it.
