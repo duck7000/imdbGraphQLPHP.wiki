@@ -11,11 +11,10 @@ At least one parameter of those types: ($genres, $types, $creditId) has to be pr
 `$results = $imdb->advancedSearch($genres, $types, $creditId, $startDate, $endDate);`
 
 ### Options
-There are 3 fixed options:<br>
-Results: 250<br>
-SortBy: POPULARITY<br>
-SortOrder: ASC<br>
-Those options will possibly be added to the config but for now it will do<br>
+There are 3 options in config:<br>
+titleSearchAdvancedAmount: 250<br>
+SortBy: "POPULARITY"<br>
+SortOrder: "ASC"<br>
 
 ### Search parameters
 
