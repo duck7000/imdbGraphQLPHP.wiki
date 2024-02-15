@@ -50,4 +50,4 @@ SortOrder: "ASC"<br>
 >           ['rank']            int         rank number from the found title<br>
 >           ['rating']          float/int   rating from the found title<br>
 >           ['plot']            string      plot from the found title<br>
->           ['imgUrl']          string      image url from the found title (full image)<br>
+>           ['imgUrl']          string      image url from the found title (thumbnail 140x207)<br>
