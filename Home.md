@@ -2,7 +2,7 @@ Welcome to the imdbphp6 wiki!
 
 About localization that recently been added.<br>
 First of all a big thanks to @paxter for his help to make this possible!<br>
-Localization is available for Title and Person class but is disabled by default.<br>
+Localization is available for TitleSearch, TitleSearchAdvanced, Title and Person class but is disabled by default.<br>
 
 ### Localization is available in this languages:
 * fr-CA (French Canada)
@@ -27,7 +27,7 @@ Localization is available for Title and Person class but is disabled by default.
 Don't mix those countries and languages as they belong together.<br>
 
 At the moment it does not always work as some data is not translated or not available in the chosen language, but that might change if IMDb adds it.<br>
-So far it only seems to work for this methods:
+So far it only seems to affects this methods:
 *  title()
 *  photo() (Image is different and has localized text)
 *  plotoutline()
@@ -39,7 +39,7 @@ All configuration options are in /src/config.php:<br>
 * $country = "DE"; (set the desired country) All available options are in the phpdoc, leave double quotes as they are.
 * $language = "de-DE"; (set the desired language) All available options are in the phpdoc, leave double quotes as they are.
 
-That is it, if you search for a movie title(), plotoutline() and recommendations() (titles only) are now in the chosen language
+That is it, if you search for a movie title(), plotoutline() and recommendations() (titles only) are now in the chosen language.
 
 
 ### Caching system
