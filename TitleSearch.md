@@ -9,7 +9,7 @@ The only parameter is the input search string<br>
 `$results = $imdb->search("$searchTerm");`
 
 ### Config Option:
-$titleSearchAmount: 10 (this limits the search results, default: 10)
+* $titleSearchAmount: 10 (this limits the search results, default: 10)
 
 ### Search parameter
 
