@@ -11,3 +11,13 @@ The only parameter is the input search string<br>
 ### Search parameter
 
 * searchTerm: input search string including double quotes<br>
+
+### Results
+
+@return Title[] array of Titles<br>
+     array[]
+>           ['imdbid']          string      imdbid from the found title<br>
+>           ['originalTitle']   string      originalTitle from the found title<br>
+>           ['title']           string      title from the found title<br>
+>           ['year']            string      year or year span from the found title<br>
+>           ['movietype']       string      titleType from the found title<br>
