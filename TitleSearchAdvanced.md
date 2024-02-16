@@ -2,8 +2,8 @@
 You can use this class to make advanced searches on imdb GraphQL API
 
 The default parameters are all empty as you need to provide search input.<br>
-Calling advancedSearch Without any parameters an empty array is returned<br>
-At least one parameter of those types: ($genres, $types, $creditId) has to be provided!<br>
+Calling advancedSearch Without any parameters results are random based on config options (not very useful..)<br>
+At least one parameter of those types: ($genres, $types, $creditId, $startDate, $endDate) has to be provided!<br>
 
 ### Calling the class
 
