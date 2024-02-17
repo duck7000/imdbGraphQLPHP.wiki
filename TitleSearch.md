@@ -1,19 +1,29 @@
 ### Description of the working
 You can use this class to search on imdb GraphQL API<br>
-
-The only parameter is the input search string<br>
+Search on specific titleTypes is also supported like MOVIE or TV<br>
+$types default: null (search within all supported titleTypes<br>
 
 ### Calling the class
 
 `$imdb = new \Imdb\TitleSearch();`<br>
-`$results = $imdb->search("$searchTerm");`
+`$results = $imdb->search("$searchTerm", "MOVIE,TV");`
 
 ### Config Option:
 * $titleSearchAmount: 10 (this limits the search results, default: 10)
 
-### Search parameter
+### Search parameters
 
-* searchTerm: input search string including double quotes<br>
+* $searchTerm: input search string including double quotes<br>
+* $types: input wanted titleTypes like MOVIE or MOVIE,TV (separate by comma)<br>
+$types default: null (search within all supported titleTypes)<br>
+$types values:<br>
+>       MOVIE
+>       MUSIC_VIDEO
+>       PODCAST_EPISODE
+>       PODCAST_SERIES
+>       TV
+>       TV_EPISODE
+>       VIDEO_GAME
 
 ### Results
 
