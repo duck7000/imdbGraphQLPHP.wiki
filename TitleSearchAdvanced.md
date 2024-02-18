@@ -99,7 +99,7 @@ SortOrder: "ASC" (default: "ASC")<br>
 >            $startDate: if provided search start at this date until present date (1950 - present date)
 >            $endDate: if provided search start at this date and earlier (1955 - older)
 >            If both $startDate and $endDate are provided search will be limited within this date period
->            If no $startDate or $endDate is provided search will use (0001-01-01 - present server date)
+>            If no $startDate or $endDate is provided search within all dates is used
 
 ### Results
 
