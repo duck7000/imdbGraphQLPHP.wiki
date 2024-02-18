@@ -105,12 +105,12 @@ SortOrder: "ASC" (default: "ASC")<br>
 
 @return Title[] array of Titles<br>
      array[]
->           ['imdbid']          string      imdbid from the found title<br>
->           ['originalTitle']   string      originalTitle from the found title<br>
->           ['title']           string      title from the found title<br>
->           ['year']            string      year or year span from the found title<br>
->           ['movietype']       string      titleType from the found title<br>
->           ['rank']            int         rank number from the found title<br>
->           ['rating']          float/int   rating from the found title<br>
->           ['plot']            string      plot from the found title<br>
->           ['imgUrl']          string      image url from the found title (thumbnail 140x207)<br>
+>           ['imdbid']          string      imdbid from the found title
+>           ['originalTitle']   string      originalTitle from the found title
+>           ['title']           string      title from the found title
+>           ['year']            string      year or year span from the found title
+>           ['movietype']       string      titleType from the found title
+>           ['rank']            int         rank number from the found title
+>           ['rating']          float/int   rating from the found title
+>           ['plot']            string      plot from the found title
+>           ['imgUrl']          string      image url from the found title (thumbnail 140x207)
