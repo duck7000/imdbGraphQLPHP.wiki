@@ -7,7 +7,7 @@ Calling advancedSearch without any parameters returns empty array, no point to s
 ### Calling the class
 
 `$imdb = new \Imdb\TitleSearchAdvanced();`<br>
-`$results = $imdb->advancedSearch($genres, $types, $creditId, $startDate, $endDate);`
+`$results = $imdb->advancedSearch($searchTerms, $genres, $types, $creditId, $startDate, $endDate);`
 
 ### Options
 There are 3 options in config:<br>
@@ -79,6 +79,8 @@ SortOrder: "ASC" (default: "ASC")<br>
 >            Descending order e.g. 3,2,1
 
 ### Search parameters
+
+* searchTerm: search on specific title text like "the matrix" or "pirates"
 
 * genres: search on specific genres (can be more then one, separate by ,) (Horror,Action etc) It works by using genreId's:<br>
 >            Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
