@@ -7,7 +7,7 @@ Calling advancedSearch without any parameters returns empty array, no point to s
 ### Calling the class
 
 `$imdb = new \Imdb\TitleSearchAdvanced();`<br>
-`$results = $imdb->advancedSearch($searchTerms, $genres, $types, $creditId, $startDate, $endDate);`
+`$results = $imdb->advancedSearch($searchTerms, $genres, $types, $creditId, $startDate, $endDate, $countryId, $languageId);`
 
 ### Options
 There are 3 options in config:<br>
@@ -101,6 +101,12 @@ SortOrder: "ASC" (default: "ASC")<br>
 >            $endDate: if provided search start at this date and earlier (1955 - older)
 >            If both $startDate and $endDate are provided search will be limited within this date period
 >            If no $startDate or $endDate is provided search within all dates is used
+
+* countryId: iso 3166 country code like "US" or "US,DE" (separate by comma)
+>            Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes
+
+* languageId: iso 639 Language code like "en" or "en,de" (separate by comma)
+>              Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes
 
 ### Results
 
