@@ -148,6 +148,7 @@ List of all methods, with descriptions and what data they return
 ### soundtrack()
 * This method gets all soundtracks listed at the soundtrack page of this title.
 * Returns array of array(soundtrack: string|Unknown , credits: array of strings)
+* Soundtrack Title will be converted to upper class words (some titles are all uppercase..)
 
 ### location()
 * This method gets all filming locations listed at the locations page of this title.
