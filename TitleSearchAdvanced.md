@@ -1,5 +1,7 @@
 ### Description of the working
-You can use this class to make advanced searches on imdb GraphQL API
+You can use this class to make advanced searches on imdb GraphQL API<br>
+Some hostingproviders set a character limit on max query of 1000 characters, so our query has to stay below that.<br>
+So adding more constrains is very limited.
 
 The default parameters are all empty as you need to provide search input.<br>
 Calling advancedSearch without any parameters returns empty array, no point to search, so at least one parameter has to be provided!<br>
@@ -119,4 +121,3 @@ SortOrder: "ASC" (default: "ASC")<br>
 >           ['title']           string      title from the found title
 >           ['year']            string      year or year span from the found title
 >           ['movietype']       string      titleType from the found title
->           ['imgUrl']          string      image url from the found title (thumbnail 140x207)
