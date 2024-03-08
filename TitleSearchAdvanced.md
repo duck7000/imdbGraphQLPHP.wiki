@@ -81,7 +81,8 @@ SortOrder: "ASC" (default: "ASC")<br>
 ### Search parameters
 
 * searchTerm: search on specific title text like "the matrix" or "pirates"<br>
-              This searches only on titleText, not a general text search.
+              This searches only on titleText, not a general text search.<br>
+              Matches titles on original and regional name and affected by localization.
 
 * genres: search on specific genres (can be more then one, separate by ,) (Horror,Action etc) It works by using genreId's:<br>
 >            Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
