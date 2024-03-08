@@ -119,7 +119,4 @@ SortOrder: "ASC" (default: "ASC")<br>
 >           ['title']           string      title from the found title
 >           ['year']            string      year or year span from the found title
 >           ['movietype']       string      titleType from the found title
->           ['rank']            int         rank number from the found title
->           ['rating']          float/int   rating from the found title
->           ['plot']            string      plot from the found title
 >           ['imgUrl']          string      image url from the found title (thumbnail 140x207)
