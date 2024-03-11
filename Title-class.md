@@ -178,8 +178,8 @@ List of all methods, with descriptions and what data they return
 
 ### gross()
 * This method gets Info about Grosses, ranked by amount
-* Returns array (areatype, amount, currency)
-* areatype: part of the world for this gross (world wide, domestic etc)
+* Returns array (area type, amount, currency)
+* area type: part of the world for this gross (world wide, domestic etc)
 
 ### keyword()
 * This method gets all keywords listed at keywords page of this title
@@ -203,3 +203,25 @@ List of all methods, with descriptions and what data they return
 ### mainaward()
 * This method gets prestigious Award Summary. Those are the listed on the title page, it includes only prestigious ones.
 * Returns array ([award]: string , [nomination]: int , [wins]: int)
+
+### award()
+* This method gets all awards from a title
+* This method uses 2 parameters, $winsOnly and $event:
+>       @parm $winsOnly Default: false Set to true will only get won awards
+>       @param $event Default: "" with this you can limit the results to specific events like oscar
+>           Possible values for $event:
+>           "ev0000003" (Academy Awards USA) (Oscar)
+>           "ev0000223" (Primetime Emmy Awards) (Emmy Award)
+>           "ev0000292" (Golden Globes USA) (Golden Globe)
+
+* Returns array[festivalName][0..n] of  of array(
+* awardYear: The year of the event
+* awardWinner: Bool true or false True if won
+* awardCategory: The category from the award like best actor
+* awardName: Name of the award like Oscar
+* awardPerons array:
+    * creditId Id of the credited person
+    * creditName Name of the credited person
+    * creditNote Any comments added
+* awardNotes: Any notes like Based on the novel
+* awardOutcome: Like Nominee or Winner
