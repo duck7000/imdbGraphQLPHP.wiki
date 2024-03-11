@@ -206,6 +206,7 @@ List of all methods, with descriptions and what data they return
 
 ### award()
 * This method gets all awards from a title
+* Sort is fixed by: PRESTIGIOUS, order: DESC (prestigious first, highest first, just like the imdb awards page)
 * This method uses 2 parameters, $winsOnly and $event:
 >       @parm $winsOnly Default: false Set to true will only get won awards
 >       @param $event Default: "" with this you can limit the results to specific events like oscar
