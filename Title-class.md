@@ -226,3 +226,6 @@ List of all methods, with descriptions and what data they return
     * creditNote Any comments added
 * awardNotes: Any notes like Based on the novel
 * awardOutcome: Like Nominee or Winner
+* total array
+    * win Total wins (int)
+    * nom Total Nominated (int)
