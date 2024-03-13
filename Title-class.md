@@ -213,7 +213,8 @@ List of all methods, with descriptions and what data they return
 >           Possible values for $event:
 >           "ev0000003" (Academy Awards USA) (Oscar)
 >           "ev0000223" (Primetime Emmy Awards) (Emmy Award)
->           "ev0000292" (Golden Globes USA) (Golden Globe)ev0000471 (National Society of Film Critics Awards, USA)
+>           "ev0000292" (Golden Globes USA) (Golden Globe)
+>           "ev0000471" (National Society of Film Critics Awards, USA)
 >           "ev0000004" (Academy of Science Fiction, Fantasy & Horror Films, USA)
 >           "ev0000123" (BAFTA Awards)
 >           "ev0000296" (Satellite Awards)
