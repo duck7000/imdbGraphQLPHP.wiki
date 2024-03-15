@@ -53,6 +53,18 @@ List of all methods, with descriptions and what data they return
 * comment: string,
 * children: int)
 
+### children()
+* This method gets all children from person bio page
+* Returns array of array (imdb: string , name: string, relType: string)
+
+### parents()
+* This method gets all parents from person bio page
+* Returns array of array (imdb: string , name: string, relType: string)
+
+### relatives()
+* This method gets all other relatives from person bio page
+* Returns array of array (imdb: string , name: string, relType: string)
+
 ### bio()
 * This method gets all biography stories from person bio page
 * Returns array of array (desc: string , author: string)
