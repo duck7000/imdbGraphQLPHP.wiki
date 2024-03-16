@@ -61,9 +61,13 @@ List of all methods, with descriptions and what data they return
 * Returns array[0..n] of strings for each country
 
 ### alsoknow()
-* This method gets title alternative names based on different countries as shown on releaseinfo page. First item in output array will be original title
+* This method gets title alternative names based on different countries as shown on release info page. First item in output array will be               original title
 * Returns array of array(title: string, country: string|unknown)
 * Ordered Ascending by Country
+
+### releaseDate()
+* This method gets all release dates of this title
+* Returns array of array(country: string , day: int , month: int, year: int, attributes: array())
 
 ### mpaa()
 * This method Gets the MPAA rating / Parental Guidance / Age rating for this title by country
