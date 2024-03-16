@@ -152,3 +152,13 @@ List of all methods, with descriptions and what data they return
 * total array
     * win Total wins (int)
     * nom Total Nominated (int)
+
+### creditKnownFor()
+* This method gets all prestigious title credits for this person
+* Returns array of array(
+* title: string,
+* titleId: string,
+* titleYear: int,
+* titleEndYear: int|null,
+* titleCharacters: array(string)
+* )
