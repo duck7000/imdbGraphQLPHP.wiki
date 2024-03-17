@@ -252,3 +252,19 @@ List of all methods, with descriptions and what data they return
 * total array
     * win Total wins (int)
     * nom Total Nominated (int)
+
+### sound()
+* This method gets all sound formats of this title
+* Returns array of array(type: string, attributes: array())
+
+### color()
+* This method gets all color formats of this title
+* Returns array of array(type: string, attributes: array())
+
+### aspectRatio()
+* This method gets all aspect ratio formats of this title
+* Returns array of array(type: string, attributes: array())
+
+### camera()
+* This method gets all camera types used in this title
+* Returns array of array(type: string, attributes: array())
