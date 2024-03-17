@@ -155,8 +155,49 @@ List of all methods, with descriptions and what data they return
 
 ### soundtrack()
 * This method gets all soundtracks listed at the soundtrack page of this title.
-* Returns array of array(soundtrack: string|Unknown , credits: array of strings)
+* Returns array of array(soundtrack: string|Unknown , credits: array of strings, creditSplit array(creditType: string, name: string, id: string) array comments())
 * Soundtrack Title will be converted to upper class words (some titles are all uppercase..)
+* result array looks like this
+>       Array(
+>        [0] => Array
+>         (
+>             [soundtrack] => We've Only Just Begun
+>             [credits] => Array
+>                 (
+>                     [0] => Written by Roger Nichols (as Roger S. Nichols) and Paul Williams (as Paul H. Williams)
+>                     [1] => Performed by The Carpenters
+>                     [2] => Courtesy of A&M Records
+>                     [3] => Under license from Universal Music Enterprises
+>                 )
+>             [creditSplit] => Array
+>                 (
+>                     [0] => Array
+>                         (
+>                             [creditType] => Writer
+>                             [name] => Roger Nichols
+>                             [nameId] => 0629720
+>                         )
+>                     [1] => Array
+>                         (
+>                             [creditType] => Writer
+>                             [name] => Paul Williams
+>                             [nameId] => 0931437
+>                         )
+>                     [2] => Array
+>                         (
+>                             [creditType] => Performer
+>                             [name] => The Carpenters
+>                             [nameId] => 1135559
+>                         )
+>      
+>                 )
+>             [comment] => Array
+>                 (
+>                     [0] => Courtesy of A&M Records
+>                     [1] => Under license from Universal Music Enterprises
+>                 )
+>         )
+>       )
 
 ### location()
 * This method gets all filming locations listed at the locations page of this title.
