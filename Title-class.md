@@ -36,6 +36,15 @@ List of all methods, with descriptions and what data they return
 * This method gets metacritic rank as displayed on title page
 * Returns int or 0
 
+### popRank()
+* This method gets the current popularity rank, changedirection and difference with the previous rank of a title.
+* Returns:  array(currentRank: int, changeDirection: enum (string?), difference: int)
+
+### faq()
+* This method gets all frequently asked questions of a title. It includes questions without a answer
+* @param $spoiler boolean include spoilers or not, isSpoiler indicates if the question is spoiler or not.
+* Returns:  array of array(question: string, answer: string, isSpoiler: boolean)
+
 ### recommendation()
 * This method gets 12 recommended titles related to the current title.
 * Returns:  array of array(title: string, imdbid: numeric string, rating: int| null, img: string|'', year: int|null)
