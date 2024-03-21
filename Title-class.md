@@ -230,6 +230,10 @@ List of all methods, with descriptions and what data they return
 * This method gets all miscellaneous companies that worked on this title
 * Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
 
+### connection()
+* This method gets all connections from this title related to other titles.
+* Returns:  array of array(titleId: string, titleName: string, titleType: string, year: int, endYear: int, seriesName: string, description: string)
+
 ### budget()
 * This method gets production budget
 * Returns array(amount, currency)
