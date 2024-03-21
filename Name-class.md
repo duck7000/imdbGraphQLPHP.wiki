@@ -21,6 +21,10 @@ List of all methods, with descriptions and what data they return
 * This method gets person nickname
 * Returns string
 
+### akaName()
+* This method gets person alternative names
+* Returns array() of aka names
+
 ### born()
 * This method gets person birth date and birth location
 * Returns array(
