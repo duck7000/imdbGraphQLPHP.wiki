@@ -36,7 +36,7 @@ List of all methods, with descriptions and what data they return
 * This method gets metacritic rank as displayed on title page
 * Returns int or 0
 
-### popRank()
+### rank()
 * This method gets the current popularity rank, changedirection and difference with the previous rank of a title.
 * Returns:  array(currentRank: int, changeDirection: enum (string?), difference: int)
 
