@@ -43,6 +43,10 @@ List of all methods, with descriptions and what data they return
 * cause: string,
 * status: string (ALIVE,DEAD or PRESUMED_DEAD)
 
+### profession()
+* This method gets person professions
+* Returns array() of professions
+
 ### height()
 * This method gets person height, metric (in meters) and imperial (in feet and inches)
 * Returns array([imperial]: string, [metric]: string)
