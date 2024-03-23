@@ -166,3 +166,15 @@ List of all methods, with descriptions and what data they return
 * titleEndYear: int|null,
 * titleCharacters: array(string)
 * )
+
+### credit()
+* This method gets all credits for this person
+* Returns array[categoryId] of array(
+* titleId: string,
+* titleName: string,
+* titleType: string,
+* year: int,
+* endYear: int|null,
+* characters: array(string),
+* jobs: array(string)
+* )
