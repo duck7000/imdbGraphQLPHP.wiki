@@ -47,6 +47,10 @@ List of all methods, with descriptions and what data they return
 * This method gets person professions
 * Returns array() of professions
 
+### rank()
+* This method gets the current popularity rank, changedirection and difference with the previous rank of a person.
+* Returns:  array(currentRank: int, changeDirection: enum (string?), difference: int)
+
 ### height()
 * This method gets person height, metric (in meters) and imperial (in feet and inches)
 * Returns array([imperial]: string, [metric]: string)
