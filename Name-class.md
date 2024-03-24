@@ -124,6 +124,15 @@ List of all methods, with descriptions and what data they return
 * seriesEpisodes: string
 * )
 
+### pubother()
+* This method gets all other works of this person as listed on the otherworks page
+* Returns array of array(
+* category: string,
+* fromDate: array(day: int, month: int, year:int),
+* toDate: array(day: int, month: int, year:int),
+* text: string
+* )
+
 ### award()
 * This method gets all awards for a person
 * Sort is fixed by: PRESTIGIOUS, order: DESC (prestigious first, highest first, just like the imdb awards page)
