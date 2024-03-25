@@ -63,7 +63,8 @@ List of all methods, with descriptions and what data they return
 * from: array(day: int , month: string month name , mon: int , year: int)
 * to: array(day: int , month: string month name , mon: int , year: int)
 * comment: string,
-* children: int)
+* children: int,
+* current: boolean) (this indicates if a spouse is the current one or not)
 
 ### children()
 * This method gets all children from person bio page
