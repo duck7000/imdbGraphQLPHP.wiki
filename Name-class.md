@@ -60,8 +60,9 @@ List of all methods, with descriptions and what data they return
 * Returns array of array(
 * imdb: string,
 * name: string,
-* from: array(day: int , month: string month name , mon: int , year: int)
-* to: array(day: int , month: string month name , mon: int , year: int)
+* from: array(day: int , month: string month name , mon: int , year: int),
+* to: array(day: int , month: string month name , mon: int , year: int),
+* dateText: string, (this is fromeDate and toDate as plaintext as displayed at imdb)
 * comment: string,
 * children: int,
 * current: boolean) (this indicates if a spouse is the current one or not)
