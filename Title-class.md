@@ -135,8 +135,12 @@ List of all methods, with descriptions and what data they return
 
 ### episode()
 * This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown) There seems to be a limit on max episodes per season of 250! This may also be true for year based tv series!
-* @param $thumb boolean controls thumb or full image url is returned, default: true (thumb url)
-* @param $yearbased gives the user control over output in seasons or years, default is seasonbased
+* @param $imgSize set episode image url size:
+*  Possible values: small (cropped from center 224x126)
+*                   medium (untouched max 621x931) 
+*                   large (untouched original) caution, this can be very big in size!
+*                   Default: small
+* @param $yearbased This gives user control if returned episodes are yearbased or season based, default: season based
 * Returns  array episodes (array[0..n] of array(
 * imdb: string
 * title: string
