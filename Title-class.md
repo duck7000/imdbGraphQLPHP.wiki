@@ -137,7 +137,7 @@ List of all methods, with descriptions and what data they return
 * This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown)
 * @param $imgSize set episode image url size, default: small
 *  Possible values: 
->      small (cropped from center 224x126)
+>      small (cropped from center, fixed 224x126)
 >      medium (untouched max 621x931) 
 >      large (untouched original) caution, this can be very big in size!
 * @param $yearbased This gives user control if returned episodes are yearbased or season based, default: season based
@@ -145,11 +145,11 @@ List of all methods, with descriptions and what data they return
 * imdb: string
 * title: string
 * airdate: string
-* airdateParts: array(day, month, year)
+* airdateParts: array(day|int, month|int, year|int)
 * plot: string
 * season: int can be seasonnumber, year or -1 (unknown)
 * episode: int can be episodenumber can be 0( pilot episode) or -1 (unknown)
-* imgUrl: string image url))
+* imgUrl: string image url
 
 ### isOngoing()
 * This method gets info about if a tv series is ongoing or ended.
