@@ -149,7 +149,7 @@ List of all methods, with descriptions and what data they return
 * plot: string
 * season: int can be seasonnumber, year or -1 (unknown)
 * episode: int can be episodenumber can be 0( pilot episode) or -1 (unknown)
-* img_url: string url))
+* imgUrl: string image url))
 
 ### isOngoing()
 * This method gets info about if a tv series is ongoing or ended.
