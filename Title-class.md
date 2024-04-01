@@ -47,6 +47,7 @@ List of all methods, with descriptions and what data they return
 
 ### recommendation()
 * This method gets 12 recommended titles related to the current title.
+* Image thumbnail is cropped from center, 140x207 pixels
 * Returns:  array of array(title: string, imdbid: numeric string, rating: int| null, img: string|'', year: int|null)
 
 ### language()
@@ -63,6 +64,7 @@ List of all methods, with descriptions and what data they return
 
 ### photo()
 * This method gets the main photo image url for thumbnail or full size
+* thumbnail is cropped from center, 190x281 pixels, full is untouched
 * Returns string url or false
 
 ### country()
@@ -100,6 +102,7 @@ List of all methods, with descriptions and what data they return
 
 ### cast()
 * This method gets all cast members, their played characters, Image url and comments
+* thumbnail is cropped from center, 32x44 pixels
 * Returns array cast (array[0..n] of array(
 * imdb: string
 * name: string
@@ -259,11 +262,13 @@ List of all methods, with descriptions and what data they return
 
 ### mainphoto()
 * This method gets (default 6) photo’s from photo page of this title
+* thumbnail is cropped from center, 100x100
 * @parameter $amount controls how many photos are returned (max 9999)
 * Returns array of strings image urls
 
 ### trailer()
 * This method gets trailer urls and image urls from trailer page of this title
+* Thumbnail is cropped, 200x150 pixels
 * @param $amount (int) controls how many trailers are returned, default: 1
 * Returns array(videoUrl: string , imageUrl: string)
 * videoUrl: url is tested to work in iframe (won’t work in html5 video tag)
