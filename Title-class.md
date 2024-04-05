@@ -243,6 +243,10 @@ List of all methods, with descriptions and what data they return
 * This method gets all connections from this title related to other titles.
 * Returns:  array of array(titleId: string, titleName: string, titleType: string, year: int, endYear: int, seriesName: string, description: string)
 
+### extSites()
+* This method gets external websites with info of this title, excluding external reviews.
+* Returns:  array of array('label': string, 'url': string, 'language': array[]))
+
 ### budget()
 * This method gets production budget
 * Returns array(amount, currency)
