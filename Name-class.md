@@ -136,7 +136,7 @@ List of all methods, with descriptions and what data they return
 * )
 
 ### extSites()
-* This method gets external websites with info of this title, excluding external reviews.
+* This method gets external websites with info of this name, excluding external reviews.
 * Returns:  array of array('label': string, 'url': string, 'language': array[]))
 
 ### award()
