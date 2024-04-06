@@ -135,6 +135,10 @@ List of all methods, with descriptions and what data they return
 * text: string
 * )
 
+### extSites()
+* This method gets external websites with info of this title, excluding external reviews.
+* Returns:  array of array('label': string, 'url': string, 'language': array[]))
+
 ### award()
 * This method gets all awards for a person
 * Sort is fixed by: PRESTIGIOUS, order: DESC (prestigious first, highest first, just like the imdb awards page)
