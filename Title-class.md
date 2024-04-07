@@ -132,6 +132,22 @@ List of all methods, with descriptions and what data they return
 * This method gets all composers of this title
 * Returns array of array(imdb: string , name: string , role: string)
 
+### stunts()
+* This method gets all stunts credits of this title
+* Returns array of array(imdb: string , name: string , role: string)
+
+### thanks()
+* This method gets all thanks credits of this title
+* Returns array of array(imdb: string , name: string , role: string)
+
+### visualEffects()
+* This method gets all Visual Effects credits of this title
+* Returns array of array(imdb: string , name: string , role: string)
+
+### specialEffects()
+* This method gets all Special Effects credits of this title
+* Returns array of array(imdb: string , name: string , role: string)
+
 ### crazyCredit()
 * This method gets all crazy credits of this title
 * Returns array() with each index a crazy credit
