@@ -338,3 +338,11 @@ List of all methods, with descriptions and what data they return
 ### camera()
 * This method gets all camera types used in this title
 * Returns array of array(type: string, attributes: array())
+
+### checkRedirect()
+* This method is a helper that Checks if imdbid is redirected to another id or not.
+* It sometimes happens that imdb redirects an existing id to a new id.
+* If user uses search class this check isn't necessary as the returned results already contain a possible new imdbid
+* @var $this->imdbID The imdbid used to call this class
+* @var $titleImdbId the returned imdbid from Graphql call (in some cases this can be different)
+* @return $titleImdbId (the new redirected imdbId) or false (no redirect)
