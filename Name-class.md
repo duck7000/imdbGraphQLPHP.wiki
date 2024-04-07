@@ -201,3 +201,11 @@ List of all methods, with descriptions and what data they return
 * characters: array(string),
 * jobs: array(string)
 * )
+
+### checkRedirect()
+* This method is a helper that checks if imdbid is redirected to another id or not.
+* It sometimes happens that imdb redirects an existing id to a new id.
+* If user uses search class this check isn't necessary as the returned results already contain a possible new imdbid
+* @var $this->imdbID The imdbid used to call this class
+* @var $nameImdbId the returned imdbid from Graphql call (in some cases this can be different)
+* @return $nameImdbId (the new redirected imdbId) or false (no redirect)
