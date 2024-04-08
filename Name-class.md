@@ -6,12 +6,9 @@ List of all methods, with descriptions and what data they return
 
 ### photo()
 * This method gets person image:
-* small (height 98px, default)
-* medium (height 931px)
-* large (maximum available)
-* @parameter $size small, medium, large
+* @parameter $thumb boolean true: thumbnail height 98px (default), false: large (max 1000 pixels)
 * Returns string URL
-* Note if url from small or medium results in 404 or 401 (this will be checked) the full image url is returned!
+* Note if url from thumb results in 404 or 401 (this will be checked) the full image url is returned! (be aware this can be huge)
 
 ### birthname()
 * This method gets person birth name
