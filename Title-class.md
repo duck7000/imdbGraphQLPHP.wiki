@@ -64,7 +64,7 @@ List of all methods, with descriptions and what data they return
 
 ### photo()
 * This method gets the main photo image url for thumbnail or full size
-* thumbnail is cropped from center, 190x281 pixels, full is untouched
+* thumbnail is cropped from center, 190x281 pixels, full is max 1000 pixels
 * Returns string url or false
 
 ### country()
