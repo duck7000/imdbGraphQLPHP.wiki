@@ -114,7 +114,7 @@ List of all methods, with descriptions and what data they return
 
 ### director()
 * This method gets all directors of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , episode: array(total, year, endYear))
 
 ### cinematographer()
 * This method gets all cinematographers of this title
@@ -130,7 +130,7 @@ List of all methods, with descriptions and what data they return
 
 ### composer()
 * This method gets all composers of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , episode: array(total, year, endYear))
 
 ### stunts()
 * This method gets all stunts credits of this title
