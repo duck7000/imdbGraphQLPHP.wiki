@@ -118,7 +118,7 @@ List of all methods, with descriptions and what data they return
 
 ### cinematographer()
 * This method gets all cinematographers of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , episode: array(total, year, endYear))
 
 ### writer()
 * This method gets all writers of this title
@@ -126,7 +126,7 @@ List of all methods, with descriptions and what data they return
 
 ### producer()
 * This method gets all producers of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , jobs: array[], episode: array(total, year, endYear))
 
 ### composer()
 * This method gets all composers of this title
@@ -134,19 +134,19 @@ List of all methods, with descriptions and what data they return
 
 ### stunts()
 * This method gets all stunts credits of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , jobs: array[], episode: array(total, year, endYear))
 
 ### thanks()
 * This method gets all thanks credits of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , jobs: array[], episode: array(total, year, endYear))
 
 ### visualEffects()
 * This method gets all Visual Effects credits of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , jobs: array[], episode: array(total, year, endYear))
 
 ### specialEffects()
 * This method gets all Special Effects credits of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , jobs: array[], episode: array(total, year, endYear))
 
 ### crazyCredit()
 * This method gets all crazy credits of this title
