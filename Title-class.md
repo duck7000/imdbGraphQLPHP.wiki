@@ -122,7 +122,7 @@ List of all methods, with descriptions and what data they return
 
 ### writer()
 * This method gets all writers of this title
-* Returns array of array(imdb: string , name: string , role: string)
+* Returns array of array(imdb: string , name: string , jobs: array[])
 
 ### producer()
 * This method gets all producers of this title
