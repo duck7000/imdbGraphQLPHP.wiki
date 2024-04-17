@@ -357,4 +357,9 @@ List of all methods, with descriptions and what data they return
 * If user uses search class this check isn't necessary as the returned results already contain a possible new imdbid
 * @var $this->imdbID The imdbid used to call this class
 * @var $titleImdbId the returned imdbid from Graphql call (in some cases this can be different)
-* @return $titleImdbId (the new redirected imdbId) or false (no redirect)
+* @return $titleImdbId (the new redirected imdbId) or false (no redirect)<br>
+Extra info about this:
+
+> IMDb data is constantly being updated, both with the addition of new data and enhancement of the quality of existing data. While there is only ever one unique IMDb identifier, there are, on occasion, instances where there might be duplicate entries for the same entity. This could happen, for instance, if multiple users have contributed data for the same entity (e.g. the same person) under different identifiers (e.g. different name ids). In this case IMDb maintains both identifiers in the data set, effectively duplicating the data. This allows you to continue using any matching you have between IMDb identifiers and other identifiers. To identify when this is the case a remappedTo field is included in the bulk data sets and the title.meta.canonicalId and name.meta.canonicalId field is included in the API. From these fields, you get the new preferred identifier for that entity.
+
+> The Big Bang Theory pilot episode has multiple Title ID entries referring to the same episode: tt1044014 (the Title ID that has been remapped) and tt0775431 (the preferred Title ID). When you retrieve either the remappedTo value from the Bulk Data or the title.meta.canonicalId for Title ID tt1044014, you will receive the preferred Title ID tt0775431.
