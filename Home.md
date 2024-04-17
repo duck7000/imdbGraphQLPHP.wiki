@@ -53,6 +53,10 @@ Caching is based on per method, when cache is enabled every method will create a
 * $cacheConvertZip = false; (set to true if you have used gzip in the past but now want to use zip)
 * $cacheExpire = 604800; (default cache time in seconds) 604800 == 7 days
 
+### Logger
+To enable logger set the config option $debug to true<br>
+Logger only works (at the moment) for the return of GraphQL API call is correct or not
+
 
 
 
