@@ -280,6 +280,7 @@ List of all methods, with descriptions and what data they return
 * This method gets (default 6) photo’s from photo page of this title
 * thumbnail is cropped from center, 100x100
 * @parameter $amount controls how many photos are returned (max 9999)
+* @parameter $thumb boolean, true: thumbnail cropped from center 100x100 pixels false: untouched max 1000 pixels
 * Returns array of strings image urls
 
 ### trailer()
