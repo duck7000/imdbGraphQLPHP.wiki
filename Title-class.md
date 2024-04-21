@@ -172,6 +172,7 @@ List of all methods, with descriptions and what data they return
 
 ### goof()
 * This method gets all goofs from goofs page of this title
+* @param $spoil false: exclude spoilers, true: include spoilers
 * Returns array of array(type: string , content: string)
 
 ### quote()
