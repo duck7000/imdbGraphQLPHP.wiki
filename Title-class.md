@@ -182,7 +182,7 @@ List of all methods, with descriptions and what data they return
 ### trivia()
 * This method gets all trivia from trivia page of this title. Default spoilers are excluded.
 * @param $spoil false: exclude spoilers, true: include spoilers
-* @return array (array[categoryId] of array[content, trademark, isSpoiler]
+* @return array (array[categoryId] of array[content, names: array(name, id), trademark, isSpoiler]
 
 ### soundtrack()
 * This method gets all soundtracks listed at the soundtrack page of this title.
