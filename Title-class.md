@@ -73,7 +73,7 @@ List of all methods, with descriptions and what data they return
 
 ### alsoknow()
 * This method gets title alternative names based on different countries as shown on release info page. First item in output array will be               original title
-* Returns array of array(title: string, country: string|unknown)
+* @return array<array{title: string, country: string|Unknown, countryId: string, language: string, languageId: string, comment: array()}>
 * Ordered Ascending by Country
 
 ### releaseDate()
