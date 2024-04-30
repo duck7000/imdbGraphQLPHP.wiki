@@ -123,6 +123,7 @@ List of all methods, with descriptions and what data they return
 ### writer()
 * This method gets all writers of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Note: episode info is not accurate for each writer, it reflects the whole series for this writer (this is a bug in graphql query but i can't seem to fix that) So best not using this.
 
 ### producer()
 * This method gets all producers of this title
