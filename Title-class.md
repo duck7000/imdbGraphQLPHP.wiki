@@ -354,6 +354,10 @@ List of all methods, with descriptions and what data they return
 * This method gets all camera types used in this title
 * Returns array of array(type: string, attributes: array())
 
+### featuredReview()
+* This method gets 5 featured reviews of a title. (only 5 available)
+* Returns:  array of array(authorNickName|string, authorRating|int, summaryText|string, reviewText|string, submissionDate|iso date string)
+
 ### checkRedirect()
 * This method is a helper that Checks if imdbid is redirected to another id or not.
 * It sometimes happens that imdb redirects an existing id to a new id.
