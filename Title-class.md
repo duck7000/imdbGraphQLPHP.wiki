@@ -358,6 +358,10 @@ List of all methods, with descriptions and what data they return
 * This method gets 5 featured reviews of a title. (only 5 available)
 * Returns:  array of array(authorNickName|string, authorRating|int, summaryText|string, reviewText|string, submissionDate|iso date string)
 
+### isAdult()
+* This method gets adult status of this title
+* Returns boolean
+
 ### checkRedirect()
 * This method is a helper that Checks if imdbid is redirected to another id or not.
 * It sometimes happens that imdb redirects an existing id to a new id.
