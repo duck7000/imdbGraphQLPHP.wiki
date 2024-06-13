@@ -188,7 +188,6 @@ List of all methods, with descriptions and what data they return
 ### soundtrack()
 * This method gets all soundtracks listed at the soundtrack page of this title.
 * Returns array of array(soundtrack: string|Unknown , credits: array of strings, creditSplit array(creditType: string, name: string, id: string) array comments())
-* Soundtrack Title will be converted to upper class words (some titles are all uppercase..)
 * result array looks like this
 >       Array(
 >        [0] => Array
