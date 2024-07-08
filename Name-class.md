@@ -171,6 +171,8 @@ List of all methods, with descriptions and what data they return
     * titleId Id of the credited title
     * titleName Name of the credited title
     * titleNote Any comments added
+    * [titleFullImageUrl] => https://m.media-amazon.com/images/M/MV5BMTg3ODY2ODM3OF5BMl5BanBnXkFtZTYwOTQ5NTM3._V1_.jpg
+    * [titleThumbImageUrl] => https://m.media-amazon.com/images/M/MV5BMTg3ODY2ODM3OF5BMl5BanBnXkFtZTYwOTQ5NTM3._V1_QL75_SX281_.jpg
 * awardNotes: Any notes like Based on the novel
 * awardOutcome: Like Nominee or Winner
 * total array
