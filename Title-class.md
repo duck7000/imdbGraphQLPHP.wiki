@@ -114,40 +114,40 @@ List of all methods, with descriptions and what data they return
 
 ### director()
 * This method gets all directors of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 
 ### cinematographer()
 * This method gets all cinematographers of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 
 ### writer()
 * This method gets all writers of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 * Note: episode info is not accurate for each writer, it reflects the whole series for this writer (this is a bug in graphql query but i can't seem to fix that) So best not using this.
 
 ### producer()
 * This method gets all producers of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 
 ### composer()
 * This method gets all composers of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 
 ### stunts()
 * This method gets all stunts credits of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 
 ### thanks()
 * This method gets all thanks credits of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 
 ### visualEffects()
 * This method gets all Visual Effects credits of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 
 ### specialEffects()
 * This method gets all Special Effects credits of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear))
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 
 ### crazyCredit()
 * This method gets all crazy credits of this title
