@@ -55,8 +55,8 @@ List of all methods, with descriptions and what data they return
 * Returns array (array[0..n] of strings) for each language
 
 ### genre()
-* This method gets all genres this title is registered for
-* Returns array (array[0..n] of strings) for each genre
+* This method gets all main and sub genres this title is registered for
+* Returns array genres (array[0..n] of mainGenre| string, subGenre| array())
 
 ### plotoutline()
 * This method gets the main Plot outline for this movie as displayed on top of title page.
