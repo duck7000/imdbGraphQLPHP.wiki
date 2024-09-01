@@ -1,4 +1,4 @@
-Welcome to the imdbphp6 wiki!
+Welcome to the imdbGraphQLPHP wiki!
 
 About localization that recently been added.<br>
 First of all a big thanks to @paxter for his help to make this possible!<br>
