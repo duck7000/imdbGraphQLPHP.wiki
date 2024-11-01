@@ -30,15 +30,15 @@ List of all methods, with descriptions and what data they return
 
 ### votes()
 * This method gets imdb rating votes as displayed on title page
-* Returns int or 0
+* Returns int
 
 ### metacritic()
 * This method gets metacritic rank as displayed on title page
-* Returns int or 0
+* Returns int
 
 ### rank()
-* This method gets the current popularity rank, changedirection and difference with the previous rank of a title.
-* Returns:  array(currentRank: int, changeDirection: enum (string?), difference: int)
+* This method gets the current popularity rank, change direction and difference with the previous rank of a title.
+* Returns:  array(currentRank: int, changeDirection: string, difference: int)
 
 ### faq()
 * This method gets all frequently asked questions of a title. It includes questions without a answer
