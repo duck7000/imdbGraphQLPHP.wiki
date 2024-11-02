@@ -48,7 +48,7 @@ List of all methods, with descriptions and what data they return
 ### recommendation()
 * This method gets 12 recommended titles related to the current title.
 * Image thumbnail is cropped from center, 140x207 pixels
-* Returns:  array of array(title: string, imdbid: numeric string, rating: int| null, img: string|'', year: int|null)
+* Returns:  array of array(title: string, imdbid: string, rating: int, img: string, year: int)
 
 ### language()
 * This method gets all languages spoken in this title
