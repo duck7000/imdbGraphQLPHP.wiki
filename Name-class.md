@@ -28,6 +28,7 @@ List of all methods, with descriptions and what data they return
 * day: int,
 * month: string (month name),
 * mon: int (month number),
+* year: int
 * place: string (birth location)
 
 ### died()
@@ -36,6 +37,7 @@ List of all methods, with descriptions and what data they return
 * day: int,
 * month: string (month name),
 * mon: int (month number),
+* year: int
 * place: string (birth location),
 * cause: string,
 * status: string (ALIVE,DEAD or PRESUMED_DEAD)
