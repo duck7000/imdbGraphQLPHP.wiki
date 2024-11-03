@@ -319,7 +319,7 @@ List of all methods, with descriptions and what data they return
 >           There are even more..
 
 * Returns array[festivalName][0..n] of  of array(
-* awardYear: The year of the event
+* awardYear: int (-1 if no data) The year of the event
 * awardWinner: Bool true or false True if won
 * awardCategory: The category from the award like best actor
 * awardName: Name of the award like Oscar
