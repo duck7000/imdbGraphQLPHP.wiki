@@ -167,10 +167,6 @@ List of all methods, with descriptions and what data they return
 * episode: int can be episodenumber can be 0( pilot episode) or -1 (unknown)
 * imgUrl: string image url))
 
-### isOngoing()
-* This method gets info about if a tv series is ongoing or ended.
-* Returns true (still running), false (ended) or null (not a tv series)
-
 ### goof()
 * This method gets all goofs from goofs page of this title
 * @param $spoil false: exclude spoilers, true: include spoilers
@@ -262,11 +258,11 @@ List of all methods, with descriptions and what data they return
 
 ### budget()
 * This method gets production budget
-* Returns array(amount, currency)
+* Returns array(amount: int, currency: string)
 
 ### gross()
 * This method gets Info about Grosses, ranked by amount
-* Returns array (area type, amount, currency)
+* Returns array (areatype: string, amount: int, currency: string)
 * area type: part of the world for this gross (world wide, domestic etc)
 
 ### keyword()
