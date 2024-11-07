@@ -167,6 +167,10 @@ List of all methods, with descriptions and what data they return
 * episode: int can be episodenumber can be 0( pilot episode) or -1 (unknown)
 * imgUrl: string image url))
 
+### isOngoing()
+* This method returns whether a tvseries is ended or still running.
+* @return boolean true: still running, false: ended or NULL (not a tv series)
+
 ### goof()
 * This method gets all goofs from goofs page of this title
 * @param $spoil false: exclude spoilers, true: include spoilers
