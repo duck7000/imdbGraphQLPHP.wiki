@@ -9,7 +9,7 @@ Calling advancedSearch without any parameters returns empty array, no point to s
 ### Calling the class
 
 `$imdb = new \Imdb\TitleSearchAdvanced();`<br>
-`$results = $imdb->advancedSearch($searchTerms, $genres, $types, $creditId, $startDate, $endDate, $countryId, $languageId);`
+`$results = $imdb->advancedSearch($searchTerms, $genres, $types, $creditId, $startDate, $endDate, $countryId, $languageId, $keywords);`
 
 ### Options
 There are 3 options in config:<br>
@@ -111,6 +111,8 @@ SortOrder: "ASC" (default: "ASC")<br>
 
 * languageId: iso 639 Language code like "en" or "en,de" (separate by comma)
 >              Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes
+
+* keywords: like "sex" or "sex,drugs" (separate by comma)
 
 ### Results
 
