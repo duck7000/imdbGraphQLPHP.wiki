@@ -10,7 +10,7 @@ It returns an array of titles<br>
 
 ### recentVideo()
 * It will return max 100 items (more is not possible)<br>
-* playbackUrl is playable in browser.
+* playbackUrl is playable in browser.<br>
 @ return Array[] of array<br>
 >    [videoId] =>       (string or NULL) without vi<br>
 >    [titleId] =>       (string or NULL) without tt<br>
