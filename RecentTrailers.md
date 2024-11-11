@@ -3,6 +3,11 @@ This describes the working of RecentTrailers class with description of the used 
 RecentTrailers class get lists of recently added trailers like IMDb displays on their trailers page: https://www.imdb.com/trailers/
 It returns an array of titles<br>
 
+### Calling the class
+
+`$imdb = new \Imdb\RecentTrailers();`<br>
+`$results = $imdb->recentVideo();`
+
 ### recentVideo()
 * It will return max 100 items (more is not possible)<br>
 * playbackUrl is playable in browser.
