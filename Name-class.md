@@ -6,9 +6,9 @@ List of all methods, with descriptions and what data they return
 
 ### photo()
 * This method gets person image:
-* @parameter $thumb boolean true: thumbnail height 98px (default), false: large (max 1000 pixels)
-* Returns string URL
-* Note if url from thumb results in 404 or 401 (this will be checked) the full image url is returned! (be aware this can be huge)
+* @parameter $thumb boolean true: thumbnail (Default: 140x207), false: large (max 1000 pixels)
+* @note thumbnail width and height are in config, keep ratio in mind when changing
+* Returns string URL or false
 
 ### birthname()
 * This method gets person birth name
@@ -48,7 +48,7 @@ List of all methods, with descriptions and what data they return
 
 ### rank()
 * This method gets the current popularity rank, changedirection and difference with the previous rank of a person.
-* Returns:  array(currentRank: int, changeDirection: string, difference: int (-1 if no data))
+* Returns:  array(currentRank: int, changeDirection: string, difference: int (null if no data))
 
 ### height()
 * This method gets person height, metric (in meters) and imperial (in feet and inches)
@@ -186,7 +186,7 @@ List of all methods, with descriptions and what data they return
 * Returns array of array(
 * title: string,
 * titleId: string,
-* titleYear: int,
+* titleYear: int|null,
 * titleEndYear: int|null,
 * titleCharacters: array(string)
 * )
@@ -199,7 +199,7 @@ List of all methods, with descriptions and what data they return
 * titleId: string,
 * titleName: string,
 * titleType: string,
-* year: int,
+* year: int|null,
 * endYear: int|null,
 * characters: array(string),
 * jobs: array(string)
