@@ -48,6 +48,7 @@ List of all methods, with descriptions and what data they return
 ### recommendation()
 * This method gets 12 recommended titles related to the current title.
 * Image thumbnail is cropped from center, 140x207 pixels
+* @note thumbnail width and height are in config, keep ratio in mind when changing!
 * Returns:  array of array(title: string, imdbid: string, rating: int, img: string, year: int)
 
 ### language()
@@ -65,6 +66,7 @@ List of all methods, with descriptions and what data they return
 ### photo()
 * This method gets the main photo image url for thumbnail or full size
 * thumbnail is cropped from center, 190x281 pixels, full is max 1000 pixels
+* @note thumbnail width and height are in config, keep ratio in mind when changing!
 * Returns string url or false
 
 ### country()
@@ -156,6 +158,7 @@ List of all methods, with descriptions and what data they return
 ### episode()
 * This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown)
 * @param $thumb boolean true: thumbnail is cropped from center, 190x281 pixels, false: full is max 1000 pixels
+* @note thumbnail width and height are in config, keep ratio in mind when changing!
 * @param $yearbased This gives user control if returned episodes are yearbased or season based, default: season based
 * Returns  array episodes (array[0..n] of array(
 * imdb: string
@@ -280,6 +283,7 @@ List of all methods, with descriptions and what data they return
 ### mainphoto()
 * This method gets (default 6) photo’s from photo page of this title
 * thumbnail is cropped from center, 100x100
+* @note thumbnail width and height are in config, keep ratio square when changing!
 * @parameter $amount controls how many photos are returned (max 9999)
 * @parameter $thumb boolean, true: thumbnail cropped from center 100x100 pixels false: untouched max 1000 pixels
 * Returns array of strings image urls
