@@ -14,7 +14,7 @@ Return array contains this fields:<br>
 * movieType     (string)<br>
 * year          (int)<br>
 * endYear       (int)<br>
-* imgThumb      (string)<br>
+* imgThumb      (string) 140x207<br>
 * imgFull       (string)<br>
 * runtime       (int)<br>
 * rating        (float)<br>
