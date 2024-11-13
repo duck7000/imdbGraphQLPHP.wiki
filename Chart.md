@@ -9,13 +9,7 @@ This defines which type of list is return like movie or tv shows<br>
 Default is set to movies<br>
 Possible values for $listType:<br>
 >     * BOTTOM_100          (Overall IMDb Bottom 100 Feature List)
->     * TOP_50_BENGALI      (Top 50 Bengali Feature List)
->     * TOP_50_MALAYALAM    (Top 50 Malayalam Feature List)
->     * TOP_50_TAMIL        (Top 50 Tamil Feature List)
->     * TOP_50_TELUGU       (Top 50 Telugu Feature List)
 >     * TOP_250             (Overall IMDb Top 250 Feature List) (Default)
->     * TOP_250_ENGLISH     (Top 250 English Feature List)
->     * TOP_250_INDIA       (Top 250 Indian Feature List)
 >     * TOP_250_TV          (Overall IMDb Top 250 TV List)
 
 * @parameter $thumb<br>
