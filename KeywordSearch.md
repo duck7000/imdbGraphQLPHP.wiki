@@ -9,7 +9,7 @@ https://www.imdb.com/find/?s=kw&q=nihilism
 `$results = $imdb->searchKeyword("nihilism");`
 
 ### Config Option:
-* $keywordSearchAmount: 250 (this limits the search results, default: 250)<br>
+* $keywordSearchAmount: 30 (this limits the search results, default: 30)<br>
 * Range: 1-9999
 
 ### Search parameters
