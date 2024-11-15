@@ -12,14 +12,19 @@ It returns a array of titles found within the given date span with a (possible?)
 
 * @parameter $filter<br>This defines if disablePopularityFilter is set or not<br>Set to true shows all releases<br>Set to false only returns popular releases so the results within the given date span are far less in that case.<br>Default is set to true
 
-* @parameter $thumb<br>This defines if imgUrl contains thumb or full image.<br>Set to true gets thumb image url (50x74)<br>Set to false gets full image url (can be very large in pixels and storage size)<br>Default is set to true
+* Thumbnail width and height can be set in config, keep ratio in mind (default: 50x74 pixels)
 
 * There seems to be a limit of 100 titles in the documentation but getting more titles seems to be possible. Maybe this limit has to do whether $filter is set or not?
 
-Return array contains this fields:<br>
-* title (string)<br>
-* imdbid (string)<br>
-* releaseDate array(day|null, mon|null, year|null)<br>
-* genres array()<br>
-* cast array()<br>
-* imgUrl (string)<br>
+* @return array categorized by release date ASC
+*      [11-15-2024] => (array)
+*          [0] => Array
+*              [title] =>  (string) Red One
+*              [imdbid] => (string) 14948432
+*              [genres] => (array)
+*                  [0] =>      (string) Action
+*                  [1] =>      (string) Adventure
+*              [cast] => Array
+*                  [0] =>      (string) Dwayne Johnson
+*                  [1] =>      (string) Chris Evans
+*              [imgUrl] => (string) https://m.media-amazon.com/images/M/MV5Bc@._V1_QL75_SX50_CR0,0,50,74_.jpg
