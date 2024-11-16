@@ -4,6 +4,11 @@ Chart class get top250 or Most Popular lists of movie and tv shows releases like
 It returns a array of titles<br>
 Thumbnail width and height are now set in config, one setting for all methods!
 
+### Calling the class
+
+`$imdb = new \Imdb\Chart();`<br>
+`$results = $imdb->top250Title("TOP_250");`
+
 ### top250Title()
 * @parameter $listType<br>
 This defines which type of list is return like movie or tv shows<br>
