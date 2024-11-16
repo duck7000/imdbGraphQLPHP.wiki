@@ -9,7 +9,7 @@ Thumbnail width and height are now set in config, one setting for all methods!
 `$imdb = new \Imdb\Chart();`<br>
 `$results = $imdb->top250Title("TOP_250");`
 
-### top250Title()
+### top250Title($listType)
 * @parameter $listType<br>
 This defines which type of list is return like movie or tv shows<br>
 Default is set to movies<br>
@@ -71,3 +71,27 @@ Possible values for $listType:<br>
 *                  [title] => Eega
 *                  [year] => 2012
 *              [imgUrl] =>     (string) (140x207 set in config)
+
+### mostPopularTitle($listType)
+* This will get most popular Titles
+* @parameter $listType<br>
+This defines which type of list is return like movie or tv shows<br>
+Default is set to "TOP_RATED_MOVIES"<br>
+Possible values for $listType:<br>
+>     LOWEST_RATED_MOVIES (Lowest Rated IMDb Bottom List)
+>     MOST_POPULAR_MOVIES (Most Popular IMDb Movies List)
+>     MOST_POPULAR_TV_SHOWS (Most Popular IMDb TV List)
+>     TOP_RATED_MOVIES (Top Rated IMDb Movies List)
+>     TOP_RATED_ENGLISH_MOVIES (Top Rated English IMDb Movies List)
+>     TOP_RATED_TV_SHOWS (Top Rated IMDb TV List)
+
+@ return Array[] of array<br>
+>           [title] =>              (string) The Substance
+>           [imdbid] =>             (string) 17526714
+>           [year] =>               (int) 2024
+>           [runtimeSeconds] =>     (int) 8460
+>           [runtimeText] =>        (string) 2h 21m
+>           [rank] =>               (int) 1
+>           [rating] =>             (float) 7.5
+>           [votes] =>              (int) 124556
+>           [imgUrl] =>             (string) (140x207 set in config)
