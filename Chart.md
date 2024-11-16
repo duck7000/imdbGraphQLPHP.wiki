@@ -45,3 +45,24 @@ Possible values for $listType:<br>
 *                  [title] => Eega
 *                  [year] => 2012
 *              [imgUrl] =>     (string) (140x207 set in config)
+
+### mostPopularName()
+* This will get most popular names list, as seen on https://www.imdb.com/chart/starmeter/<br>
+
+@ return Array[] of array<br>
+*      [0] => Array
+*              [name] =>       (string) jenifer lopez
+*              [imdbid] =>     (string) 0903747
+*              [rank] =>       (int)1
+*              [credits] =>    (array)
+*                  [0] => Actress
+*                  [1] => Producer
+*                  [2] => Director
+*                  [3] => Writer
+*                  [4] => Self
+*                  [5] => Thanks
+*              [knownFor] =>   (array)
+*                  [id] => 2258337
+*                  [title] => Eega
+*                  [year] => 2012
+*              [imgUrl] =>     (string) (140x207 set in config)
