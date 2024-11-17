@@ -12,14 +12,15 @@ It returns an array of titles<br>
 * It will return max 100 items (more is not possible)<br>
 * playbackUrl is playable in browser.<br>
 > @ return Array[] of array<br>
->    [videoId] =>       (string or NULL) without vi<br>
->    [titleId] =>       (string or NULL) without tt<br>
->    [title] =>         (string or NULL) title where this trailer belongs to<br>
->    [runtime] =>       (int or NULL)    in seconds<br>
->    [playbackUrl] =>   (string or NULL) url will playback in browser<br>
->    [thumbnailUrl] =>  (string or NULL) thumbnail (140x207) image url of the title<br>
->    [releaseDate] =>   (string or NULL) date string like December 4, 2024<br>
->    [contentType] =>   (string or NULL) like Trailer Season 1 [OV]<br>
+>    [videoId] =>            (string or NULL) without vi<br>
+>    [titleId] =>            (string or NULL) without tt<br>
+>    [title] =>              (string or NULL) title where this trailer belongs to<br>
+>    [trailerCreateDate] =>  (string iso date) 2024-11-17T13:16:18.708Z
+>    [runtime] =>            (int or NULL)    in seconds<br>
+>    [playbackUrl] =>        (string or NULL) url will playback in browser<br>
+>    [thumbnailUrl] =>       (string or NULL) thumbnail (140x207) image url of the title<br>
+>    [releaseDate] =>        (string or NULL) date string like December 4, 2024<br>
+>    [contentType] =>        (string or NULL) like Trailer Season 1 [OV]<br>
 
 
 ### trendingVideo()
