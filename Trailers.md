@@ -15,7 +15,7 @@ It returns an array of titles<br>
 >    [videoId] =>            (string or NULL) without vi<br>
 >    [titleId] =>            (string or NULL) without tt<br>
 >    [title] =>              (string or NULL) title where this trailer belongs to<br>
->    [trailerCreateDate] =>  (string iso date) 2024-11-17T13:16:18.708Z
+>    [trailerCreateDate] =>  (string iso date) 2024-11-17T13:16:18.708Z<br>
 >    [trailerRuntime] =>     (int or NULL)    in seconds<br>
 >    [playbackUrl] =>        (string or NULL) url will playback in browser<br>
 >    [thumbnailUrl] =>       (string or NULL) thumbnail (140x207) image url of the title<br>
