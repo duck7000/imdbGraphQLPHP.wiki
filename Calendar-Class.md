@@ -12,7 +12,7 @@ It returns a array of titles found within the given date span with a (possible?)
 
 * @parameter $filter<br>This defines if disablePopularityFilter is set or not<br>Set to true shows all releases<br>Set to false only returns popular releases so the results within the given date span are far less in that case.<br>Default is set to true
 
-* Thumbnail width and height can be set in config, keep ratio in mind (default: 50x74 pixels)
+* Thumbnail width and height can be set in config, keep ratio in mind (default: 140x207 pixels)
 
 * There seems to be a limit of 100 titles in the documentation but getting more titles seems to be possible. Maybe this limit has to do whether $filter is set or not?
 
