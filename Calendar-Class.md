@@ -27,7 +27,7 @@ It returns a array of titles found within the given date span with a (possible?)
 *              [cast] => Array
 *                  [0] =>      (string) Dwayne Johnson
 *                  [1] =>      (string) Chris Evans
-*              [imgUrl] => (string) https://m.media-amazon.com/images/M/MV5Bc@._V1_QL75_SX50_CR0,0,50,74_.jpg
+*              [imgUrl] => (string) thumbnail 140x207 set in config
 
 ### comingSoonStreaming()
 * Get upcoming releases from big streaming providers for current month.
@@ -61,7 +61,7 @@ It returns a array of titles found within the given date span with a (possible?)
 *          [metacritic] =>     (int) 75
 *          [plot] =>           (string)
 *          [thumbUrl] =>       (string) thumbnail 140x207 set in config
-*          [credits] => Array() categorized by index like Stars and Director max 3 elements in each category
+*          [credits] => Array() categorized by index like Stars and Director max 3 elements
 *              [Director] => Array()
 *                  [0] => Array()
 *                      [nameId] => (string) 4638466 (without nm)
