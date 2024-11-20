@@ -59,8 +59,8 @@ It returns a array of titles found within the given date span with a (possible?)
 *          [rating] =>         (float) 6.7
 *          [votes] =>          (int) 36
 *          [metacritic] =>     (int) 75
-*          [plot] =>           (string) Barbie's embark on an adventure-packed journey across Europe to rescue two stolen horses.
-*          [thumbUrl] =>       (string) https://m.media-amazon.com/images/M/MVkFqcGc@._V1_QL75_SX140_CR0,2,140,207_.jpg
+*          [plot] =>           (string)
+*          [thumbUrl] =>       (string) thumbnail 140x207 set in config
 *          [credits] => Array() categorized by index like Stars and Director max 3 elements in each category
 *              [Director] => Array()
 *                  [0] => Array()
