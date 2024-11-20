@@ -39,6 +39,7 @@ It returns a array of titles found within the given date span with a (possible?)
 *      549641648 (Prime Video)
 *      549359815 (Disney+)
 *      549124072 (Hulu)
+*      549641648 (Amazon Prime)
 *      544306775 (TV and Streaming Calendar for current month for all providers)
 * @config options
 *      $streamSortBy, $streamSortOrder, $calendarThumbnailWidth, $calendarThumbnailHeight
