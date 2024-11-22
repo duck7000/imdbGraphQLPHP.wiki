@@ -86,6 +86,19 @@ List of all methods, with descriptions and what data they return
 * This method Gets the MPAA rating / Parental Guidance / Age rating for this title by country
 * Returns array of array(country: string , rating: string ,comment: array())
 
+### parentsGuide()
+* This method Gets Info for parents like Violence, Drugs. Alcohol etc
+* @param $spoil boolean true: spoilers included, false: spoilers not included
+* Returns array() categorized array of array()
+*  [nudity] => Array
+*      [severity] =>           (string) None (like mild,severe,none etc)
+*      [severityVotedFor] =>   (int) 34 (how many people voted for this severity)
+*      [totalSeverityVotes] => (int) 64 (total amount of voters)
+*      [guideItems] => Array()
+*          [0] => Array()
+*              [isSpoiler] => (boolean) (true: include spoilers, false: exclude spoilers)
+*              [guideText] => (string) A couple in swimwear are seen lying in a sexualised pose together.
+
 ### top250()
 * This method gets the position of a movie or tv show in the top 250 ranked movies or tv shows
 * Returns int or 0
