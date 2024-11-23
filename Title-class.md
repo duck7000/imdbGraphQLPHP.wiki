@@ -96,7 +96,7 @@ List of all methods, with descriptions and what data they return
 *      [totalSeverityVotes] => (int) 64 (total amount of voters)
 *      [guideItems] => Array()
 *          [0] => Array()
-*              [isSpoiler] => (boolean) (true: include spoilers, false: exclude spoilers)
+*              [isSpoiler] => (boolean) (indicates if entry is a spoiler or not)
 *              [guideText] => (string) A couple in swimwear are seen lying in a sexualised pose together.
 
 ### top250()
