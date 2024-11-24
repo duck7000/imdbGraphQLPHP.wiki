@@ -17,7 +17,7 @@ nameSortBy: default: "POPULARITY"<br>
 *    BIRTH_DATE  (Sort names based on their birth date)<br>
 *    DEATH_DATE  (Sort names based on their death date)<br>
 *    NAME Sort   (Names alphabetically)<br>
-*    POPULARITY  (Sort Names based on their starMeterCurrentWeekRank) (ASC: Lower popularity score means that the name is more popular)<br>
+*    POPULARITY  (Sort Names based on their starMeterCurrentWeekRank)<br>
 
 SortOrder: "ASC" (default: "ASC")<br>
 *    ASC   (Ascending order e.g. 1,2,3)    
