@@ -57,7 +57,7 @@ return array() of array()<br>
 
 *    array()
 *        [totalFoundResults] => (int) 2 Total search query result,not the total returned results!
-                                        limited by config nameSearchAdvancedAmount
+                                        Returned results will be limited by config nameSearchAdvancedAmount
 *        [names] => Array()
 *            [0] => Array()
 *                [imdbid] => (string) 0001228 (without nm)
