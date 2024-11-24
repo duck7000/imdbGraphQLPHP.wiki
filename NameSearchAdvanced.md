@@ -36,17 +36,17 @@ nameSearchAdvancedThumbnailHeight: Default: 207, can be set to just about anythi
 
 * birthDay: like (month-day (iso)) "--11-19" or "11-19" (both are supported) Can be combined with birthDateRange
 
-* birthDateRange: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01' (year-month-day)<br>
+* birthDateRange: Search on specific start and/or end date. Dates in iso form: '1950-01-01' (year-month-day)<br>
 >            $birthDateRangeStart: if provided search start at this date until present date (1950 - present date)
 >            $birthDateRangeEnd: if provided search start at this date and earlier (1955 - older)
->            If both $birthDateRangeStart and $birthDateRangeEnd are provided search will be limited within this date period
+>            If both $birthDateRangeStart and $birthDateRangeEnd search will be limited within this date period
 >            If no $birthDateRangeStart or $birthDateRangeEnd is provided search within all dates is used
 >            Can be combined with birthDay.
 
-* deathDateRange: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01' (year-month-day)<br>
+* deathDateRange: Search on specific start and/or end date. Dates in iso form: '1950-01-01' (year-month-day)<br>
 >            $deathDateRangeStart: if provided search start at this date until present date (1950 - present date)
 >            $deathDateRangeEnd: if provided search start at this date and earlier (1955 - older)
->            If both $deathDateRangeStart and $deathDateRangeEnd are provided search will be limited within this date period
+>            If both $deathDateRangeStart and $deathDateRangeEnd search will be limited within this date period
 >            If no $deathDateRangeStart or $deathDateRangeEnd is provided search within all dates is used
 
 * birthPlace: string birthplace like "Amsterdam"
