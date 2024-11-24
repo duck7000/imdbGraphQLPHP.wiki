@@ -1,5 +1,6 @@
 ### Description of the working
 You can use this class to make advanced names searches on imdb GraphQL API<br>
+Adult Names are included.<br>
 
 The default parameters are all empty as you need to provide search input.<br>
 Calling advancedNameSearch without any parameters returns empty array, no point to search, so at least one parameter has to be provided!<br>
