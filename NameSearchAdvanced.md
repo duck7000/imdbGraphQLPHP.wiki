@@ -56,7 +56,8 @@ nameSearchAdvancedThumbnailHeight: Default: 207, can be set to just about anythi
 return array() of array()<br>
 
 *    array()
-*        [totalFoundResults] => (int) 2 Total search query result,not the total returned results! limited by config nameSearchAdvancedAmount
+*        [totalFoundResults] => (int) 2 Total search query result,not the total returned results!
+                                        limited by config nameSearchAdvancedAmount
 *        [names] => Array()
 *            [0] => Array()
 *                [imdbid] => (string) 0001228 (without nm)
