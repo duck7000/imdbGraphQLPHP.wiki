@@ -303,11 +303,23 @@ List of all methods, with descriptions and what data they return
 
 ### trailer()
 * This method gets trailer urls and image urls from trailer page of this title
-* Thumbnail is cropped, 200x150 pixels
 * @param $amount (int) controls how many trailers are returned, default: 1
-* Returns array(videoUrl: string , imageUrl: string)
+* @param $customThumb boolean, default: true
+*      true: old style imdb custom thumb (incl runtime, title etc) (fixed 200x150)
+*      false: new style (fixed 500x281)
 * videoUrl: url is tested to work in iframe (won’t work in html5 video tag)
-* imageUrl: image for this videoUrl including all text in the image like trailer, provider, length, title, HDicon and play button fused in the image.
+* imageUrl: image for this videoUrl including all text in the image like trailer, provider, length, title and play button fused in the image.
+* Returns array of array
+*      [0] array()
+*          [id] =>             (string) (without vi) 4030506521
+*          [name] =>           (string) (name of trailer) e.g. A Clockwork Orange
+*          [runtime] =>        (int)    (in seconds!) 130 
+*          [description] =>    (string) (description text of this trailer)
+*          [titleName] =>      (string) (name of Title) e.g. A Clockwork Orange
+*          [titleYear] =>      (int)    1971
+*          [playbackUrl] =>    (string) https://www.imdb.com/video/vi4030506521/
+*          [imageUrl] =>       (string) (affected by $customThumb)
+
 
 ### video()
 * This method gets all videos from trailer page of this title
