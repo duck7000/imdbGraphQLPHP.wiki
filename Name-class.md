@@ -190,8 +190,8 @@ List of all methods, with descriptions and what data they return
 * titleEndYear: int|null,
 * titleCharacters: array(string)
 * )
-* [titleFullImageUrl] => https://m.media-amazon.com/images/M/MV5BMTg3ODY2ODM3OF5BMl5BanBnXkFtZTYwOTQ5NTM3._V1_.jpg
-* [titleThumbImageUrl] => https://m.media-amazon.com/images/M/MV5BMTg3ODY2ODM3OF5BMl5BanBnXkFtZTYwOTQ5NTM3._V1_QL75_SX281_.jpg
+* [titleFullImageUrl] => untouched max width 1000 pixels (Fixed)
+* [titleThumbImageUrl] => 140x207 (Fixed)
 
 ### credit()
 * This method gets all credits for this person
@@ -204,8 +204,8 @@ List of all methods, with descriptions and what data they return
 * characters: array(string),
 * jobs: array(string)
 * )
-* [titleFullImageUrl] => https://m.media-amazon.com/images/M/MV5BMTg3ODY2ODM3OF5BMl5BanBnXkFtZTYwOTQ5NTM3._V1_.jpg
-* [titleThumbImageUrl] => https://m.media-amazon.com/images/M/MV5BMTg3ODY2ODM3OF5BMl5BanBnXkFtZTYwOTQ5NTM3._V1_QL75_SX281_.jpg
+* [titleFullImageUrl] => untouched max width 1000 pixels (Fixed)
+* [titleThumbImageUrl] => 140x207 (Fixed)
 
 ### checkRedirect()
 * This method is a helper that checks if imdbid is redirected to another id or not.
