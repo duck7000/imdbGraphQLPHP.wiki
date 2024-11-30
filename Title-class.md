@@ -295,10 +295,11 @@ List of all methods, with descriptions and what data they return
 
 ### mainphoto()
 * This method gets (default 6) photo’s from photo page of this title
-* thumbnail is cropped from center, 100x100
-* @note thumbnail width and height are in config, keep ratio square when changing!
+* @note thumbnail height is set in config (default: 100px)
 * @parameter $amount controls how many photos are returned (max 9999)
-* @parameter $thumb boolean, true: thumbnail cropped from center 100x100 pixels false: untouched max 1000 pixels
+* @param $thumb boolean
+*      true: height is always the same (set in config), width is variable!
+*      false: untouched max width 1000 pixels
 * Returns array of strings image urls
 
 ### trailer()
