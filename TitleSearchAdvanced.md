@@ -126,3 +126,4 @@ titleSearchAdvancedThumbnailHeight: Default: 207, can be set to just about anyth
 >           ['title']           string      title from the found title
 >           ['year']            string      year or year span from the found title
 >           ['movietype']       string      titleType from the found title
+>           [imgUrl] =>         string      ImageUrl for thumbnail
