@@ -9,7 +9,7 @@ Calling advancedSearch without any parameters returns empty array, no point to s
 `$imdb = new \Imdb\TitleSearchAdvanced();`<br>
 `$results = $imdb->advancedSearch($searchTerms, $genres, $types, $creditId, $startDate, $endDate, $countryId, $languageId, $keywords, $companyId);`
 
-### Options
+### Config Options
 There are 3 options in config:<br>
 titleSearchAdvancedAmount: 250 (limits the search results, default: 250<br>
 SortBy: default: "POPULARITY"<br>
@@ -77,6 +77,9 @@ SortOrder: "ASC" (default: "ASC")<br>
 >      
 >       DESC
 >            Descending order e.g. 3,2,1
+titleSearchAdvancedThumbnailWidth: Default: 140, can be set to just about anything but keep ratio in mind
+
+titleSearchAdvancedThumbnailHeight: Default: 207, can be set to just about anything but keep ratio in mind
 
 ### Search parameters
 
