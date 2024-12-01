@@ -1,7 +1,5 @@
 ### Description of the working
 You can use this class to make advanced searches on imdb GraphQL API<br>
-Some hostingproviders set a character limit on max query of 1000 characters, so our query has to stay below that.<br>
-So adding more constrains is very limited.
 
 The default parameters are all empty as you need to provide search input.<br>
 Calling advancedSearch without any parameters returns empty array, no point to search, so at least one parameter has to be provided!<br>
@@ -14,7 +12,7 @@ Calling advancedSearch without any parameters returns empty array, no point to s
 ### Options
 There are 3 options in config:<br>
 titleSearchAdvancedAmount: 250 (limits the search results, default: 250<br>
-SortBy: "POPULARITY" (default: "POPULARITY")<br>
+SortBy: default: "POPULARITY"<br>
 SortBy values:<br>
 >       BOX_OFFICE_GROSS_DOMESTIC
 >            Gross revenue pulled in via box-office in Domestic market for entire lifetime of title.
@@ -98,7 +96,7 @@ SortOrder: "ASC" (default: "ASC")<br>
 >            tvShort, videoGame, video, musicVideo, podcastSeries, podcastEpisode
 
 * creditId: search on specific person (actor or producer etc) single person id only, it works by using creditId's:<br>
->            Example Peter Fonda has creditId nm0001228 so use 'nm0001228' as creditId
+>            Example Peter Fonda has creditId 0001228 so use '0001228' as creditId (without "nm")
 
 * ReleaseDate: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01' (year-month-day)<br>
 >            $startDate: if provided search start at this date until present date (1950 - present date)
@@ -114,7 +112,7 @@ SortOrder: "ASC" (default: "ASC")<br>
 
 * keywords: like "sex" or "sex,drugs" (separate by comma)
 
-* companyId: like "co0185428" (single companyid is supported)
+* companyId: like "0185428" (single companyid is supported, without "co")
 
 ### Results
 
