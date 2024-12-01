@@ -72,11 +72,16 @@ Possible values for $listType:<br>
 *                  [year] => 2012
 *              [imgUrl] =>     (string) (140x207 set in config)
 
-### mostPopularTitle($listType)
+### mostPopularTitle($listType, $genreId)
 * This will get most popular Titles
+* @parameter $genreId This filters the results on a genreId like "Horror"
+>      GenreIDs: Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
+>      Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
+>      History, Horror, Music, Musical, Mystery, News, Reality-TV,
+>      Romance, Sci-Fi, Short, Sport, Talk-Show, Thriller, War, Western
 * @parameter $listType<br>
 This defines which type of list is return like movie or tv shows<br>
-Default is set to "TOP_RATED_MOVIES"<br>
+Default is set to "MOST_POPULAR_MOVIES"<br>
 Possible values for $listType:<br>
 >     LOWEST_RATED_MOVIES (Lowest Rated IMDb Bottom List)
 >     MOST_POPULAR_MOVIES (Most Popular IMDb Movies List)
@@ -92,6 +97,7 @@ Possible values for $listType:<br>
 >           [runtimeSeconds] =>     (int) 8460
 >           [runtimeText] =>        (string) 2h 21m
 >           [rank] =>               (int) 1
+>           [genre] =>              (array) every index an genre
 >           [rating] =>             (float) 7.5
 >           [votes] =>              (int) 124556
 >           [imgUrl] =>             (string) (140x207 set in config)
