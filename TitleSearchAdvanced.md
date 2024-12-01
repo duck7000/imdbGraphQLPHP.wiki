@@ -10,7 +10,7 @@ Calling advancedSearch without any parameters returns empty array, no point to s
 `$results = $imdb->advancedSearch($searchTerms, $genres, $types, $creditId, $startDate, $endDate, $countryId, $languageId, $keywords, $companyId);`
 
 ### Config Options
-There are 3 options in config:<br>
+There are 5 options in config:<br>
 titleSearchAdvancedAmount: 250 (limits the search results, default: 250<br>
 SortBy: default: "POPULARITY"<br>
 SortBy values:<br>
