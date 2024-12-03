@@ -7,9 +7,9 @@ Thumbnail width and height are now set in config, one setting for all methods!
 ### Calling the class
 
 `$imdb = new \Imdb\Chart();`<br>
-`$results = $imdb->top250Title("TOP_250");`
+`$results = $imdb->top250Title();`
 
-### top250Title($listType)
+### top250Title()
 * @parameter $listType<br>
 This defines which type of list is return like movie or tv shows<br>
 Default is set to movies<br>
