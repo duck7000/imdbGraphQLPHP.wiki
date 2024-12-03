@@ -72,7 +72,7 @@ Possible values for $listType:<br>
 *                  [year] => 2012
 *              [imgUrl] =>     (string) (140x207 set in config)
 
-### mostPopularTitle($listType, $genreId)
+### mostPopularTitle()
 * This will get most popular Titles
 * Adult content is included
 * @parameter $genreId This filters the results on a genreId like "Horror"
