@@ -417,6 +417,18 @@ List of all methods, with descriptions and what data they return
 * This method gets adult status of this title
 * Returns boolean
 
+### watchOption()
+* watch options by category for this title
+* logo thumbnail is PNG, fixed 250x250 pixels
+* @return categorized array()
+
+*    [RENT/BUY] => Array
+*        [0] => Array
+*            [providerId] =>     (string) amzn1.imdb.w2w.provider.prime_video
+*            [providerName] =>   (string) Prime Video
+*            [logoUrl] =>        (string) (PNG!) https://m.media-amazon.com/images/M/4c6e._V1_QL100_UX250_.png
+
+
 ### checkRedirect()
 * This method is a helper that Checks if imdbid is redirected to another id or not.
 * It sometimes happens that imdb redirects an existing id to a new id.
