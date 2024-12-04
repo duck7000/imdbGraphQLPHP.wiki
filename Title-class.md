@@ -419,6 +419,7 @@ List of all methods, with descriptions and what data they return
 
 ### watchOption()
 * watch options by category for this title
+* @Note: (DEC 2024) Only Amazon providers are returned, no others!
 * logo thumbnail is PNG, fixed 250x250 pixels
 * @return categorized array()
 
