@@ -420,7 +420,7 @@ List of all methods, with descriptions and what data they return
 ### watchOption()
 * watch options by category for this title
 * logo thumbnail is PNG, fixed 250x250 pixels
-* @return categorized array()
+  @return categorized array()
 
 * [RENT/BUY] => Array
 *        [0] => Array
