@@ -80,6 +80,8 @@ Possible values for $listType:<br>
 >      Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
 >      History, Horror, Music, Musical, Mystery, News, Reality-TV,
 >      Romance, Sci-Fi, Short, Sport, Talk-Show, Thriller, War, Western
+>      Those genreIds can also be used to create interests like this page:
+>      https://www.imdb.com/interest/in0000001/
 * @parameter $listType<br>
 This defines which type of list is return like movie or tv shows<br>
 Default is set to "MOST_POPULAR_MOVIES"<br>
