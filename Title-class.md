@@ -426,7 +426,7 @@ List of all methods, with descriptions and what data they return
 > *     [0] => Array
 > *         [providerId] =>     (string) amzn1.imdb.w2w.provider.prime_video
 > *         [providerName] =>   (string) Prime Video
-> *         [logoUrl] =>        (string) (PNG!) https://m.media-amazon.com/images/M/4c6e._V1_QL100_UX250_.png
+> *         [logoUrl] =>        (string) (PNG!) https://m.media/*/6e._V1_QL100_UX250_.png
 
 
 ### checkRedirect()
