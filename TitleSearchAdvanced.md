@@ -7,7 +7,7 @@ Calling advancedSearch without any parameters returns empty array, no point to s
 ### Calling the class
 
 `$imdb = new \Imdb\TitleSearchAdvanced();`<br>
-`$results = $imdb->advancedSearch($searchTerms, $genres, $types, $creditId, $startDate, $endDate, $countryId, $languageId, $keywords, $companyId);`
+`$results = $imdb->advancedSearch();`
 
 ### Config Options
 There are 5 options in config:<br>
@@ -126,4 +126,9 @@ titleSearchAdvancedThumbnailHeight: Default: 207, can be set to just about anyth
 >           ['title']           string      title from the found title
 >           ['year']            string      year or year span from the found title
 >           ['movietype']       string      titleType from the found title
+>           [runtime] =>        string      In seconds!
+>           [rating] =>         float
+>           [voteCount] =>      int
+>           [metacritic] =>     int
+>           [plot] =>           string
 >           [imgUrl] =>         string      ImageUrl for thumbnail
