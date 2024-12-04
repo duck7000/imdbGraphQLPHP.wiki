@@ -422,7 +422,7 @@ List of all methods, with descriptions and what data they return
 * logo thumbnail is PNG, fixed 250x250 pixels
 * @return categorized array()
 
-> * [RENT/BUY] => Array()
+> * [rent/buy] => Array()
 > *     [0] => Array
 > *         [providerId] =>     (string) amzn1.imdb.w2w.provider.prime_video
 > *         [providerName] =>   (string) Prime Video
