@@ -170,9 +170,9 @@ List of all methods, with descriptions and what data they return
 
 ### episode()
 * This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown)
-* @param $thumb boolean true: thumbnail is cropped from center, 190x281 pixels, false: full is max 1000 pixels
+* @param $thumb boolean true: thumbnail is cropped from center, 224x126 pixels, false: full is max width 1000 pixels
 * @note thumbnail width and height are in config, keep ratio in mind when changing!
-* @param $yearbased This gives user control if returned episodes are yearbased or season based, default: season based
+* @param $yearbased int This gives user control if returned episodes are year based (1)or season based (0), default: 0 (season based)
 * Returns  array episodes (array[0..n] of array(
 * imdb: string
 * title: string
@@ -184,7 +184,7 @@ List of all methods, with descriptions and what data they return
 * imgUrl: string image url))
 
 ### isOngoing()
-* This method returns whether a tvseries is ended or still running.
+* This method returns whether a tv series is ended or still running.
 * @return boolean true: still running, false: ended or NULL (not a tv series)
 
 ### goof()
