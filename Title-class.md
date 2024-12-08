@@ -387,6 +387,8 @@ List of all methods, with descriptions and what data they return
     * creditId Id of the credited person
     * creditName Name of the credited person
     * creditNote Any comments added
+    * nameFullImageUrl (string) max width 1000 pixels
+    * nameThumbImageUrl (string) 140x207 pixels fixed
 * awardNotes: Any notes like Based on the novel
 * awardOutcome: Like Nominee or Winner
 * total array
