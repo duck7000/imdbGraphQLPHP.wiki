@@ -125,44 +125,53 @@ List of all methods, with descriptions and what data they return
 * credited: true|false (true if credited, false if stated uncredited)
 * array character (all characters this person plays in this title)
 * array comments (all comments like archive or voice)
-* thumb: string url))
+* thumb: string url
 
 ### director()
 * This method gets all directors of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
 
 ### cinematographer()
 * This method gets all cinematographers of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
 
 ### writer()
 * This method gets all writers of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* Note: episode info is not accurate for each writer, it reflects the whole series for this writer (this is a bug in graphql query but i can't seem to fix that) So best not using this.
+* Note: episode info IS accurate for each writer, however it is in total, not per separate job.
+* thumbnail size 140x207 fixed
 
 ### producer()
 * This method gets all producers of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
 
 ### composer()
 * This method gets all composers of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
 
 ### stunts()
 * This method gets all stunts credits of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
 
 ### thanks()
 * This method gets all thanks credits of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
 
 ### visualEffects()
 * This method gets all Visual Effects credits of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
 
 ### specialEffects()
 * This method gets all Special Effects credits of this title
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
 
 ### crazyCredit()
 * This method gets all crazy credits of this title
