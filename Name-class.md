@@ -42,6 +42,10 @@ List of all methods, with descriptions and what data they return
 * cause: string,
 * status: string (ALIVE,DEAD or PRESUMED_DEAD)
 
+### age()
+* This method gets person age
+* Returns int (or null)
+
 ### profession()
 * This method gets person professions
 * Returns array() of professions
