@@ -440,6 +440,10 @@ List of all methods, with descriptions and what data they return
 > *         [providerName] =>   (string) Prime Video
 > *         [logoUrl] =>        (string) (PNG!) https://m.media/*/6e._V1_QL100_UX250_.png
 
+### productionStatus()
+* This method Get current production status of a title<br>
+      e.g. Released, In Development, Pre-Production, Complete, Production etc.
+* Returns string status
 
 ### checkRedirect()
 * This method is a helper that Checks if imdbid is redirected to another id or not.
