@@ -129,6 +129,14 @@ List of all methods, with descriptions and what data they return
 * seriesEpisodes: string
 * )
 
+### pubportrayal()
+* This method gets all portrayal publications of this person as listed on publicity page
+* Returns array of array(
+* title: string,
+* id: string,
+* year: int
+* )
+
 ### pubother()
 * This method gets all other works of this person as listed on the otherworks page
 * Returns array of array(
