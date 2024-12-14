@@ -332,7 +332,7 @@ List of all methods, with descriptions and what data they return
 
 
 ### video()
-* This method gets all videos from trailer page of this title
+* This method gets all videos from videos page of this title
 * Thumbnail is fixed, 500x281 pixels
 * Returns categorized array of videos
 *     [Trailer] => Array
