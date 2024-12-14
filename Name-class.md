@@ -55,8 +55,12 @@ List of all methods, with descriptions and what data they return
 * Returns:  array(currentRank: int, changeDirection: string, difference: int (null if no data))
 
 ### height()
-* This method gets person height, metric (in meters) and imperial (in feet and inches)
-* Returns array([imperial]: string, [metric]: string)
+* This method gets person height in metric and imperial
+* Returns array()
+> *     [imperial] => Array()
+> *         [feet] =>   (int|float) e.g. 6
+> *         [inches] => (int|float) e.g. 2.50004023
+> *     [metric] => (int|float) (in centimeters) e.g. 189.23
 
 ### spouse()
 * This method gets all spouses from person bio page
