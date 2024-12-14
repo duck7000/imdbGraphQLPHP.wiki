@@ -151,6 +151,36 @@ List of all methods, with descriptions and what data they return
 >       [reference] =>      (string)<br>
 >       [authors] => Array[] (string)<br>
 
+### pubinterview()
+* This method gets the Publicity Interviews of this name as listed on publicity page
+* Returns array of array<br>
+>       [publication] =>    (string)<br>
+>       [regionId] =>       (string)<br>
+>       [title] =>          (string)<br>
+>       [date] => Array('day', 'month', 'year') (int)<br>
+>       [reference] =>      (string)<br>
+>       [authors] => Array[] (string)<br>
+
+### pubmagazine()
+* This method gets the Publicity Magazines of this name as listed on publicity page
+* Returns array of array<br>
+>       [publication] =>    (string)<br>
+>       [regionId] =>       (string)<br>
+>       [title] =>          (string)<br>
+>       [date] => Array('day', 'month', 'year') (int)<br>
+>       [reference] =>      (string)<br>
+>       [authors] => Array[] (string)<br>
+
+### pubpictorial()
+* This method gets the Publicity Pictorials of this name as listed on publicity page
+* Returns array of array<br>
+>       [publication] =>    (string)<br>
+>       [regionId] =>       (string)<br>
+>       [title] =>          (string)<br>
+>       [date] => Array('day', 'month', 'year') (int)<br>
+>       [reference] =>      (string)<br>
+>       [authors] => Array[] (string)<br>
+
 ### otherWorks()
 * This method gets all other works of this person as listed on the otherworks page
 * Returns array of array(
