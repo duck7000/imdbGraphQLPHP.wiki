@@ -194,6 +194,16 @@ List of all methods, with descriptions and what data they return
 * This method gets external websites with info of this name, excluding external reviews.
 * Returns:  array of array('label': string, 'url': string, 'language': array[]))
 
+
+### mainphoto()
+* This method gets (default 6) photo’s from photo page of this name
+* @note thumbnail height is set in config (default: 100px)
+* @parameter $amount controls how many photos are returned (max 9999)
+* @param $thumb boolean
+*      true: height is always the same (set in config), width is variable!
+*      false: untouched max width 1000 pixels
+* Returns array of strings image urls
+
 ### award()
 * This method gets all awards for a person
 * Sort is fixed by: PRESTIGIOUS, order: DESC (prestigious first, highest first, just like the imdb awards page)
