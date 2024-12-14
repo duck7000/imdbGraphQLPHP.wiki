@@ -143,7 +143,7 @@ List of all methods, with descriptions and what data they return
 
 ### pubarticle()
 * This method gets the Publicity Articles of this name as listed on publicity page
->  Returns array of array(
+* Returns array of array<br>
 >       [publication] =>    (string)<br>
 >       [regionId] =>       (string)<br>
 >       [title] =>          (string)<br>
