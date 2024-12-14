@@ -147,13 +147,9 @@ List of all methods, with descriptions and what data they return
 >       [publication] =>    (string)<br>
 >       [regionId] =>       (string)<br>
 >       [title] =>          (string)<br>
->       [date] => Array()<br>
->           [day] =>    (int)<br>
->           [month] =>  (int)<br>
->           [year] =>   (int)<br>
+>       [date] => Array('day', 'month', 'year') (int)<br>
 >       [reference] =>      (string)<br>
->       [authors] => Array()<br>
->           [0] => (string)<br>
+>       [authors] => Array[] (string)<br>
 
 ### otherWorks()
 * This method gets all other works of this person as listed on the otherworks page
