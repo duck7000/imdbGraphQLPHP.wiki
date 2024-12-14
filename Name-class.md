@@ -141,7 +141,7 @@ List of all methods, with descriptions and what data they return
 * year: int
 * )
 
-### pubother()
+### otherWorks()
 * This method gets all other works of this person as listed on the otherworks page
 * Returns array of array(
 * category: string,
