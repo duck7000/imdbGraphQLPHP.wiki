@@ -141,6 +141,20 @@ List of all methods, with descriptions and what data they return
 * year: int
 * )
 
+### pubarticle()
+* This method gets the Publicity Articles of this name as listed on publicity page
+>  Returns array of array(
+>       [publication] =>    (string)
+>       [regionId] =>       (string)
+>       [title] =>          (string)
+>       [date] => Array()
+>           [day] =>    (int)
+>           [month] =>  (int)
+>           [year] =>   (int)
+>       [reference] =>      (string)
+>       [authors] => Array()
+>           [0] => (string)
+
 ### otherWorks()
 * This method gets all other works of this person as listed on the otherworks page
 * Returns array of array(
