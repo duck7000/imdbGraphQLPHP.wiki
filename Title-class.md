@@ -113,6 +113,7 @@ List of all methods, with descriptions and what data they return
 
 ### principalCredits()
 * This method gets prinicipal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available
+* Limited to 3 items for each category
 * Returns array[category] of array(name: string , imdbid: string)
 
 ### cast()
