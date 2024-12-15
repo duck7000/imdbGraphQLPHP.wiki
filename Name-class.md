@@ -297,6 +297,22 @@ List of all methods, with descriptions and what data they return
 *              [playbackUrl] => (string) https://www.imdb.com/video/vi815316505/
 *              [imageUrl] =>    (string) https://m.media-amazon.com/images/M/MV5BMW8@._V1_QL75_UX500_CR0,0,500,281_.jpg
 
+### news()
+* Get news items about this name, max 100 items!
+* Thumbnail, fixed 500x281 pixels
+* @return array() of array()
+
+> *      [id] =>                 (string)
+> *      [title] =>              (string) e.g. The best movies on Netflix right now
+> *      [author] =>             (string) e.g. The A.V. Club
+> *      [date] =>               (string) e.g. 2024-12-01T02:00:00Z
+> *      [extUrl] =>             (string) e.g. https://www.avclub.com/1842540580
+> *      [extHomepageUrl] =>     (string) e.g. http://www.avclub.com/content/home
+> *      [extHomepageLabel] =>   (string) e.g. avclub.com
+> *      [textHtml] =>           (string) (including html)
+> *      [textText] =>           (string)
+> *      [thumbnailUrl] =>       (string)
+
 ### checkRedirect()
 * This method is a helper that checks if imdbid is redirected to another id or not.
 * It sometimes happens that imdb redirects an existing id to a new id.
