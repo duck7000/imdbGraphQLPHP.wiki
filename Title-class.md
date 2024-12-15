@@ -121,7 +121,7 @@ List of all methods, with descriptions and what data they return
 * Returns array cast (array[0..n] of array(
 * imdb: string
 * name: string
-* name_alias: string
+* alias: string
 * credited: true|false (true if credited, false if stated uncredited)
 * array character (all characters this person plays in this title)
 * array comments (all comments like archive or voice)
