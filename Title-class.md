@@ -344,17 +344,17 @@ List of all methods, with descriptions and what data they return
 *              [titleName] =>   (string) (name of the title) A Clockwork Orange
 *              [titleYear] =>   (int) 1971
 *              [playbackUrl] => (string) https://www.imdb.com/video/vi4030506521/
-*              [imageUrl] =>    (string) https://m.media-amazon.com/images/M/MVTg@._V1_QL75_UX500_CR0,47,500,281_.jpg
+*              [imageUrl] =>    (string) 
 *      [Clip] => Array()
 *          [0] => Array()
-*              [id] =>          (string) (videoId)815316505
-*              [name] =>        (string) (name of the video) 'The Platform' & Future Films From the IMDb Top 250
-*              [runtime] =>     (int) (in seconds!) 244
+*              [id] =>          (string) (videoId)
+*              [name] =>        (string) (name of the video)
+*              [runtime] =>     (int) (in seconds!)
 *              [description] => (string) description text
-*              [titleName] =>   (string) (name of the title) 'The Platform' & Future Films From the IMDb Top 250
-*              [titleYear] =>   (int) 2020
+*              [titleName] =>   (string) (name of the title)
+*              [titleYear] =>   (int)
 *              [playbackUrl] => (string) https://www.imdb.com/video/vi815316505/
-*              [imageUrl] =>    (string) https://m.media-amazon.com/images/M/MV5BMW8@._V1_QL75_UX500_CR0,0,500,281_.jpg
+*              [imageUrl] =>    (string)
 
 
 ### mainaward()
