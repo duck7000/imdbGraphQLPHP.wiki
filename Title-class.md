@@ -112,7 +112,7 @@ List of all methods, with descriptions and what data they return
 * Returns array[0..n] of strings for each tagline
 
 ### principalCredits()
-* This method gets prinicipal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available, TV series has Creator instead of Writer
+* This method gets prinicipal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available
 * Returns array[category] of array(name: string , imdbid: string)
 
 ### cast()
