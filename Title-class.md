@@ -445,6 +445,22 @@ List of all methods, with descriptions and what data they return
       e.g. Released, In Development, Pre-Production, Complete, Production etc.
 * Returns string status
 
+### news()
+* Get news items about this title, max 100 items!
+* Thumbnail, fixed 500x281 pixels
+* @return array() of array()
+
+> *      [id] =>                 (string)
+> *      [title] =>              (string) e.g. The best movies on Netflix right now
+> *      [author] =>             (string) e.g. The A.V. Club
+> *      [date] =>               (string) e.g. 2024-12-01T02:00:00Z
+> *      [extUrl] =>             (string) e.g. https://www.avclub.com/1842540580
+> *      [extHomepageUrl] =>     (string) e.g. http://www.avclub.com/content/home
+> *      [extHomepageLabel] =>   (string) e.g. avclub.com
+> *      [textHtml] =>           (string) (including html)
+> *      [textText] =>           (string)
+> *      [thumbnailUrl] =>       (string)
+
 ### checkRedirect()
 * This method is a helper that Checks if imdbid is redirected to another id or not.
 * It sometimes happens that imdb redirects an existing id to a new id.
