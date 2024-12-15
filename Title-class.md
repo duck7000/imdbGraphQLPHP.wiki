@@ -345,17 +345,6 @@ List of all methods, with descriptions and what data they return
 *              [titleYear] =>   (int) 1971
 *              [playbackUrl] => (string) https://www.imdb.com/video/vi4030506521/
 *              [imageUrl] =>    (string) 
-*      [Clip] => Array()
-*          [0] => Array()
-*              [id] =>          (string) (videoId)
-*              [name] =>        (string) (name of the video)
-*              [runtime] =>     (int) (in seconds!)
-*              [description] => (string) description text
-*              [titleName] =>   (string) (name of the title)
-*              [titleYear] =>   (int)
-*              [playbackUrl] => (string) https://www.imdb.com/video/vi815316505/
-*              [imageUrl] =>    (string)
-
 
 ### mainaward()
 * This method gets prestigious Award Summary. Those are the listed on the title page, it includes only prestigious ones.
