@@ -213,48 +213,26 @@ List of all methods, with descriptions and what data they return
 
 ### soundtrack()
 * This method gets all soundtracks listed at the soundtrack page of this title.
-* Returns array of array(soundtrack: string|Unknown , credits: array of strings, creditSplit array(creditType: string, name: string, id: string) array comments())
+* Returns array of array(soundtrack: string|Unknown , credits: array of strings, creditSplit array(creditType: string, name: string, id: string, attribute: string) array comments())
 * result array looks like this
->       Array(
->        [0] => Array
->         (
->             [soundtrack] => We've Only Just Begun
->             [credits] => Array
->                 (
->                     [0] => Written by Roger Nichols (as Roger S. Nichols) and Paul Williams (as Paul H. Williams)
->                     [1] => Performed by The Carpenters
->                     [2] => Courtesy of A&M Records
->                     [3] => Under license from Universal Music Enterprises
->                 )
->             [creditSplit] => Array
->                 (
->                     [0] => Array
->                         (
->                             [creditType] => Writer
->                             [name] => Roger Nichols
->                             [nameId] => 0629720
->                         )
->                     [1] => Array
->                         (
->                             [creditType] => Writer
->                             [name] => Paul Williams
->                             [nameId] => 0931437
->                         )
->                     [2] => Array
->                         (
->                             [creditType] => Performer
->                             [name] => The Carpenters
->                             [nameId] => 1135559
->                         )
->      
->                 )
->             [comment] => Array
->                 (
->                     [0] => Courtesy of A&M Records
->                     [1] => Under license from Universal Music Enterprises
->                 )
->         )
->       )
+> * Array()
+> *      [0] => Array()
+> *          [soundtrack] => (string) Dangerous
+> *          [credits] => Array()
+> *              [0] => (string) Performed by The Doobie Brothers
+> *              [1] => (string) Written by Patrick Simmons (as Pat Simmons)
+> *              [2] => (string) Published by Soquel Songs and ASCAP
+> *              [3] => (string) Courtesy of Capitol Records
+> *          [creditSplit] => Array()
+> *              [creditors] => Array()
+> *                  [0] => Array()
+> *                      [creditType] => (string) Written by
+> *                      [name] =>       (string) Patrick Simmons
+> *                      [nameId] =>     (string) 2003944
+> *                      [attribute] =>  (string) as Pat Simmons
+> *              [comment] => Array()
+> *                  [0] => (string) Courtesy of Capitol Records 
+
 
 ### location()
 * This method gets all filming locations listed at the locations page of this title.
