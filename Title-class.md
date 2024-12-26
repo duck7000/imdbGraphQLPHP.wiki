@@ -296,7 +296,7 @@ List of all methods, with descriptions and what data they return
 * @param $customThumb boolean, default: true
 *      true: old style imdb custom thumb (incl runtime, title etc) (fixed 200x150)
 *      false: new style (fixed 500x281)
-* videoUrl: url is tested to work in iframe (won’t work in html5 video tag)
+* videoUrl: url is tested to work in iframe (won’t work in html5 video tag) This testing will continue until $amount is reached, so with a large amount of urls this can take a long time!
 * imageUrl: image for this videoUrl including all text in the image like trailer, provider, length, title and play button fused in the image.
 * Returns array of array
 *      [0] array()
