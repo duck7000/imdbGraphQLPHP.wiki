@@ -24,3 +24,4 @@ You can use this class to search for names on imdb GraphQL API<br>
 > *                [title] => Easy Rider
 > *                [titleYear] => 1969
 > *            [primaryProfession] => Actor
+> *            [nameSearchObject] => This is a NameSearchObject with id and name included
