@@ -35,8 +35,9 @@ $types values:<br>
 
 @return Title[] array of Titles<br>
      array[]
->           ['imdbid']          string      imdbid from the found title
->           ['originalTitle']   string      originalTitle from the found title
->           ['title']           string      title from the found title
->           ['year']            string      year or year span from the found title
->           ['movietype']       string      titleType from the found title
+>           ['imdbid']             string      imdbid from the found title
+>           ['originalTitle']      string      originalTitle from the found title
+>           ['title']              string      title from the found title
+>           ['year']               string      year or year span from the found title
+>           ['movietype']          string      titleType from the found title
+>           ['titleSearchObject']  object      This returns a Title object with search results included
