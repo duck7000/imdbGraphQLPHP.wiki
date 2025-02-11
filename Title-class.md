@@ -291,11 +291,14 @@ List of all methods, with descriptions and what data they return
 * Returns array of strings image urls
 
 ### trailer()
+* ATTENTION: **this is a special method, it only returns trailer urls that can/may be used embedded like in a iframe tag. It will continue to loop all trailers to find that specific trailer and only stops when $amount is reached, so when there are a large amount of trailers available this will take a long time!**
 * This method gets trailer urls and image urls from trailer page of this title
 * @param $amount (int) controls how many tested trailers are returned, default: 1
 * @param $customThumb boolean, default: true
 *      true: old style imdb custom thumb (incl runtime, title etc) (fixed 200x150)
+![390898577-67e6a6c3-0547-4079-91f4-bf8ccaa746a2](https://github.com/user-attachments/assets/72cd5cef-6fc9-453a-88fb-550c74353638)
 *      false: new style (fixed 500x281)
+![large](https://github.com/user-attachments/assets/738a3676-923c-4c33-8257-7ea5c85ff862)
 * videoUrl: url is on the fly tested to work in iframe (won’t work in html5 video tag) This testing will continue until $amount is reached, so with a large amount of urls this can take a long time!
 * imageUrl: image for this videoUrl including all text in the image like trailer, provider, length, title and play button fused in the image.
 * Returns array of array
