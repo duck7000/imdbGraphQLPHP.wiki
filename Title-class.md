@@ -33,8 +33,18 @@ List of all methods, with descriptions and what data they return
 * Returns int
 
 ### metacritic()
-* This method gets metacritic rank as displayed on title page
-* Returns int
+* This method gets all metacritic data as displayed on title page
+* Returns array() Warning: this has changed from int to array()
+>     [url] => string (this is the metacritic site url for this title)
+>     [score] => int
+>     [reviewCount] => int
+>     [reviews] => Array()
+>             [0]
+>                     [reviewer] => string
+>                     [score] => int
+>                     [quote] => string
+>                     [siteName] => string
+>                     [siteUrl] => string
 
 ### rank()
 * This method gets the current popularity rank, change direction and difference with the previous rank of a title.
