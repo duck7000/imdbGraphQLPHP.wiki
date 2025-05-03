@@ -24,13 +24,10 @@ List of all methods, with descriptions and what data they return
 * This method gets all runtimes as displayed on title/technical page.
 * Returns array of array (time: int, country: string|null, annotations: array())
 
-### rating()
-* This method gets imdb rating as displayed on title page
-* Returns int/float or 0
-
-### votes()
-* This method gets imdb rating votes as displayed on title page
-* Returns int
+### ratingVotes()
+* This method gets imdb rating and Votes as displayed on title page
+* Warning: this method replaces rating() and votes()
+* Returns array(rating:float, votes:int)
 
 ### metacritic()
 * This method gets all metacritic data as displayed on title page
