@@ -4,21 +4,10 @@ List of all methods, with descriptions and what data they return
 * This method gets movietype as displayed on title page. If not present Movie is returned so this is allways set.
 * Possible return values: TV Series, Movie, TV Episode, TV Special, TV Movie, TV Mini  Series, Video Game, TV Short, Video
 
-### title()
-* This method gets title as displayed on title page.
-* Returns string main_title
-
-### originalTitle()
-* This method gets original title as displayed on title page.
-* Returns string main_original_title
-
-### year()
-* This method gets release year as displayed on title page.
-* Returns int year or empty string
-
-### endyear()
-* This method gets release end year as displayed on title page. Usually this is only the case for tv series.
-* Returns int | null
+### titleYearMovietype()
+* This method gets title, originalTitle, year, endYear and movietype.
+* warning: this method replaces title(), originalTitle(), year(), endYear() and movietype().
+* Returns array(title:string|null, originalTitle:string|null, year:int|null, endYear:int|null, movietype:string|null)
 
 ### runtime()
 * This method gets all runtimes as displayed on title/technical page.
