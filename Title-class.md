@@ -1,9 +1,5 @@
 List of all methods, with descriptions and what data they return
 
-### movietype()
-* This method gets movietype as displayed on title page. If not present Movie is returned so this is allways set.
-* Possible return values: TV Series, Movie, TV Episode, TV Special, TV Movie, TV Mini  Series, Video Game, TV Short, Video
-
 ### titleYearMovietype()
 * This method gets title, originalTitle, year, endYear and movietype.
 * warning: this method replaces title(), originalTitle(), year(), endYear() and movietype().
@@ -311,9 +307,9 @@ List of all methods, with descriptions and what data they return
 
 ### video()
 * This method gets all videos from videos page of this title
-* Thumbnail width and height are set in config
-* Include mature content or not is set in config
-* To include only trailers is set in config, all (include all videos), trailer (to include trailers only)
+* Thumbnail width and height are set in config, default: 250x140px
+* Include mature content or not is set in config, default: true (include mature content)
+* To include only trailers is set in config, 'all' (all videos), 'trailer' (trailers only) default: trailer
 * Returns categorized array of videos
 *     [Trailer] => Array
 *          [0] => Array()
