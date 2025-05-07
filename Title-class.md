@@ -311,7 +311,9 @@ List of all methods, with descriptions and what data they return
 
 ### video()
 * This method gets all videos from videos page of this title
-* Thumbnail is fixed, 500x281 pixels
+* Thumbnail width and height are set in config
+* Include mature content or not is set in config
+* To include only trailers is set in config, all (include all videos), trailer (to include trailers only)
 * Returns categorized array of videos
 *     [Trailer] => Array
 *          [0] => Array()
