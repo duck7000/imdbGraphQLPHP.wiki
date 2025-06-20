@@ -45,7 +45,7 @@ List of all methods, with descriptions and what data they return
 
 ### language()
 * This method gets all languages spoken in this title
-* Returns array (array[0..n] of strings) for each language
+* Returns array (array[0..n] of array(id|string, text|string))
 
 ### genre()
 * This method gets all main and sub genres this title is registered for
@@ -63,7 +63,7 @@ List of all methods, with descriptions and what data they return
 
 ### country()
 * This method gets all countries from this title
-* Returns array[0..n] of strings for each country
+* Returns array[0..n] of array(id|string, text|string)
 
 ### alsoknow()
 * This method gets title alternative names based on different countries as shown on release info page. First item in output array will be               original title
