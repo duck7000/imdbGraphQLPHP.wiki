@@ -75,7 +75,7 @@ Possible values for $listType:<br>
 ### mostPopularTitle()
 * This will get most popular Titles
 * Adult content is included
-* @parameter $genreId This filters the results on a genreId like "Horror"
+* @parameter $genreId (optional, omit for all genres) This filters the results on a genreId like "Horror"
 >      GenreIDs: Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
 >      Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
 >      History, Horror, Music, Musical, Mystery, News, Reality-TV,
