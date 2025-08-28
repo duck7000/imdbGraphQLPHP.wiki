@@ -40,4 +40,5 @@ $types values:<br>
 >           ['title']              string      title from the found title
 >           ['year']               string      year or year span from the found title
 >           ['movietype']          string      titleType from the found title
+>           ['imgUrl']             string      image url from the found title
 >           ['titleSearchObject']  object      This returns a Title object with search results included
