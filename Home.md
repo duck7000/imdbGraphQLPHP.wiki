@@ -49,7 +49,7 @@ Caching is based on per method, when cache is enabled every method will create a
 * $cacheDir = './cache/'; (set a directory with write permission by the web server user)
 * $useCache = false; (set to true to enable caching)
 * $storeCache = false; (set to true enables storing the cached info)
-* $cacheUseZip = true; (set to enable or disable the use of zip compression)
+* $cacheUseZip = false; (set to enable or disable the use of zip compression)
 * $cacheConvertZip = false; (set to true if you have used gzip in the past but now want to use zip)
 * $cacheExpire = 604800; (default cache time in seconds) 604800 == 7 days
 
