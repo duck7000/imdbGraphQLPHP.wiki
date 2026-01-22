@@ -266,11 +266,14 @@ List of all methods, with descriptions and what data they return
 * area type: part of the world for this gross (world wide, domestic etc)
 
 ### interests()
-* This method is a alternative/workaround for the real interests from imdb at the top title page
-* The real interests are not in public GraphQL API (jet?)
-* No real interestId are available
-* It is a mix of keywords bonded with genre and main genres, not 100% acurate
-* Returns array[] interests
+* This method gets the real interests (incl language interests) like found on top titlepage
+* The interests are not in public GraphQL API, this is an alternative
+* Returns array[] interests of array(interestId, displayName)
+
+### interestingKeywords()
+* This method is an alternative for the real interests based on keywords
+* It is a mix of keywords bonded with genre and main genres
+* Returns array[]
 
 ### keyword()
 * This method gets all keywords listed at keywords page of this title
