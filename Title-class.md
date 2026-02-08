@@ -166,6 +166,12 @@ List of all methods, with descriptions and what data they return
 * Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
 * thumbnail size 140x207 fixed
 
+### voiceActor()
+* This method gets all voice actors credits of this title
+* those are normally listed under miscellaneous but now under voice actor - dubbing 
+* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
+* thumbnail size 140x207 fixed
+
 ### crazyCredit()
 * This method gets all crazy credits of this title
 * Returns array() with each index a crazy credit
