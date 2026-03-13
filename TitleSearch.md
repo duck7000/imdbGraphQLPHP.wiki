@@ -7,7 +7,7 @@ Only $searchTerm is mandatory, the rest of the parameters are optional<br>
 ### Calling the class
 
 `$imdb = new \Imdb\TitleSearch();`<br>
-`$results = $imdb->search("$searchTerm", "MOVIE,TV", "1955-01-01", "2000-01-01");`
+`$results = $imdb->search("$searchTerm", "MOVIE,TV", "1955-01-01", "2000-01-01", true);`
 
 ### Config Option:
 * $titleSearchAmount: 10 (this limits the search results, default: 10)
@@ -29,7 +29,8 @@ $types values:<br>
 >              $startDate: if provided search start at this date until present date (1950 - present date)
 >              $endDate: if provided search start at this date and earlier (1955 - older)
 >              If both $startDate and $endDate are provided search will be limited within this date period
->              If no $startDate or $endDate is provided search within all dates is used
+>              If no $startDate or $endDate is provided search within all dates is used<br>
+* $exactMatch: boolean true:only return results if exactly match searchTerm, default: false
 
 ### Results
 
