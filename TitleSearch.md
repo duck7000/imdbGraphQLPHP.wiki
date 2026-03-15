@@ -1,6 +1,8 @@
 ### Description of the working
 You can use this class to search on imdb GraphQL API<br>
 Search on specific titleTypes is also supported like MOVIE or TV<br>
+Search on exact match is supported through a parameter<br>
+Results are sorted on exact match first<br>
 $types default: null (search within all supported titleTypes<br>
 Only $searchTerm is mandatory, the rest of the parameters are optional<br>
 
