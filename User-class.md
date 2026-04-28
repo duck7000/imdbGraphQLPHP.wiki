@@ -14,17 +14,21 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 
 ### Results
 
-@return array[]<br>
-     array()
->           [id]                                        int         TMDb id
->           [name/title]                                string      name/title
->           [originalName/originalTitle]                string      original name/title
->           [releaseDate/firstAirDate]                  string      release date/ first air date
->           [popularity]                                float       rank
->           [voteCount]                                 int         Omitted in Person class 
->           [voteAverage]                               float       Omitted in Person class
->           [knownFor]                                  array       Omitted in Movie and Tv class
->           [posterImgUrl/profileImgUrl]                string      poster/profile img url
+@return array()<br>
+>           [id]                                        string      IMDb list id
+>           [name]                                      string      list name
+>           [createdDate]                               string      list created date
+>           [lastModifiedDate]                          string      list last modified date
+>           [listTypeId]                                string      like PEOPLE or TITLES
+>           [authorId]                                  string      author id (ur152552172)
+>           [authorNickname]                            string      author nickname
+>           [items]                                     array
+>               [0]                                     array
+>                   [id]                                string      titleId: tt45007835
+>                   [title]                             string      title name
+>                   [titleType]                         string      title type like movie or tv
+>                   [thumb]                             string      image url
+
 
 ### Calling User made lists methods
 `$results = $imdb->userTitles();`<br>
@@ -47,4 +51,4 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 >                       [id]                            string      nameId: nm1200566, titleId: tt45007835
 >                       [name/title]                    string      person name/title name
 >                       [titleType]                     string      title type (OMITTED for names)
->                       [thumb] => 
+>                       [thumb]                         string      image url
