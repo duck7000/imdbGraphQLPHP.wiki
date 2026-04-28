@@ -10,7 +10,7 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 `$results = $imdb->watch();`<br>
 `$results = $imdb->favoriteActors();`<br>
 `$results = $imdb->notInterested();`<br>
-`$results = $imdb->seen();`<br><br>
+`$results = $imdb->seen();`<br>
 
 ### Results
 
