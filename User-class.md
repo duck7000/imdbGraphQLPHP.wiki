@@ -33,13 +33,18 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 ### Results
 
 @return array[]<br>
-     array()
->           [id]                                        int         TMDb id
->           [name/title]                                string      name/title
->           [originalName/originalTitle]                string      original name/title
->           [releaseDate/firstAirDate]                  string      release date/ first air date
->           [popularity]                                float       rank
->           [voteCount]                                 int         Omitted in Person class 
->           [voteAverage]                               float       Omitted in Person class
->           [knownFor]                                  array       Omitted in Movie and Tv class
->           [posterImgUrl/profileImgUrl]                string      poster/profile img url
+>       array[0]
+>           [id]                                        string      IMDb list id
+>           [name]                                      string      list name
+>           [createdDate]                               string      list created date
+>           [lastModifiedDate]                          string      list last modified date
+>           [listTypeId]                                string      like PEOPLE or TITLES
+>           [authorId]                                  string      author id (ur152552172)
+>           [authorNickname]                            string      author nickname
+>           [items]                                     array
+>               [names]                                 array       for people: names, for titles: title
+>                   [0]                                 array
+>                       [id]                            string      nameId: nm1200566, titleId: tt45007835
+>                       [name/title]                    string      person name/title name
+>                       [titleType]                     string      title type (OMITTED for names)
+>                       [thumb] => 
