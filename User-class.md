@@ -1,10 +1,12 @@
 ### Description of the working
 You can use those classes to get predefined lists and User defined lists on IMDb API<br>
-@Note: All methods don't use any parameters<br>
+@Note: All methods don't use any parameters, only the class itself is called with userId<br>
 
 ### Calling the class
+`$imdb = new \Imdb\User("$userId");`<br><br>
 
-`$imdb = new \Imdb\User();`<br><br>
+` @param string $userId User id eg. "ur105395432"`<br>
+` $UserId can be tricky to find, best option is to Google the username, userId will be in the found links`
 
 ### Calling Predefined lists methods
 `$results = $imdb->watch();`<br>
