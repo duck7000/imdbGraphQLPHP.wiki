@@ -28,6 +28,8 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 >               [0]                                     array
 >                   [id]                                string      titleId: tt45007835
 >                   [title]                             string      title name
+>                   [createdDate]                       string      item added date
+>                   [lastModifiedDate]                  string      item last modified date
 >                   [titleType]                         string      title type like movie or tv
 >                   [thumb]                             string      image url
 
@@ -52,5 +54,7 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 >                   [0]                                 array
 >                       [id]                            string      nameId: nm1200566, titleId: tt45007835
 >                       [name/title]                    string      person name/title name
+>                       [createdDate]                   string      item added date
+>                       [lastModifiedDate]              string      item last modified date
 >                       [titleType]                     string      title type (OMITTED for names)
 >                       [thumb]                         string      image url
