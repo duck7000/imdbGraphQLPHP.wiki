@@ -10,6 +10,10 @@ It returns a array of titles found within the given date span with a (possible?)
 
 * @parameter $startDateOverride<br>This defines the startDate override like +3 or -5 etc.<br>Start is current date (for example 2023-10-05)<br>Day can be +5 (example will become 2023-10-10)<br>Or -3 (example will become 2023-10-02).<br>EndDate is fixed set to one year ahead of the startDate Including startDateOverride.<br>Default is set to 0
 
+* @parameter $endDateOverride<br>
+  This defines the endDate override, any number of days is supported up to 365<br>
+  Default is set to 0 (+1year)
+
 * @parameter $filter<br>This defines if disablePopularityFilter is set or not<br>Set to true shows all releases<br>Set to false only returns popular releases so the results within the given date span are far less in that case.<br>Default is set to true
 
 * Thumbnail width and height can be set in config, keep ratio in mind (default: 140x207 pixels)
