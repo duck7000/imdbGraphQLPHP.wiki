@@ -316,7 +316,11 @@ List of all methods, with descriptions and what data they return
 *              [description] => (string) description text
 *              [titleName] =>   (string) (name of the title) A Clockwork Orange
 *              [titleYear] =>   (int) 1971
-*              [playbackUrl] => (string) https://www.imdb.com/video/vi4030506521/
+*              [playbackUrl] => (string) https://www.imdb.com/video/vi4030506521/ (this is playable in browser)
+*              [fullPlaybackUrls] => Array[]
+*                  [0] => string https://imdb-video.media-imdb.com/vi3115516185/1434659454657-dx9ykf-1564078123074.mp4
+*              [fullPreviewUrls] => Array[]
+*                  [0] => string
 *              [imageUrl] =>    (string) 
 
 ### mainaward()
