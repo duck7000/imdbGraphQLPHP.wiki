@@ -317,11 +317,17 @@ List of all methods, with descriptions and what data they return
 *              [titleName] =>   (string) (name of the title) A Clockwork Orange
 *              [titleYear] =>   (int) 1971
 *              [playbackUrl] => (string) https://www.imdb.com/video/vi4030506521/ (this is playable in browser)
-*              [fullPlaybackUrls] => Array[]
-*                  [0] => string https://imdb-video.media-imdb.com/vi3115516185/1434659454657-dx9ykf-1564078123074.mp4
+*              [fullPlaybackUrls] => Array()
+*                  [0] => array()
+*                      [url] =>        string
+*                      [mimeType] =>   string MP4
+*                      [definition] => string DEF_SD
 *              [fullPreviewUrls] => Array[]
-*                  [0] => string
-*              [imageUrl] =>    (string) 
+*                  [0] => array()
+*                      [url] =>        string
+*                      [mimeType] =>   string MP4
+*                      [definition] => string DEF_SD
+*              [imageUrl] =>           string 
 
 ### mainaward()
 * This method gets prestigious Award Summary. Those are the listed on the title page, it includes only prestigious ones.
