@@ -16,7 +16,7 @@ List of all methods, with descriptions and what data they return
 
 ### metacritic()
 * This method gets all metacritic data as displayed on title page
-* Returns array() Warning: this has changed from int to array()
+* Returns array() Warning: this is changed from int to array()
 >     [url] => string (this is the metacritic site url for this title)
 >     [score] => int
 >     [reviewCount] => int
@@ -273,12 +273,12 @@ List of all methods, with descriptions and what data they return
 
 ### interests()
 * This method gets the real interests (incl language interests) like found on top titlepage
-* The interests are not in public GraphQL API, this is an alternative
+* The interests are not in public GraphQL API, this is an almost perfect alternative
 * Returns array[] interests of array(interestId, displayName)
 
 ### interestingKeywords()
-* This method is an alternative for the real interests based on keywords
-* It is a mix of keywords bonded with genre and main genres
+* This method is an alternative for/like interests based on interesting keywords
+* It is a mix of interesting keywords and main genres
 * Returns array[]
 
 ### keyword()
