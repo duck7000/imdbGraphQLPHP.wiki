@@ -17,11 +17,10 @@ You can use this class to search for names on imdb GraphQL API<br>
 
 @return [] array of Names<br>
      array[]
-> *        [0] => Array()
-> *            [id] => 0001228
-> *            [name] => Peter Fonda
-> *            [knownFor] => Array()
-> *                [title] => Easy Rider
-> *                [titleYear] => 1969
-> *            [primaryProfession] => Actor
-> *            [nameSearchObject] => This is a NameSearchObject with id and name included
+>         [0] => Array()
+>             [id] => 0001228
+>             [name] => Peter Fonda
+>             [knownFor] => Array()
+>                 [title] => Easy Rider
+>                 [titleYear] => 1969
+>             [primaryProfession] => Actor
