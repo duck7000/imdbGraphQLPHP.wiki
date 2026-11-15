@@ -59,7 +59,7 @@ List of all methods, with descriptions and what data they return
 * This method gets the main photo image url for thumbnail or full size
 * thumbnail is cropped from center, 190x281 pixels, full is max 1000 pixels
 * @note thumbnail width and height are in config, keep ratio in mind when changing!
-* Returns string url or false
+* Returns string url
 
 ### country()
 * This method gets all countries from this title
@@ -93,7 +93,7 @@ List of all methods, with descriptions and what data they return
 
 ### top250()
 * This method gets the position of a movie or tv show in the top 250 ranked movies or tv shows
-* Returns int or 0
+* Returns int (if no data is found or not in top250 0 is returned)
 
 ### plot()
 * This method gets all title plots without Synopsis
@@ -193,7 +193,7 @@ List of all methods, with descriptions and what data they return
 
 ### isOngoing()
 * This method returns whether a tv series is ended or still running.
-* @return boolean true: still running, false: ended or NULL (not a tv series)
+* @return boolean (true: still running, false: ended or not a tv series)
 
 ### goof()
 * This method gets all goofs from goofs page of this title
@@ -402,7 +402,7 @@ List of all methods, with descriptions and what data they return
 
 ### isAdult()
 * This method gets adult status of this title
-* Returns boolean
+* Returns bool
 
 ### watchOption()
 * watch options by category for this title
@@ -419,7 +419,7 @@ List of all methods, with descriptions and what data they return
 ### productionStatus()
 * This method Get current production status of a title<br>
       e.g. Released, In Development, Pre-Production, Complete, Production etc.
-* Returns string status
+* Returns string
 
 ### news()
 * Get news items about this title, max 100 items!
