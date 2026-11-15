@@ -8,7 +8,7 @@ List of all methods, with descriptions and what data they return
 * This method gets person image:
 * @parameter $thumb boolean true: thumbnail (Default: 140x207), false: large (max 1000 pixels)
 * @note thumbnail width and height are in config, keep ratio in mind when changing
-* Returns string URL or false
+* Returns string
 
 ### birthname()
 * This method gets person birth name
@@ -16,11 +16,11 @@ List of all methods, with descriptions and what data they return
 
 ### nickname()
 * This method gets person nickname
-* Returns string
+* Returns array
 
 ### akaName()
 * This method gets person alternative names like this person https://www.imdb.com/name/nm0000314/
-* Returns array() of aka names
+* Returns array of aka names
 
 ### born()
 * This method gets person birth date and birth location
@@ -44,7 +44,7 @@ List of all methods, with descriptions and what data they return
 
 ### age()
 * This method gets person age
-* Returns int (or null)
+* Returns int (if no data is available 0 is returned)
 
 ### profession()
 * This method gets person professions
