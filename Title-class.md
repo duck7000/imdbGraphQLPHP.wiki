@@ -42,8 +42,11 @@ List of all methods, with descriptions and what data they return
 >             [siteUrl]     string|null
 
 ### rank()
-* This method gets the current popularity rank, change direction and difference with the previous rank of a title.
-* Returns:  array(currentRank: int, changeDirection: string, difference: int)
+* This method gets popularity rank, change direction and difference
+* @return array
+>     [currentRank]        int|null
+>     [changeDirection]    string|null
+>     [difference]         int|null
 
 ### faq()
 * This method gets all frequently asked questions of a title. It includes questions without a answer
