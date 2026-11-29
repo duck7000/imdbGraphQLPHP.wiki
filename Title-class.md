@@ -2,12 +2,22 @@ List of all methods, with descriptions and what data they return
 
 ### titleYearMovietype()
 * This method gets title, originalTitle, year, endYear and movietype.
-* warning: this method replaces title(), originalTitle(), year(), endYear() and movietype().
-* Returns array(title:string|null, originalTitle:string|null, year:int|null, endYear:int|null, movietype:string|null)
+* @note: this method replaces title(), originalTitle(), year(), endYear() and movietype().
+* @return array
+>     [title]          string|null
+>     [originalTitle]  string|null
+>     [year]           int|null
+>     [endYear]        int|null
+>     [movietype]      string|null
 
 ### runtime()
-* This method gets all runtimes as displayed on title/technical page.
-* Returns array of array (time: int, country: string|null, annotations: array())
+* This method gets all runtimes as displayed on title/technical page
+* @note annotations: extra comments
+* @return array
+>     [0] array
+>         [time]          int|null 104
+>         [annotations]   array
+>         [country]       string|null
 
 ### ratingVotes()
 * This method gets imdb rating and Votes as displayed on title page
