@@ -28,17 +28,18 @@ List of all methods, with descriptions and what data they return
 
 ### metacritic()
 * This method gets all metacritic data as displayed on title page
-* Returns array() Warning: this is changed from int to array()
->     [url] => string (this is the metacritic site url for this title)
->     [score] => int
->     [reviewCount] => int
->     [reviews] => Array()
->             [0]
->                     [reviewer] => string
->                     [score] => int
->                     [quote] => string
->                     [siteName] => string
->                     [siteUrl] => string
+* @note: output is changed from int to array()
+* @return array
+>     [url]            string|null
+>     [score]          int|0
+>     [reviewCount]    int|0
+>     [reviews]        array
+>         [0]
+>             [reviewer]    string|null
+>             [score]       int|0
+>             [quote]       string|null
+>             [siteName]    string|null
+>             [siteUrl]     string|null
 
 ### rank()
 * This method gets the current popularity rank, change direction and difference with the previous rank of a title.
