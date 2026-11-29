@@ -20,9 +20,11 @@ List of all methods, with descriptions and what data they return
 >         [country]       string|null
 
 ### ratingVotes()
-* This method gets imdb rating and Votes as displayed on title page
-* Warning: this method replaces rating() and votes()
-* Returns array(rating:float, votes:int)
+* This method gets rating and Votes as displayed on title page
+* @note: this method replaces rating() and votes()
+* @returns array
+>     [rating] float|0
+>     [votes]  int|0
 
 ### metacritic()
 * This method gets all metacritic data as displayed on title page
