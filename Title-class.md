@@ -163,12 +163,13 @@ List of all methods, with descriptions and what data they return
 
 ### tagline()
 * This method gets all taglines from this title
-* Returns array[0..n] of strings for each tagline
+* @return array
+>      [0] string
 
 ### principalCredits()
-* This method gets prinicipal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available
+* This method gets principal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available
 * Limited to 3 items for each category
-* Returns array[category] of array(name: string , imdbid: string)
+* Returns array[category] of array(name: string , IMDb: string)
 
 ### cast()
 * This method gets all cast members, their played characters, Image url and comments
