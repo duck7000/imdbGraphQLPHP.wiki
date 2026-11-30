@@ -98,7 +98,10 @@ List of all methods, with descriptions and what data they return
 
 ### country()
 * This method gets all countries from this title
-* Returns array[0..n] of array(id|string, text|string)
+* @return array
+>     [0] array
+>         [id]    string|null
+>         [text]  string|null
 
 ### alsoknow()
 * This method gets title alternative names based on different countries as shown on release info page. First item in output array will be               original title
