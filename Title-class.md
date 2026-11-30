@@ -135,9 +135,9 @@ List of all methods, with descriptions and what data they return
 >         [rating]    string|null
 >         [comment]   array
 
-### parentsGuide()
+### parentsGuide($spoil = false)
 * This method Gets Info for parents like Violence, Drugs. Alcohol etc
-* @param $spoil bool true: spoilers included, false: spoilers not included
+* @param $spoil bool include spoilers or not
 * @return array (categorized)
 >      [nudity] array
 >          [severity]              string|null
@@ -153,8 +153,9 @@ List of all methods, with descriptions and what data they return
 * @note if no data is found or not in top250 0 is returned
 * @return int
 
-### plot()
+### plot($spoil = false)
 * This method gets all title plots without Synopsis
+* @param bool $poil include spoilers or not
 * @return array
 >     [0] array
 >         [plot]      string|null
