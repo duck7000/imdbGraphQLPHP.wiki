@@ -86,14 +86,15 @@ List of all methods, with descriptions and what data they return
 >             [1] string|null
 
 ### plotoutline()
-* This method gets the main Plot outline for this movie as displayed on top of title page.
-* Returns string
+* This method gets the main Plot outline for this movie as displayed on top of title page
+* @return string
 
-### photo()
+### photo($thumb = true)
 * This method gets the main photo image url for thumbnail or full size
-* thumbnail is cropped from center, 190x281 pixels, full is max 1000 pixels
-* @note thumbnail width and height are in config, keep ratio in mind when changing!
-* Returns string url
+* @note thumbnail is cropped from center, 190x281 pixels, full is max 1000 pixels
+* @note thumbnail width and height are set in config, keep ratio in mind!
+* @param bool $thumb true: thumbnail (height: 281), false: large (max 1000 pixels)
+* @return string
 
 ### country()
 * This method gets all countries from this title
