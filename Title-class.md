@@ -115,9 +115,17 @@ List of all methods, with descriptions and what data they return
 >             [0] string|null
 
 ### alsoknow()
-* This method gets title alternative names based on different countries as shown on release info page. First item in output array will be               original title
-* @return array<array{title: string, country: string|Unknown, countryId: string, language: string, languageId: string, comment: array()}>
-* Ordered Ascending by Country
+* This method gets title alternative names based on different countries
+* @note First item in output array will always be original title
+* @note Ordered Ascending by Country
+* @return array
+>     [0] array
+>         [title]         string|null First element is always original title of this title
+>         [country]       string|null First element is always text: 'Original Title'
+>         [countryId]     string|null
+>         [language]      string|null
+>         [languageId]    string|null
+>         [comment] array
 
 ### mpaa()
 * This method Gets the MPAA rating / Parental Guidance / Age rating for this title by country
