@@ -150,7 +150,7 @@ List of all methods, with descriptions and what data they return
 
 ### top250()
 * This method gets the position of a movie or tv show in the top 250 ranked movies or tv shows
-* Returns int (if no data is found or not in top250 0 is returned)
+* @return int (if no data is found or not in top250 0 is returned)
 
 ### plot()
 * This method gets all title plots without Synopsis
