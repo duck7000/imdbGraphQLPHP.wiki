@@ -49,9 +49,13 @@ List of all methods, with descriptions and what data they return
 >     [difference]         int|null
 
 ### faq()
-* This method gets all frequently asked questions of a title. It includes questions without a answer
-* @param $spoiler boolean include spoilers or not, isSpoiler indicates if the question is spoiler or not.
-* Returns:  array of array(question: string, answer: string, isSpoiler: boolean)
+* This method gets all frequently asked questions of a title incl questions without a answer
+* @param bool $spoiler include spoilers or not
+* @return array
+>     [0] array
+>         [question]      string|null
+>         [answer]        string|null
+>         [isSpoiler]     bool
 
 ### recommendation()
 * This method gets 12 recommended titles related to the current title.
