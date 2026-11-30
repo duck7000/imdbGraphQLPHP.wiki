@@ -78,7 +78,12 @@ List of all methods, with descriptions and what data they return
 
 ### genre()
 * This method gets all main and sub genres this title is registered for
-* Returns array genres (array[0..n] of mainGenre| string, subGenre| array())
+* @return array
+>     [0] array
+>         [mainGenre] string|null
+>         [subGenre] array
+>             [0] string|null
+>             [1] string|null
 
 ### plotoutline()
 * This method gets the main Plot outline for this movie as displayed on top of title page.
