@@ -103,14 +103,21 @@ List of all methods, with descriptions and what data they return
 >         [id]    string|null
 >         [text]  string|null
 
+### releaseDate()
+* This method gets all release dates of this title
+* @return array
+>     [0] array
+>         [country]   string|null
+>         [day]       int|null
+>         [month]     int|null
+>         [year]      int|null
+>         [attributes] array
+>             [0] string|null
+
 ### alsoknow()
 * This method gets title alternative names based on different countries as shown on release info page. First item in output array will be               original title
 * @return array<array{title: string, country: string|Unknown, countryId: string, language: string, languageId: string, comment: array()}>
 * Ordered Ascending by Country
-
-### releaseDate()
-* This method gets all release dates of this title
-* Returns array of array(country: string , day: int , month: int, year: int, attributes: array())
 
 ### mpaa()
 * This method Gets the MPAA rating / Parental Guidance / Age rating for this title by country
