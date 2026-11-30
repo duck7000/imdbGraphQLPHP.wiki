@@ -154,7 +154,10 @@ List of all methods, with descriptions and what data they return
 
 ### plot()
 * This method gets all title plots without Synopsis
-* Returns array of array(plot: string , author: string)
+* @return array
+>     [0] array
+>         [plot]      string|null
+>         [author]    string|null
 
 ### tagline()
 * This method gets all taglines from this title
