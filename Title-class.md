@@ -129,7 +129,11 @@ List of all methods, with descriptions and what data they return
 
 ### mpaa()
 * This method Gets the MPAA rating / Parental Guidance / Age rating for this title by country
-* Returns array of array(country: string , rating: string ,comment: array())
+* @return array
+>     [0] array
+>         [country]   string|null
+>         [rating]    string|null
+>         [comment]   array
 
 ### parentsGuide()
 * This method Gets Info for parents like Violence, Drugs. Alcohol etc
