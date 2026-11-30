@@ -58,10 +58,16 @@ List of all methods, with descriptions and what data they return
 >         [isSpoiler]     bool
 
 ### recommendation()
-* This method gets 12 recommended titles related to the current title.
-* Image thumbnail is cropped from center, 140x207 pixels
-* @note thumbnail width and height are in config, keep ratio in mind when changing!
-* Returns:  array of array(title: string, imdbid: string, rating: int, img: string, year: int)
+* This method gets 12 recommended titles related to the current title
+* @note image thumbnail is cropped from center, 140x207 pixels
+* @note thumbnail width and height are set in config, keep ratio in mind!
+* @return array
+>     [0] array
+>         [title]     string|null
+>         [imdbid]    string|null
+>         [rating]    float|0
+>         [img]       string|null
+>         [year]      int|null
 
 ### language()
 * This method gets all languages spoken in this title
