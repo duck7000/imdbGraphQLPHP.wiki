@@ -71,7 +71,10 @@ List of all methods, with descriptions and what data they return
 
 ### language()
 * This method gets all languages spoken in this title
-* Returns array (array[0..n] of array(id|string, text|string))
+* @return array
+>     [0] array
+>         [id]    string|null
+>         [text]  string|null
 
 ### genre()
 * This method gets all main and sub genres this title is registered for
