@@ -167,9 +167,13 @@ List of all methods, with descriptions and what data they return
 >      [0] string
 
 ### principalCredits()
-* This method gets principal credits as displayed on top title page. It can contain director, writer, creator and stars. Not all categories are always available
-* Limited to 3 items for each category
-* Returns array[category] of array(name: string , IMDb: string)
+* This method gets principal credits
+* @note Limited to 3 items for each category
+* @return array
+>     [Director] array
+>         [0] array
+>             [name]      string|null
+>             [imdbid]    string|null
 
 ### cast()
 * This method gets all cast members, their played characters, Image url and comments
