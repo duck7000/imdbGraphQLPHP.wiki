@@ -349,8 +349,8 @@ List of all methods, with descriptions and what data they return
 * This method gets all seasons/years and all episodes of this title
 * @note array indexes reflects the real season, year and Episode numbers
 * @note they can start at 0 (pilot episode) Season/year/episode can be -1 (unknown episode)
-* @param $thumb boolean true: thumbnail is cropped from center, 224x126 pixels, false: full is max width 1000 pixels
 * @note thumbnail width and height are in config, keep ratio in mind when changing!
+* @param $thumb bool true: thumbnail is cropped from center, 224x126, false: full max width 1000p
 * @param $yearbased bool episodes sorted, true: by year, false: by season, default: false
 * @return array
 >      [1] array        can be season number, year or -1 (Unknown)
