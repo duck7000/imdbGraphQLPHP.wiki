@@ -213,49 +213,137 @@ List of all methods, with descriptions and what data they return
 
 ### writer()
 * This method gets all writers of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* Note: episode info IS accurate for each writer, however it is in total, not per separate job.
-* thumbnail size 140x207 fixed
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### producer()
 * This method gets all producers of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* thumbnail size 140x207 fixed
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### composer()
 * This method gets all composers of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* thumbnail size 140x207 fixed
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### stunts()
 * This method gets all stunts credits of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* thumbnail size 140x207 fixed
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### thanks()
 * This method gets all thanks credits of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* thumbnail size 140x207 fixed
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### visualEffects()
 * This method gets all Visual Effects credits of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* thumbnail size 140x207 fixed
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### specialEffects()
 * This method gets all Special Effects credits of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* thumbnail size 140x207 fixed
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### voiceActor()
 * This method gets all voice actors credits of this title
-* those are normally listed under miscellaneous but now under voice actor - dubbing 
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* thumbnail size 140x207 fixed
+* @note those are normally listed under miscellaneous but now under voice actor - dubbing 
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### crazyCredit()
 * This method gets all crazy credits of this title
-* Returns array() with each index a crazy credit
+* @return array
+>      [0] string
 
 ### episode()
 * This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown)
