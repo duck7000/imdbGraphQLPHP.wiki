@@ -177,15 +177,18 @@ List of all methods, with descriptions and what data they return
 
 ### cast()
 * This method gets all cast members, their played characters, Image url and comments
-* thumbnail is cropped from center, 32x44 pixels
-* Returns array cast (array[0..n] of array(
-* imdb: string
-* name: string
-* alias: string
-* credited: true|false (true if credited, false if stated uncredited)
-* array character (all characters this person plays in this title)
-* array comments (all comments like archive or voice)
-* thumb: string url
+* @note thumbnail is cropped from center, set in config, default: 32x44 pixels
+* @return array
+>      [0] array
+>          [imdb]          string|null
+>          [name]          string|null
+>          [alias]         string|null
+>          [credited]      bool
+>          [character]     array
+>              [0] string|null
+>          [comment] array
+>          [thumb] string|null
+
 
 ### director()
 * This method gets all directors of this title
