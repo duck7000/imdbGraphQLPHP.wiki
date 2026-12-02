@@ -382,7 +382,9 @@ List of all methods, with descriptions and what data they return
 
 ### quote()
 * This method gets all quotes from quotes page of this title.
-* Returns array , every index is a quote.
+* @return array
+>      [0] array
+>          [0] string
 
 ### trivia()
 * This method gets all trivia from trivia page of this title. Default spoilers are excluded.
