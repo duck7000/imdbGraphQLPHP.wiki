@@ -374,7 +374,11 @@ List of all methods, with descriptions and what data they return
 ### goof()
 * This method gets all goofs from goofs page of this title
 * @param $spoil false: exclude spoilers, true: include spoilers
-* @return array goofs (array[categoryId] of array[content, isSpoiler]
+* @return array
+>      [factualError] array
+>          [0] array
+>              [content] string|null
+>              [isSpoiler] bool|false
 
 ### quote()
 * This method gets all quotes from quotes page of this title.
