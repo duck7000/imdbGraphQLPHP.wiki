@@ -346,19 +346,26 @@ List of all methods, with descriptions and what data they return
 >      [0] string
 
 ### episode()
-* This method gets all seasons/years and all episodes of this title. The outer array index reflects the real season or year! Episodes can start at 0 (pilot episode) Season/year can be -1 (unknown)
+* This method gets all seasons/years and all episodes of this title
+* @note array indexes reflects the real season, year and Episode numbers
+* @note they can start at 0 (pilot episode) Season/year/episode can be -1 (unknown episode)
 * @param $thumb boolean true: thumbnail is cropped from center, 224x126 pixels, false: full is max width 1000 pixels
 * @note thumbnail width and height are in config, keep ratio in mind when changing!
-* @param $yearbased int This gives user control if returned episodes are year based (1)or season based (0), default: 0 (season based)
-* Returns  array episodes (array[0..n] of array(
-* imdb: string
-* title: string
-* airdate: string
-* airdateParts: array(day|int, month|int, year|int)
-* plot: string
-* season: int can be seasonnumber, year or -1 (unknown)
-* episode: int can be episodenumber can be 0( pilot episode) or -1 (unknown)
-* imgUrl: string image url))
+* @param $yearbased bool episodes sorted, true: by year, false: by season, default: false
+* @return array
+>      [1] array        can be season number, year or -1 (Unknown)
+>          [1] array          can be episode number or -1 (Unknown)
+>              [imdbid]        string|null
+>              [title]         string|null
+>              [airdate]       string (e.g. 7 jun. 2010)
+>              [airdateParts]  array
+>                  [day]    int|null
+>                  [month]  int|null
+>                  [year]   int|null
+>              [plot]     string|null
+>              [season]   string can be season number, year or -1 (Unknown)
+>              [episode]  string can be episode number or -1 (Unknown)
+>              [imgUrl]   string|null
 
 ### isOngoing()
 * This method returns whether a tv series is ended or still running.
