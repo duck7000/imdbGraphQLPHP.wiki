@@ -192,8 +192,19 @@ List of all methods, with descriptions and what data they return
 
 ### director()
 * This method gets all directors of this title
-* Returns array of array(imdb: string , name: string , jobs: array[], attributes: array[], episode: array(total, year, endYear), titleFullImageUrl, titleThumbImageUrl)
-* thumbnail size 140x207 fixed
+* @note thumbnail size is fixed 140x207
+* @return array
+>      [0] => Array
+>          [imdb]                  string|null
+>          [name]                  string|null
+>          [jobs]                  array
+>          [attributes]            array
+>          [episode]               array
+>              [total]     int|null
+>              [year]      int|null
+>              [endYear]   int|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### cinematographer()
 * This method gets all cinematographers of this title
