@@ -345,7 +345,7 @@ List of all methods, with descriptions and what data they return
 * @return array
 >      [0] string
 
-### episode()
+### episode($thumb = true, $yearbased = false)
 * This method gets all seasons/years and all episodes of this title
 * @note array indexes reflects the real season, year and Episode numbers
 * @note they can start at 0 (pilot episode) Season/year/episode can be -1 (unknown episode)
@@ -371,7 +371,7 @@ List of all methods, with descriptions and what data they return
 * This method returns whether a tv series is ended or still running.
 * @return boolean (true: still running, false: ended or not a tv series)
 
-### goof()
+### goof($spoil = false)
 * This method gets all goofs from goofs page of this title
 * @param $spoil false: exclude spoilers, true: include spoilers
 * @return array
@@ -386,7 +386,7 @@ List of all methods, with descriptions and what data they return
 >      [0] array
 >          [0] string
 
-### trivia()
+### trivia($spoil = false)
 * This method gets all trivia from trivia page of this title. Default spoilers are excluded.
 * @param bool $spoil include spoilers or not
 * @return array
