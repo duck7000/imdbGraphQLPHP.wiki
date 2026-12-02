@@ -347,6 +347,7 @@ List of all methods, with descriptions and what data they return
 
 ### episode($thumb = true, $yearbased = false)
 * This method gets all seasons/years and all episodes of this title
+* **@NOTE! parameter $yearbased is changed to bool, default is false: season based**
 * @note array indexes reflects the real season, year and Episode numbers
 * @note they can start at 0 (pilot episode) Season/year/episode can be -1 (unknown episode)
 * @note thumbnail width and height are in config, keep ratio in mind when changing!
