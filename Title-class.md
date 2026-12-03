@@ -400,25 +400,26 @@ List of all methods, with descriptions and what data they return
 
 ### soundtrack()
 * This method gets all soundtracks listed at the soundtrack page of this title.
-* Returns array of array(soundtrack: string|Unknown , credits: array of strings, creditSplit array(creditType: string, name: string, id: string, attribute: string) array comments())
-* result array looks like this
-> * Array()
-> *      [0] => Array()
-> *          [soundtrack] => (string) Dangerous
-> *          [credits] => Array()
-> *              [0] => (string) Performed by The Doobie Brothers
-> *              [1] => (string) Written by Patrick Simmons (as Pat Simmons)
-> *              [2] => (string) Published by Soquel Songs and ASCAP
-> *              [3] => (string) Courtesy of Capitol Records
-> *          [creditSplit] => Array()
-> *              [creditors] => Array()
-> *                  [0] => Array()
-> *                      [creditType] => (string) Written by
-> *                      [name] =>       (string) Patrick Simmons
-> *                      [nameId] =>     (string) 2003944
-> *                      [attribute] =>  (string) as Pat Simmons
-> *              [comment] => Array()
-> *                  [0] => (string) Courtesy of Capitol Records 
+* @note [credits]: all credit lines as text, each index one creditline
+* @note [creditSplit]: credits split by type, name, nameId and attribute
+* @note [comment]: if not a credited person, it is considered comment as plain text
+* @return array
+>      [0] array
+>          [soundtrack]  string Dangerous
+>              [credits] array
+>                  [0]  string Performed by The Doobie Brothers
+>                  [1]  string Written by Patrick Simmons (as Pat Simmons)
+>                  [2]  string Published by Soquel Songs and ASCAP
+>                  [3]  string Courtesy of Capitol Records
+>              [creditSplit] array
+>                  [creditors] array
+>                      [0] array
+>                          [creditType]  string Written by
+>                          [name]        string Patrick Simmons
+>                          [nameId]      string 2003944
+>                          [attribute]   string as Pat Simmons
+>                  [comment] array
+>                      [0]  string Courtesy of Capitol Records
 
 
 ### location()
