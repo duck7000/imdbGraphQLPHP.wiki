@@ -505,8 +505,12 @@ List of all methods, with descriptions and what data they return
 
 ### gross()
 * This method gets Info about Grosses, ranked by amount
-* Returns array (areatype: string, amount: int, currency: string)
-* area type: part of the world for this gross (world wide, domestic etc)
+* @note areatype: part of the world for this gross (world wide, domestic etc)
+* @return array
+>     [0] array
+>         [areatype]  string|null
+>         [amount]    int|null
+>         [currency]  string|null
 
 ### interests()
 * This method gets the real interests (incl language interests) like found on top titlepage
