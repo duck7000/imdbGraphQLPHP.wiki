@@ -476,7 +476,16 @@ List of all methods, with descriptions and what data they return
 
 ### connection()
 * This method gets all connections from this title related to other titles.
-* Returns:  array of array(titleId: string, titleName: string, titleType: string, year: int, endYear: int, seriesName: string, description: string)
+* @return array
+>     [featuredIn] array
+>         [0] array
+>             [titleId]       string|null
+>             [titleName]     string|null
+>             [titleType]     string|null
+>             [year]          int|null
+>             [endYear]       int|null
+>             [seriesName]    string|null
+>             [description]   string|null
 
 ### extSites()
 * This method gets external websites with info of this title, excluding external reviews.
