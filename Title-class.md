@@ -499,7 +499,9 @@ List of all methods, with descriptions and what data they return
 
 ### budget()
 * This method gets production budget
-* Returns array(amount: int, currency: string)
+* @return array
+>     [amount]     int|null
+>     [currency]   string|null
 
 ### gross()
 * This method gets Info about Grosses, ranked by amount
