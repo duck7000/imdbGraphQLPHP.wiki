@@ -421,12 +421,14 @@ List of all methods, with descriptions and what data they return
 >                  [comment] array
 >                      [0]  string Courtesy of Capitol Records
 
-
 ### location()
 * This method gets all filming locations listed at the locations page of this title.
-* Returns array of array(real: string , movie: array of strings)
-* real: the actual real location.
-* movie: the scene in the movie
+* @note real: the actual real location, movie: the scene in the movie
+* @return array
+>      [0] array
+>          [real] string|null
+>          [movie] array
+>              [0] string|null
 
 ### prodcompany()
 * This method gets all production companies that worked on this title
