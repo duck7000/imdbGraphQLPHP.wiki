@@ -489,7 +489,13 @@ List of all methods, with descriptions and what data they return
 
 ### extSites()
 * This method gets external websites with info of this title, excluding external reviews.
-* Returns:  array of array('label': string, 'url': string, 'language': array[]))
+* @return array
+>     [misc] array
+>        [0] array
+>            [label]     string|null
+>            [url]       string|null
+>            [language]  array
+>                [0] string|null
 
 ### budget()
 * This method gets production budget
