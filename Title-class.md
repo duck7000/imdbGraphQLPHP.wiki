@@ -432,19 +432,47 @@ List of all methods, with descriptions and what data they return
 
 ### prodcompany()
 * This method gets all production companies that worked on this title
-* Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
+* @return array
+>     [0] array
+>         [name]          string|null
+>         [id]            string|null
+>         [country]       string|null
+>         [attribute]     array
+>             [0] string|null
+>         [year]           int|null
 
 ### distcompany()
 * This method gets all distribution companies that worked on this title
-* Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
+* @return array
+>     [0] array
+>         [name]          string|null
+>         [id]            string|null
+>         [country]       string|null
+>         [attribute]     array
+>             [0] string|null
+>         [year]           int|null
 
 ### specialcompany()
 * This method gets all special effects companies that worked on this title
-* Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
+* @return array
+>     [0] array
+>         [name]          string|null
+>         [id]            string|null
+>         [country]       string|null
+>         [attribute]     array
+>             [0] string|null
+>         [year]           int|null
 
 ### othercompany()
 * This method gets all miscellaneous companies that worked on this title
-* Returns array of array(name: string , id: string , country: string , attribute: string , year: int)
+* @return array
+>     [0] array
+>         [name]          string|null
+>         [id]            string|null
+>         [country]       string|null
+>         [attribute]     array
+>             [0] string|null
+>         [year]           int|null
 
 ### connection()
 * This method gets all connections from this title related to other titles.
