@@ -514,8 +514,11 @@ List of all methods, with descriptions and what data they return
 
 ### interests()
 * This method gets the real interests (incl language interests) like found on top titlepage
-* The interests are not in public GraphQL API, this is an almost perfect alternative
-* Returns array[] interests of array(interestId, displayName)
+* @note interests are not in public GraphQL API, this is an almost perfect alternative
+* @return array
+>     [0] array
+>         [interestId]    string in0000095
+>         [displayName]   string Dark Fantasy
 
 ### interestingKeywords()
 * This method is an alternative for/like interests based on interesting keywords
