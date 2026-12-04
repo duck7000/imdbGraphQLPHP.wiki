@@ -521,9 +521,11 @@ List of all methods, with descriptions and what data they return
 >         [displayName]   string Dark Fantasy
 
 ### interestingKeywords()
-* This method is an alternative for/like interests based on interesting keywords
-* It is a mix of interesting keywords and main genres
-* Returns array[]
+* This method is an alternative for interests() based on interesting keywords
+* @note It is a mix of interesting keywords and main genres
+* @return array
+>     [0] string Dark Fantasy
+>     [1] string Psychological Horror
 
 ### keyword()
 * This method gets all keywords listed at keywords page of this title
