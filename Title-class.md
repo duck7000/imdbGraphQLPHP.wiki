@@ -15,7 +15,7 @@ List of all methods, with descriptions and what data they return
 * @note annotations: extra comments
 * @return array
 >     [0] array
->         [time]          int|null 104
+>         [time]          int|null
 >         [annotations]   array
 >         [country]       string|null
 
