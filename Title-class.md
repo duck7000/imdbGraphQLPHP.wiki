@@ -529,11 +529,11 @@ List of all methods, with descriptions and what data they return
 
 ### keyword()
 * This method gets all keywords listed at keywords page of this title
-* Returns array() keywords by category
-* [subgenre] => Array
-*     [0] => Array()
-*         [id] => kw0531435
-*         [text] => zombie horror
+* @return array
+>     [subgenre] array
+>         [0] array
+>             [id]     string|null kw0531435
+>             [text]   string|null zombie horror
 
 ### alternateversion()
 * This method gets all alternative versions of this title
