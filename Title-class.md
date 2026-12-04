@@ -543,7 +543,7 @@ List of all methods, with descriptions and what data they return
 ### mainphoto($amount = 6)
 * @note THIS METHOD IS CHANGED
 * This method gets (default 6) photo’s from photo page of this title
-* @note thumbUrl thumb height is set in config, width is variable (default: 100px)
+* @note thumbUrl quality level 75, height set in config, variable width (default: 100px)
 * @note largeUrl quality level 100, max width 1000 pixels
 * @note fullUrl untouched as is url, Warning this can be a very large image!
 * @parameter int $amount controls how many photos are returned (max 9999)
