@@ -537,7 +537,8 @@ List of all methods, with descriptions and what data they return
 
 ### alternateversion()
 * This method gets all alternative versions of this title
-* Returns array strings
+* @return array
+>     [0] string
 
 ### mainphoto()
 * This method gets (default 6) photo’s from photo page of this title
