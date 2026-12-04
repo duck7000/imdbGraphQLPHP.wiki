@@ -540,18 +540,15 @@ List of all methods, with descriptions and what data they return
 * @return array
 >     [0] string
 
-### mainphoto()
+### mainphoto($amount = 6, $thumb = true)
 * This method gets (default 6) photo’s from photo page of this title
-* @note thumbnail height is set in config (default: 100px)
-* @parameter $amount controls how many photos are returned (max 9999)
-* @param $thumb boolean
-*      true: height is always the same (set in config), width is variable!
-*      false: untouched max width 1000 pixels
-* Returns array of strings image urls
-
-### trailer()
-* ATTENTION: This method is removed!, use video()
-
+* @note $thumb height is set in config (default height: 100px)
+* @note $thumb true: height is always the same, width is variable!
+* @note $thumb false: untouched max width 1000 pixels
+* @parameter int $amount controls how many photos are returned (max 9999)
+* @param bool $thumb
+* @return array
+>     [0] string
 
 ### video()
 * This method gets all videos from videos page of this title
