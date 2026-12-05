@@ -25,12 +25,12 @@ List of all methods, with descriptions and what data they return
 
 ### born()
 * This method gets person birth date and birth location
-* Returns array(
-* day: int,
-* month: string (month name),
-* mon: int (month number),
-* year: int
-* place: string (birth location)
+* @return array
+>      [day]       int|null
+>      [month]     string|null month name e.g. April
+>      [mon]       int|null month number e.g. 4
+>      [year]      int|null
+>      [place]     string|null
 
 ### died()
 * This method gets person death date, death location, death cause and death status
