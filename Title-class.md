@@ -592,46 +592,26 @@ List of all methods, with descriptions and what data they return
 
 ### award()
 * This method gets all awards from a title
-* Sort is fixed by: PRESTIGIOUS, order: DESC (prestigious first, highest first, just like the imdb awards page)
-* This method uses 2 parameters, $winsOnly and $event:
->       @parm $winsOnly Default: false Set to true will only get won awards
->       @param $event Default: "" with this you can limit the results to specific events like oscar
->           Possible values for $event:
->           "ev0000003" (Academy Awards USA) (Oscar)
->           "ev0000223" (Primetime Emmy Awards) (Emmy Award)
->           "ev0000292" (Golden Globes USA) (Golden Globe)
->           "ev0000471" (National Society of Film Critics Awards, USA)
->           "ev0000004" (Academy of Science Fiction, Fantasy & Horror Films, USA)
->           "ev0000123" (BAFTA Awards)
->           "ev0000296" (Satellite Awards)
->           "ev0000453" (MTV Movie + TV Awards)
->           "ev0000511" (Online Film Critics Society Awards)
->           "ev0000786" (Empire Awards, UK)
->           "ev0001644" (DVD Exclusive Awards)
->           "ev0002704" (Online Film & Television Association)
->           "ev0002990" (Awards Circuit Community Awards)
->           "ev0003023" (Golden Schmoes Awards)
->           "ev0000133" (Critics Choice Awards)
->           "ev0000403" (London Critics Circle Film Awards)
->           "ev0000530" (People's Choice Awards, USA)
->           There are even more..
-
-* Returns array[festivalName][0..n] of  of array(
-* awardYear: int (-1 if no data) The year of the event
-* awardWinner: Bool true or false True if won
-* awardCategory: The category from the award like best actor
-* awardName: Name of the award like Oscar
-* awardPerons array:
-    * creditId Id of the credited person
-    * creditName Name of the credited person
-    * creditNote Any comments added
-    * nameFullImageUrl (string) max width 1000 pixels
-    * nameThumbImageUrl (string) 140x207 pixels fixed
-* awardNotes: Any notes like Based on the novel
-* awardOutcome: Like Nominee or Winner
-* total array
-    * win Total wins (int)
-    * nom Total Nominated (int)
+* Sorted by: PRESTIGIOUS, order: DESC (prestigious first, highest first)
+* @return array
+>      [ev0000003] array
+>          [0] array
+>              [eventName]        string
+>              [awardYear]        int|null
+>              [awardCategory]    string|null
+>              [awardName]        string|null
+>              [awardPerons] array
+>                  [0] array
+>                      [creditId]              string|null 0000040
+>                      [creditName]            string|null Stanley Kubrick
+>                      [creditNote]            string|null screenplay/director
+>                      [nameFullImageUrl]      string|null max width 1000 pixels
+>                      [nameThumbImageUrl]     string|null 140x207 pixels fixed
+>              [awardNotes]       string|null Based on the novel
+>              [awardOutcome]     string|null Nominee
+>      [total] array
+>          [win] int 12
+>          [nom] int 26
 
 ### sound()
 * This method gets all sound formats of this title
