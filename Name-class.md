@@ -19,8 +19,9 @@ List of all methods, with descriptions and what data they return
 * @return array
 
 ### akaName()
-* This method gets person alternative names like this person https://www.imdb.com/name/nm0000314/
-* Returns array of aka names
+* This method gets person alternative names
+* @note like this person https://www.imdb.com/name/nm0000314/
+* @return array
 
 ### born()
 * This method gets person birth date and birth location
