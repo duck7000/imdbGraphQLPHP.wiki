@@ -670,9 +670,9 @@ List of all methods, with descriptions and what data they return
 >              [logoUrl]         string|null
 
 ### productionStatus()
-* This method Get current production status of a title<br>
-      e.g. Released, In Development, Pre-Production, Complete, Production etc.
-* Returns string
+* This method Get current production status of a title
+* @note like Released, In Development, Pre-Production, Complete, Production etc.
+* @return string
 
 ### news()
 * Get news items about this title, max 100 items!
