@@ -615,19 +615,35 @@ List of all methods, with descriptions and what data they return
 
 ### sound()
 * This method gets all sound formats of this title
-* Returns array of array(type: string, attributes: array())
+* @return array
+>     [0] array
+>         [type] string|null
+>         [attributes] array
+>             [0] string|null
 
 ### color()
 * This method gets all color formats of this title
-* Returns array of array(type: string, attributes: array())
+* @return array
+>     [0] array
+>         [type] string|null
+>         [attributes] array
+>             [0] string|null
 
 ### aspectRatio()
 * This method gets all aspect ratio formats of this title
-* Returns array of array(type: string, attributes: array())
+* @return array
+>     [0] array
+>         [type] string|null
+>         [attributes] array
+>             [0] string|null
 
 ### camera()
 * This method gets all camera types used in this title
-* Returns array of array(type: string, attributes: array())
+* @return array
+>     [0] array
+>         [type] string|null
+>         [attributes] array
+>             [0] string|null
 
 ### featuredReview()
 * This method gets 5 featured reviews of a title. (only 5 available)
