@@ -676,27 +676,25 @@ List of all methods, with descriptions and what data they return
 
 ### news()
 * Get news items about this title, max 100 items!
-* Thumbnail, fixed 500x281 pixels
-* @return array() of array()
-
-> *      [id] =>                 (string)
-> *      [title] =>              (string) e.g. The best movies on Netflix right now
-> *      [author] =>             (string) e.g. The A.V. Club
-> *      [date] =>               (string) e.g. 2024-12-01T02:00:00Z
-> *      [extUrl] =>             (string) e.g. https://www.avclub.com/1842540580
-> *      [extHomepageUrl] =>     (string) e.g. http://www.avclub.com/content/home
-> *      [extHomepageLabel] =>   (string) e.g. avclub.com
-> *      [textHtml] =>           (string) (including html)
-> *      [textText] =>           (string)
-> *      [thumbnailUrl] =>       (string)
+* @note thumbnail, fixed 500x281 pixels
+* @return array
+>      [0] array
+>          [id]                  string|null
+>          [title]               string|null
+>          [author]              string|null
+>          [date]                string|null
+>          [extUrl]              string|null
+>          [extHomepageUrl]      string|null
+>          [extHomepageLabel]    string|null
+>          [textHtml]            string|null (in html)
+>          [textText]            string|null (in text)
+>          [thumbnailUrl]        string|null
 
 ### checkRedirect()
 * This method is a helper that Checks if imdbid is redirected to another id or not.
-* It sometimes happens that imdb redirects an existing id to a new id.
-* If user uses search class this check isn't necessary as the returned results already contain a possible new imdbid
-* @var $this->imdbID The imdbid used to call this class
-* @var $titleImdbId the returned imdbid from Graphql call (in some cases this can be different)
-* @return $titleImdbId (the new redirected imdbId) or false (no redirect)<br>
+* @note it sometimes happens that imdb redirects an existing id to a new id.
+* @note if user uses search class this check isn't necessary as the returned results already contain a possible new imdbid
+* @return string|false (the new redirected imdbId) or false (no redirect)<br>
 Extra info about this:
 
 > IMDb data is constantly being updated, both with the addition of new data and enhancement of the quality of existing data. While there is only ever one unique IMDb identifier, there are, on occasion, instances where there might be duplicate entries for the same entity. This could happen, for instance, if multiple users have contributed data for the same entity (e.g. the same person) under different identifiers (e.g. different name ids). In this case IMDb maintains both identifiers in the data set, effectively duplicating the data. This allows you to continue using any matching you have between IMDb identifiers and other identifiers. To identify when this is the case a remappedTo field is included in the bulk data sets and the title.meta.canonicalId and name.meta.canonicalId field is included in the API. From these fields, you get the new preferred identifier for that entity.
