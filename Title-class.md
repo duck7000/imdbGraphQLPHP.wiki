@@ -693,7 +693,7 @@ List of all methods, with descriptions and what data they return
 ### checkRedirect()
 * This method is a helper that Checks if imdbid is redirected to another id or not.
 * @note it sometimes happens that imdb redirects an existing id to a new id.
-* @note if user uses search class this check isn't necessary as the returned results already contain a possible new imdbid
+* @note if user uses search class this check isn't necessary, returned results will have possible new imdbid
 * @return string|false (the new redirected imdbId) or false (no redirect)<br>
 Extra info about this:
 
