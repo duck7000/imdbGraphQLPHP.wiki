@@ -584,8 +584,11 @@ List of all methods, with descriptions and what data they return
 >             [imageUrl]      string|null
 
 ### mainaward()
-* This method gets prestigious Award Summary. Those are the listed on the title page, it includes only prestigious ones.
-* Returns array ([award]: string , [nomination]: int , [wins]: int)
+* This method gets prestigious Award Summary
+* @return array
+>     [award]          string|null
+>     [nominations]    int|null
+>     [wins]           int|null
 
 ### award()
 * This method gets all awards from a title
