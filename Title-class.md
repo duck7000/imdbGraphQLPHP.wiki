@@ -661,14 +661,13 @@ List of all methods, with descriptions and what data they return
 ### watchOption()
 * watch options by category for this title
 * @Note: (DEC 2024) Only Amazon providers are returned, no others!
-* logo thumbnail is PNG, fixed 250x250 pixels
-* @return categorized array()
-
-> * [rent/buy] => Array()
-> *     [0] => Array
-> *         [providerId] =>     (string) amzn1.imdb.w2w.provider.prime_video
-> *         [providerName] =>   (string) Prime Video
-> *         [logoUrl] =>        (string) (PNG!) https://m.media/*/6e._V1_QL100_UX250_.png
+* @note logo thumbnail is PNG, fixed 250x250 pixels
+* @return array
+>      [rent-buy] array
+>          [0] array
+>              [providerId]      string|null amzn1.imdb.w2w.provider.prime_video
+>              [providerName]    string|null Prime Video
+>              [logoUrl]         string|null
 
 ### productionStatus()
 * This method Get current production status of a title<br>
