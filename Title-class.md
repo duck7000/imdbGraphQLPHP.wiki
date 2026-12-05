@@ -656,7 +656,7 @@ List of all methods, with descriptions and what data they return
 
 ### isAdult()
 * This method gets adult status of this title
-* Returns bool
+* @return bool
 
 ### watchOption()
 * watch options by category for this title
