@@ -2,21 +2,21 @@ List of all methods, with descriptions and what data they return
 
 ### name()
 * This method gets person name.
-* Returns string
+* @return string
 
 ### photo()
 * This method gets person image:
 * @parameter $thumb boolean true: thumbnail (Default: 140x207), false: large (max 1000 pixels)
 * @note thumbnail width and height are in config, keep ratio in mind when changing
-* Returns string
+* @return string
 
 ### birthname()
 * This method gets person birth name
-* Returns string
+* @return string
 
 ### nickname()
 * This method gets person nickname
-* Returns array
+* @return array
 
 ### akaName()
 * This method gets person alternative names like this person https://www.imdb.com/name/nm0000314/
