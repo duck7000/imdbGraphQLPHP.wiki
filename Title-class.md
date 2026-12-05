@@ -646,8 +646,13 @@ List of all methods, with descriptions and what data they return
 >             [0] string|null
 
 ### featuredReview()
-* This method gets 5 featured reviews of a title. (only 5 available)
-* Returns:  array of array(authorNickName|string, authorRating|int, summaryText|string, reviewText|string, submissionDate|iso date string)
+* This method gets featured reviews of a title. (only 5 available)
+* @return array
+>      [0] array
+>          [authorNickName]    string|null
+>          [authorRating]      string|null
+>          [summaryText]       string|null
+>          [reviewText]        string|null
 
 ### isAdult()
 * This method gets adult status of this title
