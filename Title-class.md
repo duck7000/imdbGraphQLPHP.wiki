@@ -558,30 +558,30 @@ List of all methods, with descriptions and what data they return
 
 ### video()
 * This method gets all videos from videos page of this title
-* Thumbnail width and height are set in config, default: 250x140px
-* Include mature content or not is set in config, default: true (include mature content)
-* To include only trailers is set in config, 'all' (all videos), 'trailer' (trailers only) default: trailer
-* Returns categorized array of videos
-*     [Trailer] => Array
-*          [0] => Array()
-*              [id] =>          (string) (videoId) 4030506521
-*              [name] =>        (string) (Name of the video) A Clockwork Orange
-*              [runtime] =>     (int) (in seconds!) 130
-*              [description] => (string) description text
-*              [titleName] =>   (string) (name of the title) A Clockwork Orange
-*              [titleYear] =>   (int) 1971
-*              [playbackUrl] => (string) https://www.imdb.com/video/vi4030506521/ (this is playable in browser)
-*              [fullPlaybackUrls] => Array()
-*                  [0] => array()
-*                      [url] =>        string
-*                      [mimeType] =>   string MP4
-*                      [definition] => string DEF_SD
-*              [fullPreviewUrls] => Array[]
-*                  [0] => array()
-*                      [url] =>        string
-*                      [mimeType] =>   string MP4
-*                      [definition] => string DEF_SD
-*              [imageUrl] =>           string 
+* @note thumbnail width and height are set in config, default: 250x140px
+* @note include mature content or not is set in config, default: true (include mature content)
+* @note include only trailers is set in config, 'all' (all videos), 'trailer' (trailers only) default: trailer
+* @return array
+>     [Trailer] array
+>         [0] array
+>             [id]            string|null 4030506521
+>             [name]          string|null A Clockwork Orange
+>             [runtime]       int|null 130 (seconds)
+>             [description]   string|null
+>             [titleName]     string|null A Clockwork Orange
+>             [titleYear]     int|null 1971
+>             [playbackUrl]   string|null (this is playable in browser)
+>             [fullPlaybackUrls] array
+>                 [0] array
+>                     [url]           string|null
+>                     [mimeType]      string|null MP4
+>                     [definition]    string|null DEF_SD
+>             [fullPreviewUrls] array
+>                 [0] array
+>                     [url]           string|null
+>                     [mimeType]      string|null M3U8
+>                     [definition]    string|null DEF_AUTO
+>             [imageUrl]      string|null
 
 ### mainaward()
 * This method gets prestigious Award Summary. Those are the listed on the title page, it includes only prestigious ones.
