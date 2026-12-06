@@ -165,11 +165,11 @@ List of all methods, with descriptions and what data they return
 
 ### pubportrayal()
 * This method gets all portrayal publications of this person as listed on publicity page
-* Returns array of array(
-* title: string,
-* id: string,
-* year: int
-* )
+* @return array
+>      [0] array
+>          [title] string|null
+>          [id]    string|null
+>          [year]  int|null
 
 ### pubarticle()
 * This method gets the Publicity Articles of this name as listed on publicity page
