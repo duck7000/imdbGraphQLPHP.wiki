@@ -50,7 +50,8 @@ List of all methods, with descriptions and what data they return
 
 ### profession()
 * This method gets person professions
-* Returns array() of professions
+* @return array
+>      [0] string
 
 ### rank()
 * This method gets the current popularity rank, changedirection and difference with the previous rank of a person.
