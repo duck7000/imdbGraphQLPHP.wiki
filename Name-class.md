@@ -144,15 +144,6 @@ List of all methods, with descriptions and what data they return
 
 ### pubprints()
 * This method gets all printed publications of this person as listed on publicity page
-* Returns array of array(
-* title: string,
-* author: string,
-* publisher: string,
-* isbn: int
-* )
-
-### pubmovies()
-* This method gets all film biography of this person as listed on publicity page
 * @return array
 >      [0] array
 >          [title]         string|null
@@ -160,6 +151,17 @@ List of all methods, with descriptions and what data they return
 >              [0] string|null
 >          [publisher]     string|null
 >          [isbn]          string|null
+
+### pubmovies()
+* This method gets all film biography of this person as listed on publicity page
+* @return array
+>      [0] array
+>          [title]             string|null
+>          [id]                string|null
+>          [year]              int|null
+>          [seriesTitle]       string|null
+>          [seriesSeason]      string|null unknown
+>          [seriesEpisode]     string|null unknown
 
 ### pubportrayal()
 * This method gets all portrayal publications of this person as listed on publicity page
