@@ -34,14 +34,14 @@ List of all methods, with descriptions and what data they return
 
 ### died()
 * This method gets person death date, death location, death cause and death status
-* Returns array(
-* day: int,
-* month: string (month name),
-* mon: int (month number),
-* year: int
-* place: string (birth location),
-* cause: string,
-* status: string (ALIVE,DEAD or PRESUMED_DEAD)
+* @return array
+>      [day]       int|null
+>      [month]     string|null month name e.g. April
+>      [mon]       int|null month number e.g. 4
+>      [year]      int|null
+>      [place]     string|null
+>      [cause]     string|null
+>      [status]    string|null
 
 ### age()
 * This method gets person age
