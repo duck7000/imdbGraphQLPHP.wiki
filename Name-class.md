@@ -54,8 +54,11 @@ List of all methods, with descriptions and what data they return
 >      [0] string
 
 ### rank()
-* This method gets the current popularity rank, changedirection and difference with the previous rank of a person.
-* Returns:  array(currentRank: int, changeDirection: string, difference: int (null if no data))
+* This method gets the current popularity rank, change direction and difference
+* @return array
+>      [currentRank]       int|null 4033
+>      [changeDirection]   string|null DOWN
+>      [difference]        int|null 897
 
 ### height()
 * This method gets person height in metric and imperial
