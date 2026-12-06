@@ -173,43 +173,63 @@ List of all methods, with descriptions and what data they return
 
 ### pubarticle()
 * This method gets the Publicity Articles of this name as listed on publicity page
-* Returns array of array<br>
->       [publication] =>    (string)<br>
->       [regionId] =>       (string)<br>
->       [title] =>          (string)<br>
->       [date] => Array('day', 'month', 'year') (int)<br>
->       [reference] =>      (string)<br>
->       [authors] => Array[] (string)<br>
+* @return array
+>      [0] array
+>          [publication]   string|null
+>          [regionId]      string|null
+>          [title]         string|null
+>          [date] array
+>              [day]    int|null
+>              [month]  int|null
+>              [year]   int|null
+>          [reference]     string|null
+>          [authors] array
+>              [0] string|null
 
 ### pubinterview()
 * This method gets the Publicity Interviews of this name as listed on publicity page
-* Returns array of array<br>
->       [publication] =>    (string)<br>
->       [regionId] =>       (string)<br>
->       [title] =>          (string)<br>
->       [date] => Array('day', 'month', 'year') (int)<br>
->       [reference] =>      (string)<br>
->       [authors] => Array[] (string)<br>
+* @return array
+>      [0] array
+>          [publication]   string|null
+>          [regionId]      string|null
+>          [title]         string|null
+>          [date] array
+>              [day]    int|null
+>              [month]  int|null
+>              [year]   int|null
+>          [reference]     string|null
+>          [authors] array
+>              [0] string|null
 
 ### pubmagazine()
 * This method gets the Publicity Magazines of this name as listed on publicity page
-* Returns array of array<br>
->       [publication] =>    (string)<br>
->       [regionId] =>       (string)<br>
->       [title] =>          (string)<br>
->       [date] => Array('day', 'month', 'year') (int)<br>
->       [reference] =>      (string)<br>
->       [authors] => Array[] (string)<br>
+* @return array
+>      [0] array
+>          [publication]   string|null
+>          [regionId]      string|null
+>          [title]         string|null
+>          [date] array
+>              [day]    int|null
+>              [month]  int|null
+>              [year]   int|null
+>          [reference]     string|null
+>          [authors] array
+>              [0] string|null
 
 ### pubpictorial()
 * This method gets the Publicity Pictorials of this name as listed on publicity page
-* Returns array of array<br>
->       [publication] =>    (string)<br>
->       [regionId] =>       (string)<br>
->       [title] =>          (string)<br>
->       [date] => Array('day', 'month', 'year') (int)<br>
->       [reference] =>      (string)<br>
->       [authors] => Array[] (string)<br>
+* @return array
+>      [0] array
+>          [publication]   string|null
+>          [regionId]      string|null
+>          [title]         string|null
+>          [date] array
+>              [day]    int|null
+>              [month]  int|null
+>              [year]   int|null
+>          [reference]     string|null
+>          [authors] array
+>              [0] string|null
 
 ### otherWorks()
 * This method gets all other works of this person as listed on the otherworks page
