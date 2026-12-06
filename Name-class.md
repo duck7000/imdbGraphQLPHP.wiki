@@ -153,14 +153,13 @@ List of all methods, with descriptions and what data they return
 
 ### pubmovies()
 * This method gets all film biography of this person as listed on publicity page
-* Returns array of array(
-* title: string,
-* id: string,
-* year: int,
-* seriesTitle: string,
-* seriesSeason: string,
-* seriesEpisodes: string
-* )
+* @return array
+>      [0] array
+>          [title]         string|null
+>          [author]        array
+>              [0] string|null
+>          [publisher]     string|null
+>          [isbn]          string|null
 
 ### pubportrayal()
 * This method gets all portrayal publications of this person as listed on publicity page
