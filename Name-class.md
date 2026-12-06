@@ -45,7 +45,8 @@ List of all methods, with descriptions and what data they return
 
 ### age()
 * This method gets person age
-* Returns int (if no data is available 0 is returned)
+* @note if no data is available 0 is returned
+* @return int
 
 ### profession()
 * This method gets person professions
