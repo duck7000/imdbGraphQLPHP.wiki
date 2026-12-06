@@ -62,11 +62,15 @@ List of all methods, with descriptions and what data they return
 
 ### height()
 * This method gets person height in metric and imperial
-* Returns array()
-> *     [imperial] => Array()
-> *         [feet] =>   (int|float) e.g. 6
-> *         [inches] => (int|float) e.g. 2.50004023
-> *     [metric] => (int|float) (in centimeters) e.g. 189.23
+* @NOTE output for metric and inches is now rounded!
+* @note feet (int) e.g. 6
+* @note inches (float) is rounded to one decimal e.g. 2.5
+* @note metric (int in cm) is rounded to nearrest int e.g. 189
+* @return array
+>      [imperial] array
+>          [feet]   int   6
+>          [inches] float 2.5
+>      [metric] int 189
 
 ### spouse()
 * This method gets all spouses from person bio page
