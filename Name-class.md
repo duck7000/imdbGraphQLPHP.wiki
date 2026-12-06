@@ -132,14 +132,15 @@ List of all methods, with descriptions and what data they return
 
 ### salary()
 * This method gets all salaries from person bio page
-* Returns array of array(
-* imdb: string,
-* name: string,
-* year: int,
-* amount: int,
-* currency: string,
-* comment: array() each index is a string comment
-* )
+* @return array
+>      [0] array
+>          [imdb]      string|null
+>          [name]      string|null
+>          [year]      int|null
+>          [amount]    int|null
+>          [currency]  string|null
+>          [comment]   array
+>              [0] string
 
 ### pubprints()
 * This method gets all printed publications of this person as listed on publicity page
