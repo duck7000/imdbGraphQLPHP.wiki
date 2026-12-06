@@ -110,7 +110,10 @@ List of all methods, with descriptions and what data they return
 
 ### bio()
 * This method gets all biography stories from person bio page
-* Returns array of array (desc: string , author: string)
+* @return array
+>      [0] array
+>          [desc]      string|null
+>          [author]    string|null
 
 ### trivia()
 * This method gets all trivia from person bio page
