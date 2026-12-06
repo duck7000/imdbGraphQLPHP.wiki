@@ -86,15 +86,27 @@ List of all methods, with descriptions and what data they return
 
 ### children()
 * This method gets all children from person bio page
-* Returns array of array (imdb: string , name: string, relType: string)
+* @return array
+>     [0] array
+>         [imdb]      string|null
+>         [name]      string|null
+>         [relType]   string|null
 
 ### parents()
 * This method gets all parents from person bio page
-* Returns array of array (imdb: string , name: string, relType: string)
+* @return array
+>     [0] array
+>         [imdb]      string|null
+>         [name]      string|null
+>         [relType]   string|null
 
 ### relatives()
 * This method gets all other relatives from person bio page
-* Returns array of array (imdb: string , name: string, relType: string)
+* @return array
+>     [0] array
+>         [imdb]      string|null
+>         [name]      string|null
+>         [relType]   string|null
 
 ### bio()
 * This method gets all biography stories from person bio page
