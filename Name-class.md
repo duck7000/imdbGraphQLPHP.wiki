@@ -117,15 +117,18 @@ List of all methods, with descriptions and what data they return
 
 ### trivia()
 * This method gets all trivia from person bio page
-* Returns array of strings trivia
+* @return array
+>     [0] string
 
 ### quotes()
 * This method gets all quotes from person bio page
-* Returns array of strings quotes
+* @return array
+>     [0] string
 
 ### trademark()
 * This method gets all trademarks from person bio page
-* Returns array of strings trademarks
+* @return array
+>     [0] string
 
 ### salary()
 * This method gets all salaries from person bio page
