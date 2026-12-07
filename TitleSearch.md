@@ -32,7 +32,7 @@ Example:<br>
 >              @param string $startDate: if provided search start at this date until present date
 >              @param string $endDate: if provided search start at this date and earlier
 >              If both $startDate and $endDate are provided search will be within this date span
->              If no $startDate or $endDate is provided search within all dates is used<br>
+>              If no $startDate or $endDate is provided search within all dates is used
 * @param bool $exactMatch: true: only return results if exactly match searchTerm, default: false
 
 ### Results
