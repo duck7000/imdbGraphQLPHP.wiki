@@ -296,15 +296,16 @@ List of all methods, with descriptions and what data they return
 
 ### creditKnownFor()
 * This method gets all prestigious title credits for this person
-* Returns array of array(
-* title: string,
-* titleId: string,
-* titleYear: int|null,
-* titleEndYear: int|null,
-* titleCharacters: array(string)
-* )
-* [titleFullImageUrl] => untouched max width 1000 pixels (Fixed)
-* [titleThumbImageUrl] => 140x207 (Fixed)
+* @return array
+>      [0] array
+>          [title]                 string|null
+>          [titleId]               string|null
+>          [titleYear]             int|null
+>          [titleEndYear]          int|null
+>          [titleCharacters] array
+>              [0] string|null
+>          [titleFullImageUrl]     string|null
+>          [titleThumbImageUrl]    string|null
 
 ### credit()
 * This method gets all credits for this person
