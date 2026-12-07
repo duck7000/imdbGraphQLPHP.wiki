@@ -29,10 +29,10 @@ Example:<br>
 >       TV_EPISODE
 >       VIDEO_GAME
 * ReleaseDate: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01'<br>
->              @param string $startDate: if provided search start at this date until present date
->              @param string $endDate: if provided search start at this date and earlier
->              If both $startDate and $endDate are provided search will be within this date span
->              If no $startDate or $endDate is provided search within all dates is used
+>     @param string $startDate: if provided search start at this date until present date
+>     @param string $endDate: if provided search start at this date and earlier
+>     If both $startDate and $endDate are provided search will be within this date span
+>     If no $startDate or $endDate is provided search within all dates is used
 * @param bool $exactMatch: true: only return results if exactly match searchTerm, default: false
 
 ### Results
