@@ -127,15 +127,17 @@ SortBy values:<br>
 ### Results
 
 @return array
->     [0] array
->         [imdbid]          string|null
->         [originalTitle]   string|null
->         [title]           string|null
->         [year]            string|null (year or year span)
->         [movietype]       string|null
->         [runtime]         int|null (In seconds!)
->         [rating]          float|null
->         [voteCount]       int|null
->         [metacritic]      int|null
->         [plot]            string|null
->         [imgUrl]          string|null
+>     [totalFoundResults] int
+>     [titles] array
+>         [0] array
+>             [imdbid]          string|null
+>             [originalTitle]   string|null
+>             [title]           string|null
+>             [year]            string|null (year or year span)
+>             [movietype]       string|null
+>             [runtime]         int|null (In seconds!)
+>             [rating]          float|null
+>             [voteCount]       int|null
+>             [metacritic]      int|null
+>             [plot]            string|null
+>             [imgUrl]          string|null
