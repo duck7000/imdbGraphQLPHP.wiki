@@ -326,28 +326,18 @@ List of all methods, with descriptions and what data they return
 
 ### video()
 * This method gets all videos from videos page of this title
-* Thumbnail is fixed, 500x281 pixels
-* Returns categorized array of videos
-*     [Trailer] => Array
-*          [0] => Array()
-*              [id] =>          (string) (videoId) 4030506521
-*              [name] =>        (string) (Name of the video) A Clockwork Orange
-*              [runtime] =>     (int) (in seconds!) 130
-*              [description] => (string) description text
-*              [titleName] =>   (string) (name of the title) A Clockwork Orange
-*              [titleYear] =>   (int) 1971
-*              [playbackUrl] => (string) https://www.imdb.com/video/vi4030506521/
-*              [imageUrl] =>    (string) https://m.media-amazon.com/images/M/MVTg@._V1_QL75_UX500_CR0,47,500,281_.jpg
-*      [Clip] => Array()
-*          [0] => Array()
-*              [id] =>          (string) (videoId)815316505
-*              [name] =>        (string) (name of the video) 'The Platform' & Future Films From the IMDb Top 250
-*              [runtime] =>     (int) (in seconds!) 244
-*              [description] => (string) description text
-*              [titleName] =>   (string) (name of the title) 'The Platform' & Future Films From the IMDb Top 250
-*              [titleYear] =>   (int) 2020
-*              [playbackUrl] => (string) https://www.imdb.com/video/vi815316505/
-*              [imageUrl] =>    (string) https://m.media-amazon.com/images/M/MV5BMW8@._V1_QL75_UX500_CR0,0,500,281_.jpg
+* @note thumbnail is fixed, 500x281 pixels
+* @return array
+>     [clip] array
+>         [0] array
+>             [id]            string|null
+>             [name]          string|null
+>             [runtime]       int|null (in seconds)
+>             [description]   string|null
+>             [titleName]     string|null
+>             [titleYear]     int|null
+>             [playbackUrl]   string|null
+>             [imageUrl]      string|null
 
 ### news()
 * Get news items about this name, max 100 items!
