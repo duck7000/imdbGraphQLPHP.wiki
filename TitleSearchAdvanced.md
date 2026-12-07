@@ -106,19 +106,19 @@ SortBy values:<br>
 >            tvShort, videoGame, video, musicVideo, podcastSeries, podcastEpisode
 
 * @param string $creditId: search on specific person (actor or producer etc) single person id only, it works by using creditId's:<br>
->            Example Peter Fonda has creditId 0001228 so use '0001228' as creditId (without "nm")
+>     Example Peter Fonda has creditId 0001228 so use '0001228' as creditId (without "nm")
 
 * ReleaseDate: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01' (year-month-day)<br>
->            @param string $startDate: if provided search start at this date until present date (1950 - present date)
->            @param string $endDate: if provided search start at this date and earlier (1955 - older)
->            If both $startDate and $endDate are provided search will be limited within this date period
->            If no $startDate or $endDate is provided search within all dates is used
+>     @param string $startDate: if provided search start at this date until present date (1950 - present date)
+>     @param string $endDate: if provided search start at this date and earlier (1955 - older)
+>     @note If both $startDate and $endDate are provided search will be limited within this date period
+>     @note If no $startDate or $endDate is provided search within all dates is used
 
 * @param string $countryId: iso 3166 country code like "US" or "US,DE" (separate by comma)
->            Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes
+>     Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes
 
 * @param string $languageId: iso 639 Language code like "en" or "en,de" (separate by comma)
->              Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes
+>     Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes
 
 * @param string $keywords: like "sex" or "sex,drugs" (separate by comma)
 
