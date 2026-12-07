@@ -233,12 +233,18 @@ List of all methods, with descriptions and what data they return
 
 ### otherWorks()
 * This method gets all other works of this person as listed on the otherworks page
-* Returns array of array(
-* category: string,
-* fromDate: array(day: int, month: int, year:int),
-* toDate: array(day: int, month: int, year:int),
-* text: string
-* )
+* @return array
+>      [0] array
+>          [category]  string|null
+>          [fromDate]  array
+>              [day]   int|null
+>              [month] int|null
+>              [year]  int|null
+>          [toDate] array
+>              [day]   int|null
+>              [month] int|null
+>              [year]  int|null
+>          [text]  string|null
 
 ### extSites()
 * This method gets external websites with info of this name, excluding external reviews.
