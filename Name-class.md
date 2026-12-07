@@ -309,17 +309,20 @@ List of all methods, with descriptions and what data they return
 
 ### credit()
 * This method gets all credits for this person
-* Returns array[categoryId] of array(
-* titleId: string,
-* titleName: string,
-* titleType: string,
-* year: int|null,
-* endYear: int|null,
-* characters: array(string),
-* jobs: array(string)
-* )
-* [titleFullImageUrl] => untouched max width 1000 pixels (Fixed)
-* [titleThumbImageUrl] => 140x207 (Fixed)
+* @return array
+>      [archiveFootage] array
+>          [0] array
+>              [titleId]               string|null
+>              [titleName]             string|null
+>              [titleType]             string|null
+>              [year]                  int|null
+>              [endYear]               int|null
+>              [characters] array
+>                  [0] string|null
+>              [jobs] array
+>                  [0]  string|null
+>              [titleFullImageUrl]     string|null
+>              [titleThumbImageUrl]    string|null
 
 ### video()
 * This method gets all videos from videos page of this title
