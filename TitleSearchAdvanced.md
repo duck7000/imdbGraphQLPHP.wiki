@@ -7,12 +7,23 @@ Calling advancedSearch without any parameters returns empty array, no point to s
 ### Calling the class
 
 `$imdb = new \Imdb\TitleSearchAdvanced();`<br>
-`$results = $imdb->advancedSearch();`
+>     $results = $imdb->advancedSearch(
+>         $searchTerm = '',
+>         $genres = '',
+>         $types = '',
+>         $creditId = '',
+>         $startDate = '',
+>         $endDate = '',
+>         $countryId = '',
+>         $languageId = '',
+>         $keywords = '',
+>         $companyId = ''
+>     );
 
 ### Config Options
 There are 5 options in config:<br>
-titleSearchAdvancedAmount: 250 (limits the search results, default: 250<br>
-SortBy: default: "POPULARITY"<br>
+* titleSearchAdvancedAmount: 250 (limits the search results, default: 250<br>
+* SortBy: default: "POPULARITY"<br>
 SortBy values:<br>
 >       BOX_OFFICE_GROSS_DOMESTIC
 >            Gross revenue pulled in via box-office in Domestic market for entire lifetime of title.
@@ -71,64 +82,60 @@ SortBy values:<br>
 >            The recognized year of the title. Typically, the release year, but guidelines are here:
 >            https://help.imdb.com/article/contribution/titles/title-formatting/G56U5ERK7YY47CQB
 >            ASC: Earlier (older) titles will be first.<br>
-SortOrder: "ASC" (default: "ASC")<br>
->       ASC
->            Ascending order e.g. 1,2,3
->      
->       DESC
->            Descending order e.g. 3,2,1
-titleSearchAdvancedThumbnailWidth: Default: 140, can be set to just about anything but keep ratio in mind
-
-titleSearchAdvancedThumbnailHeight: Default: 207, can be set to just about anything but keep ratio in mind
+* SortOrder: "ASC" (default: "ASC")<br>
+>       ASC (Ascending order e.g. 1,2,3)   
+>       DESC (Descending order e.g. 3,2,1)
+* titleSearchAdvancedThumbnailWidth: Default: 140, can be set to just about anything but keep ratio in mind
+* titleSearchAdvancedThumbnailHeight: Default: 207, can be set to just about anything but keep ratio in mind
 
 ### Search parameters
 
-* searchTerm: search on specific title text like "the matrix" or "pirates"<br>
+* @param string $searchTerm: search on specific title text like "the matrix" or "pirates"<br>
               This searches only on titleText, not a general text search.<br>
               Matches titles on original and regional name and affected by localization.
 
-* genres: search on specific genres (can be more then one, separate by ,) (Horror,Action etc) It works by using genreId's:<br>
+* @param string $genres: search on specific genres (can be more then one, separate by ,) (Horror,Action etc) It works by using genreId's:<br>
 >            Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
 >            Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
 >            History, Horror, Music, Musical, Mystery, News, Reality-TV,
 >            Romance, Sci-Fi, Short, Sport, Talk-Show, Thriller, War, Western
 
 
-* types: search on specific titleTypes (can be more then one, separate by ,) (movie,tvSeries etc) It works by using titleTypeId's:<br>
+* @param string $types: search on specific titleTypes (can be more then one, separate by ,) (movie,tvSeries etc) It works by using titleTypeId's:<br>
 >            movie, tvSeries, short, tvEpisode, tvMiniSeries, tvMovie, tvSpecial,
 >            tvShort, videoGame, video, musicVideo, podcastSeries, podcastEpisode
 
-* creditId: search on specific person (actor or producer etc) single person id only, it works by using creditId's:<br>
+* @param string $creditId: search on specific person (actor or producer etc) single person id only, it works by using creditId's:<br>
 >            Example Peter Fonda has creditId 0001228 so use '0001228' as creditId (without "nm")
 
 * ReleaseDate: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01' (year-month-day)<br>
->            $startDate: if provided search start at this date until present date (1950 - present date)
->            $endDate: if provided search start at this date and earlier (1955 - older)
+>            @param string $startDate: if provided search start at this date until present date (1950 - present date)
+>            @param string $endDate: if provided search start at this date and earlier (1955 - older)
 >            If both $startDate and $endDate are provided search will be limited within this date period
 >            If no $startDate or $endDate is provided search within all dates is used
 
-* countryId: iso 3166 country code like "US" or "US,DE" (separate by comma)
+* @param string $countryId: iso 3166 country code like "US" or "US,DE" (separate by comma)
 >            Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes
 
-* languageId: iso 639 Language code like "en" or "en,de" (separate by comma)
+* @param string $languageId: iso 639 Language code like "en" or "en,de" (separate by comma)
 >              Codes can be found here: https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes
 
-* keywords: like "sex" or "sex,drugs" (separate by comma)
+* @param string $keywords: like "sex" or "sex,drugs" (separate by comma)
 
-* companyId: like "0185428" (single companyid is supported, without "co")
+* @param string $companyId: like "0185428" (single companyid is supported, without "co")
 
 ### Results
 
-@return Title[] array of Titles<br>
-     array[]
->           ['imdbid']          string      imdbid from the found title
->           ['originalTitle']   string      originalTitle from the found title
->           ['title']           string      title from the found title
->           ['year']            string      year or year span from the found title
->           ['movietype']       string      titleType from the found title
->           [runtime] =>        string      In seconds!
->           [rating] =>         float
->           [voteCount] =>      int
->           [metacritic] =>     int
->           [plot] =>           string
->           [imgUrl] =>         string      ImageUrl for thumbnail
+@return array
+>     [0] array
+>         [imdbid]          string|null
+>         [originalTitle]   string|null
+>         [title]           string|null
+>         [year]            string|null (year or year span)
+>         [movietype]       string|null
+>         [runtime]         int|null (In seconds!)
+>         [rating]          float|null
+>         [voteCount]       int|null
+>         [metacritic]      int|null
+>         [plot]            string|null
+>         [imgUrl]          string|null
