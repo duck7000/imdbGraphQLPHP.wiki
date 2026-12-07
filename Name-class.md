@@ -256,14 +256,21 @@ List of all methods, with descriptions and what data they return
 >              [language]  array
 >                  [0] string|null
 
-### mainphoto()
-* This method gets (default 6) photo’s from photo page of this name
-* @note thumbnail height is set in config (default: 100px)
-* @parameter $amount controls how many photos are returned (max 9999)
-* @param $thumb boolean
-*      true: height is always the same (set in config), width is variable!
-*      false: untouched max width 1000 pixels
-* Returns array of strings image urls
+### mainphoto($amount = 6)
+* @note THIS METHOD IS CHANGED
+* This method gets (default 6) photo’s from photo page of this person
+* @note thumbUrl quality level 75, height set in config, variable width (default: 100px)
+* @note largeUrl quality level 100, max width 1000 pixels
+* @note fullUrl untouched as is url, Warning this can be a very large image!
+* @parameter int $amount controls how many photos are returned (max 9999)
+* @return array
+>      [0] array
+>          [id]                string rm3498209025
+>          [origImgWidth]      int 1100
+>          [origImgHeight]     int 733
+>          [thumbUrl]          string (e.g. @._V1_QL75_UX151_.jpg)
+>          [largeUrl]          string (e.g. @._V1_QL100_UX1000_.jpg)
+>          [fullUrl]           string (e.g. @._.jpg)
 
 ### award()
 * This method gets all awards for a person
