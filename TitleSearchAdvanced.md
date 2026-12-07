@@ -95,23 +95,23 @@ SortBy values:<br>
               Matches titles on original and regional name and affected by localization.
 
 * @param string $genres: search on specific genres (can be more then one, separate by ,) (Horror,Action etc) It works by using genreId's:<br>
->            Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
->            Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
->            History, Horror, Music, Musical, Mystery, News, Reality-TV,
->            Romance, Sci-Fi, Short, Sport, Talk-Show, Thriller, War, Western
+>     Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
+>     Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
+>     History, Horror, Music, Musical, Mystery, News, Reality-TV,
+>     Romance, Sci-Fi, Short, Sport, Talk-Show, Thriller, War, Western
 
 
 * @param string $types: search on specific titleTypes (can be more then one, separate by ,) (movie,tvSeries etc) It works by using titleTypeId's:<br>
->            movie, tvSeries, short, tvEpisode, tvMiniSeries, tvMovie, tvSpecial,
->            tvShort, videoGame, video, musicVideo, podcastSeries, podcastEpisode
+>     movie, tvSeries, short, tvEpisode, tvMiniSeries, tvMovie, tvSpecial,
+>     tvShort, videoGame, video, musicVideo, podcastSeries, podcastEpisode
 
 * @param string $creditId: search on specific person (actor or producer etc) single person id only, it works by using creditId's:<br>
 >     Example Peter Fonda has creditId 0001228 so use '0001228' as creditId (without "nm")
 
-* ReleaseDate: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01' (year-month-day)<br>
->     @param string $startDate: if provided search start at this date until present date (1950 - present date)
->     @param string $endDate: if provided search start at this date and earlier (1955 - older)
->     @note If both $startDate and $endDate are provided search will be limited within this date period
+* ReleaseDate: Search on specific start and/or end date. Dates must be in iso form like this: '1950-01-01'<br>
+>     @param string $startDate: if provided search start at this date until present date
+>     @param string $endDate: if provided search start at this date and earlier
+>     @note If both $startDate and $endDate are provided search will be within this date span
 >     @note If no $startDate or $endDate is provided search within all dates is used
 
 * @param string $countryId: iso 3166 country code like "US" or "US,DE" (separate by comma)
