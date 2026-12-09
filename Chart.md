@@ -64,36 +64,35 @@ Thumbnail width and height are now set in config, one setting for all methods!
 
 ### mostPopularTitle()
 * This will get most popular Titles
-* Adult content is included
-* @parameter $genreId (optional, omit for all genres) This filters the results on a genreId like "Horror"
->      GenreIDs: Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
+* @note Adult content is included
+* @parameter string|null $genreId (optional, omit for all genres) filter results on a genreId
+>      possible GenreIDs:
+>      Action, Adult, Adventure, Animation, Biography, Comedy, Crime,
 >      Documentary, Drama, Family, Fantasy, Film-Noir, Game-Show,
 >      History, Horror, Music, Musical, Mystery, News, Reality-TV,
 >      Romance, Sci-Fi, Short, Sport, Talk-Show, Thriller, War, Western
->      Those genreIds can also be used to create interests like this page:
->      https://www.imdb.com/interest/in0000001/
-* @parameter $listType<br>
-This defines which type of list is return like movie or tv shows<br>
-Default is set to "MOST_POPULAR_MOVIES"<br>
-Possible values for $listType:<br>
+* @parameter string $listType defines which type of list is returned
+* @note $listType default: "MOST_POPULAR_MOVIES"
+>     possible values for $listType:
 >     LOWEST_RATED_MOVIES (Lowest Rated IMDb Bottom List)
 >     MOST_POPULAR_MOVIES (Most Popular IMDb Movies List)
 >     MOST_POPULAR_TV_SHOWS (Most Popular IMDb TV List)
 >     TOP_RATED_MOVIES (Top Rated IMDb Movies List)
 >     TOP_RATED_ENGLISH_MOVIES (Top Rated English IMDb Movies List)
 >     TOP_RATED_TV_SHOWS (Top Rated IMDb TV List)
-
-@ return Array[] of array<br>
->           [title] =>              (string) The Substance
->           [imdbid] =>             (string) 17526714
->           [year] =>               (int) 2024
->           [runtimeSeconds] =>     (int) 8460
->           [runtimeText] =>        (string) 2h 21m
->           [rank] =>               (int) 1
->           [genre] =>              (array) every index an genre
->           [rating] =>             (float) 7.5
->           [votes] =>              (int) 124556
->           [imgUrl] =>             (string) (140x207 set in config)
+* @return array
+>      [0] array
+>          [title]              string|null
+>          [imdbid]             string|null
+>          [year]               int|null
+>          [runtimeSeconds]     int|null
+>          [runtimeText]        string|null
+>          [rank]               int|null
+>          [genre] array
+>              [0] string
+>          [rating]             float|null
+>          [votes]              int|null
+>          [imgUrl]             string|null (140x207 set in config)
 
 ### topBoxOffice()
 * Get topBoxWeekend list as seen on https://www.imdb.com/chart/boxoffice/
