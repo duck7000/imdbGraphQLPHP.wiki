@@ -33,51 +33,41 @@ It returns a array of titles found within the given date span with a (possible?)
 *                  [1] =>      (string) Chris Evans
 *              [imgUrl] => (string) thumbnail 140x207 set in config
 
-### comingSoonStreaming()
+### comingSoonStreaming($listProviderId)
 * Get upcoming releases from big streaming providers for current month.
-* See https://www.imdb.com/list/ls549391228/ (Netflix)
-* @parameter $listProviderId This is the streaming provider list id like "549391228" (without ls)
-* Possible providerIds:
-*      549391228 (Netflix)
-*      549615961 (HBO MAX)
-*      549641648 (Prime Video)
-*      549359815 (Disney+)
-*      549124072 (Hulu)
-*      549641648 (Amazon Prime)
-*      549617029 (Paramount+)
-*      544306775 (TV and Streaming Calendar for current month for all providers)
+* @see https://www.imdb.com/list/ls549391228/ (Netflix)
+* @parameter string $listProviderId This is the streaming provider list id like (without ls)
+>     Possible providerIds:
+>         549391228 (Netflix)
+>         549615961 (HBO MAX)
+>         549641648 (Prime Video)
+>         549359815 (Disney+)
+>         549124072 (Hulu)
+>         549641648 (Amazon Prime)
+>         549617029 (Paramount+)
+>         544306775 (TV and Streaming Calendar for current month for all providers)
 * @config options
-*      $streamSortBy, $streamSortOrder, $calendarThumbnailWidth, $calendarThumbnailHeight
-@return array()<br>
-*    [listId] =>                 (string) 549391228 (without ls)
-*    [listName] =>               (string) What's New on Netflix in November 2024
-*    [listCreateDate] =>         (string)2024-10-23T21:14:59Z
-*    [listLastModifiedDate ] =>  (string)2024-10-23T21:42:30Z
-*    [items] => Array()
-*      [0] => Array()
-*          [id] =>             (string) 33130884 (without tt)
-*          [title] =>          (string) Barbie Mysteries: The Great Horse Chase
-*          [type] =>           (string) TV Series
-*          [year] =>           (int) 2024
-*          [description] =>    (string) Season 1 Available November 1
-*          [runtime] =>        (int) 1320 (Seconds!)
-*          [rating] =>         (float) 6.7
-*          [votes] =>          (int) 36
-*          [metacritic] =>     (int) 75
-*          [plot] =>           (string)
-*          [thumbUrl] =>       (string) thumbnail 140x207 set in config
-*          [credits] => Array() categorized by index like Stars and Director max 3 elements
-*              [Director] => Array()
-*                  [0] => Array()
-*                      [nameId] => (string) 4638466 (without nm)
-*                      [name] =>   (string) Joanna Pardos
-*              [Stars] => Array()
-*                  [0] => Array()
-*                      [nameId] => (string) 0046033 (without nm)
-*                      [name] =>   (string) Diedrich Bader
-*                  [1] => Array()
-*                      [nameId] => (string) 1312566 (without nm)
-*                      [name] =>   (string) Kari Wahlgren
-*                  [2] => Array()
-*                      [nameId] => (string) 1293885 (without nm)
-*                      [name] =>   (string) Bobby Moynihan
+>     $streamSortBy, $streamSortOrder, $calendarThumbnailWidth, $calendarThumbnailHeight
+* @return array
+>      [listId]                  string|null
+>      [listName]                string|null
+>      [listCreateDate]          string|null
+>      [listLastModifiedDate ]   string|null
+>      [items] array
+>          [0] array
+>              [id]              string|null
+>              [title]           string|null
+>              [type]            string|null
+>              [year]            int|null
+>              [description]     string|null
+>              [runtime]         int|null (in seconds)
+>              [rating]          float|null
+>              [votes]           int|null
+>              [metacritic]      int|null
+>              [plot]            string|null
+>              [thumbUrl]        string|null
+>              [credits] array
+>                  [Stars] array
+>                      [0] array
+>                          [nameId]  string|null
+>                          [name]    string|null
