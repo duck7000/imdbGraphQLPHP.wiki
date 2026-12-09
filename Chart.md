@@ -9,25 +9,24 @@ Thumbnail width and height are now set in config, one setting for all methods!
 `$imdb = new \Imdb\Chart();`<br>
 `$results = $imdb->top250Title();`
 
-### top250Title()
-* @parameter $listType<br>
-This defines which type of list is return like movie or tv shows<br>
-Default is set to movies<br>
-Possible values for $listType:<br>
+### top250Title($listType)
+* @parameter string $listType type of list is returned, Default: TOP_250<br>
+* @note Possible values for $listType:<br>
 >     * BOTTOM_100          (Overall IMDb Bottom 100 Feature List)
 >     * TOP_250             (Overall IMDb Top 250 Feature List) (Default)
 >     * TOP_250_TV          (Overall IMDb Top 250 TV List)
-
-@ return Array[] of array<br>
->       [title] =>          (string) Breaking Bad
->       [imdbid] =>         (string) 0903747
->       [year] =>           (int)    2008
->       [rank] =>           (int)    1
->       [rating] =>         (float)  9.5
->       [votes] =>          (int)    2178109
->       [runtimeSeconds] => (int)    2700
->       [runtimeText] =>    (string) 45m
->       [imgUrl] =>         (string) (default 140x207, set in config)
+>     * TOP_250_ENGLISH     (Top 250 English Feature List)
+@ return array
+>     [0] array
+>         [title]             string|null
+>         [imdbid]            string|null
+>         [year]              int|null
+>         [rank]              int|null
+>         [rating] =          float|null
+>         [votes]             int|null
+>         [runtimeSeconds]    int|null
+>         [runtimeText]       string|null
+>         [imgUrl]            string|null (default 140x207, set in config)
 
 ### top250Name()
 * This will get top250 Names list, it is similar as Most popular Names (IMDb calls this celebs)<br>
