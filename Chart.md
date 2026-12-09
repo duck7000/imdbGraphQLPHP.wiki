@@ -62,7 +62,7 @@ Thumbnail width and height are now set in config, one setting for all methods!
 >              [year]     int|null
 >          [imgUrl]       string|null (140x207 set in config)
 
-### mostPopularTitle()
+### mostPopularTitle($listType = "MOST_POPULAR_MOVIES", $genreId = null)
 * This will get most popular Titles
 * @note Adult content is included
 * @parameter string|null $genreId (optional, omit for all genres) filter results on a genreId
