@@ -29,26 +29,21 @@ Thumbnail width and height are now set in config, one setting for all methods!
 >         [imgUrl]            string|null (default 140x207, set in config)
 
 ### top250Name()
-* This will get top250 Names list, it is similar as Most popular Names (IMDb calls this celebs)<br>
-* IMDb does not have this list on their website
-
-@ return Array[] of array<br>
-*      [0] => Array
-*              [name] =>       (string) jenifer lopez
-*              [imdbid] =>     (string) 0903747
-*              [rank] =>       (int)1
-*              [credits] =>    (array)
-*                  [0] => Actress
-*                  [1] => Producer
-*                  [2] => Director
-*                  [3] => Writer
-*                  [4] => Self
-*                  [5] => Thanks
-*              [knownFor] =>   (array)
-*                  [id] => 2258337
-*                  [title] => Eega
-*                  [year] => 2012
-*              [imgUrl] =>     (string) (140x207 set in config)
+* This will get top250 Names list
+* @note list is based on INDIA_STAR_METER
+* @note IMDb does not have this list on their website
+* @return array
+>      [0] array
+>          [name]         string|null
+>          [imdbid]       string|null
+>          [rank]         int|null
+>          [credits]      array
+>              [0] string
+>          [knownFor]     array
+>              [id]       string|null
+>              [title]    string|null
+>              [year]     int|null
+>          [imgUrl]       string|null (140x207 set in config)
 
 ### mostPopularName()
 * This will get most popular names list, as seen on https://www.imdb.com/chart/starmeter/<br>
