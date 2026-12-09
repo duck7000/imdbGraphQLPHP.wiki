@@ -96,21 +96,20 @@ Thumbnail width and height are now set in config, one setting for all methods!
 
 ### topBoxOffice()
 * Get topBoxWeekend list as seen on https://www.imdb.com/chart/boxoffice/
-* max 10 results! more is not possible
+* @note max 10 results are returned, more is not possible
 * Thumbnail is set in config for the whole class, default 140x207
-
-@ return Array[] of array<br>
-*      [weekendStartDate] => 2024-11-29
-*      [weekendEndDate] => 2024-12-01
-*      [titles] => Array
-*          [0] => Array()
-*              [title] =>                  (string)
-*              [id] =>                     (string) 13622970
-*              [rating] =>                 (float) 7.1
-*              [votes] =>                  (int) 17669
-*              [LifetimeGrossAmount] =>    (int) 221000000
-*              [LifetimeGrossCurrency] =>  (string) USD
-*              [weekendGrossAmount] =>     (int) 135500000
-*              [weekendGrossCurrency] =>   (string) USD
-*              [weeksReleased] =>          (int)
-*              [imgUrl] =>                 (string)
+* @return array
+>      [weekendStartDate] string
+>      [weekendEndDate] string
+>      [titles] array
+>          [0] array
+>              [title]                  string|null
+>              [id]                     string|null
+>              [rating]                 float|null
+>              [votes]                  int|null
+>              [LifetimeGrossAmount]    int|null
+>              [LifetimeGrossCurrency]  string|null
+>              [weekendGrossAmount]     int|null
+>              [weekendGrossCurrency]   string|null
+>              [weeksReleased]          int|null
+>              [imgUrl]                 string|null
