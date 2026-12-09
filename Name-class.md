@@ -74,15 +74,15 @@ List of all methods, with descriptions and what data they return
 
 ### spouse()
 * This method gets all spouses from person bio page
-* Returns array of array(
-* imdb: string,
-* name: string,
-* from: array(day: int , month: string month name , mon: int , year: int),
-* to: array(day: int , month: string month name , mon: int , year: int),
-* dateText: string, (this is fromeDate and toDate as plaintext as displayed at imdb)
-* comment: array(),
-* children: int,
-* current: (boolean) (this indicates if a spouse is the current one or not)
+* @return array
+>      [0] array
+>          [imdb]      string|null
+>          [name]      string|null
+>          [dateText]  string|null e.g. June 19, 2011 - August 16, 2019
+>          [comment] array
+>              [0] string|null
+>          [children]  int
+>          [current]   bool e.g. current spouse or not
 
 ### children()
 * This method gets all children from person bio page
