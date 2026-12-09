@@ -1,37 +1,26 @@
-This describes the working of Calendar class with description of the used method comingSoon() and what data it returns
+This describes the working of Calendar class with description of each method and what data they return
 
 Calendar class get information of upcoming releases like IMDb displays on their calendar page: https://www.imdb.com/calendar/
-It returns a array of titles found within the given date span with a (possible?) limit of 100 titles.<br>
 
 ### comingSoon()
-* @parameter $region<br>This defines which country/region releases are returned like DE, NL, US, etc.<br>Default is set to US
-
-* @parameter $type<br>This defines which type is returned MOVIE, TV or TV_EPISODE (Only one type possible)<br>Default is set to MOVIE
-
-* @parameter $startDateOverride<br>This defines the startDate override like +3 or -5 etc.<br>Start is current date (for example 2023-10-05)<br>Day can be +5 (example will become 2023-10-10)<br>Or -3 (example will become 2023-10-02).<br>EndDate is fixed set to one year ahead of the startDate Including startDateOverride.<br>Default is set to 0
-
-* @parameter $endDateOverride<br>
-  This defines the endDate override, any number of days is supported up to 365<br>
-  Default is set to 0 (+1year)
-
-* @parameter $filter<br>This defines if disablePopularityFilter is set or not<br>Set to true shows all releases<br>Set to false only returns popular releases so the results within the given date span are far less in that case.<br>Default is set to true
-
-* Thumbnail width and height can be set in config, keep ratio in mind (default: 140x207 pixels)
-
-* There seems to be a limit of 100 titles in the documentation but getting more titles seems to be possible. Maybe this limit has to do whether $filter is set or not?
-
-* @return array categorized by release date ASC
-*      [11-15-2024] => (array)
-*          [0] => Array
-*              [title] =>  (string) Red One
-*              [imdbid] => (string) 14948432
-*              [genres] => (array)
-*                  [0] =>      (string) Action
-*                  [1] =>      (string) Adventure
-*              [cast] => Array
-*                  [0] =>      (string) Dwayne Johnson
-*                  [1] =>      (string) Chris Evans
-*              [imgUrl] => (string) thumbnail 140x207 set in config
+* @parameter string $region which country/region releases are returned like DE, NL, US, Default: US
+* @parameter string $type set if returned MOVIE, TV or TV_EPISODE (Only one type possible) Default: MOVIE
+* @note EndDate Default is set to 0 (+1year)
+* @parameter int $startDateOverride defines the startDate override like +3 or -5, Default: 0
+* @parameter int $endDateOverride defines the endDate override, numbers 0-365 is supported
+* @parameter string $disablePopularityFilter "true": show only popular results, "false": shows all results
+* @config thumbnail width and height can be set in config, keep ratio in mind (default: 140x207 pixels)
+* @note there seems to be a limit of 100 titles but getting more titles seems to be possible
+* @return array categorized by release date, ASC
+>      [11-15-2024] array
+>          [0] array
+>              [title]     string|null
+>              [imdbid]    string|null
+>              [genres]    array
+>                  [0] string
+>              [cast]      array
+>                  [0] string
+>              [imgUrl]    string|null
 
 ### comingSoonStreaming($listProviderId)
 * Get upcoming releases from big streaming providers for current month.
