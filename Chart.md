@@ -74,12 +74,12 @@ Thumbnail width and height are now set in config, one setting for all methods!
 * @parameter string $listType defines which type of list is returned
 * @note $listType default: "MOST_POPULAR_MOVIES"
 >     possible values for $listType:
->     LOWEST_RATED_MOVIES (Lowest Rated IMDb Bottom List)
->     MOST_POPULAR_MOVIES (Most Popular IMDb Movies List)
->     MOST_POPULAR_TV_SHOWS (Most Popular IMDb TV List)
->     TOP_RATED_MOVIES (Top Rated IMDb Movies List)
+>     LOWEST_RATED_MOVIES      (Lowest Rated IMDb Bottom List)
+>     MOST_POPULAR_MOVIES      (Most Popular IMDb Movies List)
+>     MOST_POPULAR_TV_SHOWS    (Most Popular IMDb TV List)
+>     TOP_RATED_MOVIES         (Top Rated IMDb Movies List)
 >     TOP_RATED_ENGLISH_MOVIES (Top Rated English IMDb Movies List)
->     TOP_RATED_TV_SHOWS (Top Rated IMDb TV List)
+>     TOP_RATED_TV_SHOWS       (Top Rated IMDb TV List)
 * @return array
 >      [0] array
 >          [title]              string|null
