@@ -10,17 +10,14 @@ You can use this class to search for names on imdb GraphQL API<br>
 * $nameSearchAmount: 10 (this limits the search results, default: 10)
 
 ### Search parameters
-
-* $searchTerm: input search string including double quotes<br>
+* @param string $searchTerm: input search string including double quotes
 
 ### Results
-
-@return [] array of Names<br>
-     array[]
->         [0] => Array()
->             [id] => 0001228
->             [name] => Peter Fonda
->             [knownFor] => Array()
->                 [title] => Easy Rider
->                 [titleYear] => 1969
->             [primaryProfession] => Actor
+* @return array
+>      [0] array
+>          [id]                    string|null
+>          [name]                  string|null
+>          [knownFor] array
+>              [title]     string|null
+>              [titleYear] int|null
+>          [primaryProfession]     string|null
