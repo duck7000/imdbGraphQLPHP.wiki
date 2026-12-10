@@ -9,17 +9,15 @@ Or the results can be used as input for Company class to get company info<br>
 `$results = $imdb->search("warner brothers");`
 
 ### Config Option:
-
 * $companySearchAmount: 30 (this limits the search results, default: 30)
 
 ### Search parameter
-* $company: input search string including double quotes<br>
+* @param string $company: input search string including double quotes<br>
 
 ### Results
 
-@return Title[] array of Titles<br>
-     array[]
->           ['id']         string      imdbid of the found company
->           ['name']       string      Name of the found company
->           ['country']    string      Country of the found company
->           ['type']       string      Company type like Distributor
+* @return array
+>           [id]         string|null      imdbid of the found company
+>           [name]       string|null      Name of the found company
+>           [country]    string|null      Country of the found company
+>           [type]       string|null      Company type like Distributor
