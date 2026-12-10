@@ -16,7 +16,7 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 
 ### Results
 
-@return array()<br>
+* @return array
 >           [id]                                        string      IMDb list id
 >           [name]                                      string      list name
 >           [createdDate]                               string      list created date
@@ -40,7 +40,7 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 
 ### Results
 
-@return array[]<br>
+* @return array
 >       array[0]
 >           [id]                                        string      IMDb list id
 >           [name]                                      string      list name
