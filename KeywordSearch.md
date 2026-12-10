@@ -9,22 +9,21 @@ https://www.imdb.com/find/?s=kw&q=nihilism
 `$results = $imdb->searchKeyword("nihilism");`
 
 ### Config Option:
-* $keywordSearchAmount: 30 (this limits the search results, default: 30)<br>
+* $keywordSearchAmount: 30 (this limits the search results, default: 30)
 * Range: 1-9999
 
 ### Search parameters
 
-* $keywords: input keywords string including double quotes e.g ("nihilism" or "sex drugs")<br>
-* use specific keywords, words like sex or drugs will not be very useful, as those are to common<br>
+* @param string $keywords: input keywords string including double quotes e.g ("nihilism" or "sex drugs")
+* @note use specific keywords, words like sex or drugs will not be very useful, as those are to common
+* @note Results array indexes can be used as keyword input in TitleSearchAdvanced class
 
-### Results<br>
-Results array indexes can be used as keyword input in TitleSearchAdvanced class to get all titles with that specific keyword
+### Results
 
-@return<br>
-Array<br>
-*     [nihilism]
-*         [keywordId] => 0022341 (without kw)
-*         [totalTitles] => 517
-*     [reference to nihilism]
-*         [keywordId] => 0467796
-*         [totalTitles] => 1
+* @return array
+>     [nihilism] array
+>         [keywordId]     string|null
+>         [totalTitles]   int|null
+>     [referenceToNihilism] array
+>         [keywordId]     string|null
+>         [totalTitles]   int|null
