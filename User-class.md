@@ -41,20 +41,27 @@ You can use those classes to get predefined lists and User defined lists on IMDb
 ### Results
 
 * @return array
->       array[0]
->           [id]                                        string      IMDb list id
->           [name]                                      string      list name
->           [createdDate]                               string      list created date
->           [lastModifiedDate]                          string      list last modified date
->           [listTypeId]                                string      like PEOPLE or TITLES
->           [authorId]                                  string      author id (ur152552172)
->           [authorNickname]                            string      author nickname
->           [items]                                     array
->               [names]                                 array       for people: names, for titles: title
->                   [0]                                 array
->                       [id]                            string      nameId: nm1200566, titleId: tt45007835
->                       [name/title]                    string      person name/title name
->                       [createdDate]                   string      item added date
->                       [lastModifiedDate]              string      item last modified date
->                       [titleType]                     string      title type (OMITTED for names)
->                       [thumb]                         string      image url
+>      [0] array
+>          [id]                    string|null
+>          [name]                  string|null
+>          [createdDate]           string|null
+>          [lastModifiedDate]      string|null
+>          [listTypeId]            string|null
+>          [authorId]              string|null
+>          [authorNickName]        string|null
+>          [items] array
+>              [names] array
+>                  [0] array
+>                      [id]                string|null
+>                      [name]              string|null
+>                      [createdDate]       string|null
+>                      [lastModifiedDate]  string|null
+>                      [thumb]             string|null
+>              [titles] array
+>                  [0] array
+>                      [id]                string|null
+>                      [title]             string|null
+>                      [createdDate]       string|null
+>                      [lastModifiedDate]  string|null
+>                      [titleType]         string|null
+>                      [thumb]             string|null
