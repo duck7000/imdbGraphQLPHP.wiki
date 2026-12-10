@@ -9,7 +9,7 @@ News class get the latest news about movie, tv etc like IMDb displays on their n
 `$results = $imdb->newsList();`
 
 ### newsList($listType)
-* @note max 250 items are returned, this covers about a year
+* @note max 250 items are returned, more is not possible
 * @parameter string $listType default: MOVIE
 >     Possible values for $listType
 >       CELEBRITY
