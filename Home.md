@@ -28,10 +28,10 @@ Don't mix those countries and languages as they are matching pairs<br>
 
 At the moment it does not always work as some data is not translated or not available in the chosen language<br>
 So far it only seems to affects this methods:
->     title()
->     photo() (Image is different and has localized text)
->     plotoutline()
->     recommendation()  (titles only)
+>     titleYearMovietype()  (title and originalTitle only)
+>     photo()               (Image is different and has localized text)
+>     plotoutline()         (text is translated)
+>     recommendation()      (titles only)
 
 ### Enable localization
 All configuration options are in /src/config.php:<br>
