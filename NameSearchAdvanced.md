@@ -23,7 +23,7 @@ Calling advancedNameSearch without any parameters returns empty array, no point 
 * nameSortBy: default: "POPULARITY"
 >     BIRTH_DATE  (Sort names based on their birth date)
 >     DEATH_DATE  (Sort names based on their death date)
->     NAME Sort   (Names alphabetically)
+>     NAME        (Sort names alphabetically)
 >     POPULARITY  (Sort Names based on their starMeterCurrentWeekRank)
 * SortOrder: "ASC" (default: "ASC")
 >     ASC   (Ascending order e.g. 1,2,3)    
