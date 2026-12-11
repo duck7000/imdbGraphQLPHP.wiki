@@ -53,25 +53,19 @@ nameSearchAdvancedThumbnailHeight: Default: 207, can be set to just about anythi
 * birthPlace: string birthplace like "Amsterdam"
 
 ### Results
-
-return array() of array()<br>
-
-*    array()
-*        [totalFoundResults] => (int) 2 Total search query result,not the total returned results!
-                                        Returned results will be limited by config nameSearchAdvancedAmount
-*        [names] => Array()
-*            [0] => Array()
-*                [imdbid] => (string) 0001228 (without nm)
-*                [name] =>   (string) Peter Fonda
-*                [bio] =>    (string) Name bio text
-*                [professions] => Array()
-*                    [0] => (string) Actor
-*                    [1] => (string) Director
-*                    [2] => (string) Writer
-*                [knownFor] => Array()
-*                    [0] => Array()
-*                        [titleId] =>    (string) 0064276 (without tt)
-*                        [title] =>      (string) Easy Rider
-*                        [year] =>       (int) 1969
-*                        [endYear] =>    (int) (will be null if not available)
-*                [imgUrl] => (string) ImageUrl for thumbnail
+* @return array
+>      [totalFoundResults] int|null
+>      [names] array
+>          [0] array
+>              [imdbid] string|null
+>              [name]   string|null
+>              [bio]    string|null
+>              [professions] array
+>                  [0] string
+>              [knownFor] array
+>                  [0] array
+>                      [titleId]    string|null
+>                      [title]      string|null
+>                      [year]       int|null
+>                      [endYear]    int|null
+>              [imgUrl] string|null
