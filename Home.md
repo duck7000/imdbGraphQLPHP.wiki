@@ -5,28 +5,28 @@ First of all a big thanks to @paxter for his help to make this possible!<br>
 Localization is available for TitleSearch, TitleSearchAdvanced, Title and Person class but is disabled by default.<br>
 
 ### Localization is available in this languages:
-* fr-CA (French Canada)
-* fr-FR (French France)
-* de-DE (German Germany)
-* hi-IN (Hindi Indonesia)
-* it-IT (Italian Italy)
-* pt-BR (Portuguese Brazil)
-* es-ES (Spanish Spain)
-* es-MX (Spanish Mexico)
+>     fr-CA (French Canada)
+>     fr-FR (French France)
+>     de-DE (German Germany)
+>     hi-IN (Hindi Indonesia)
+>     it-IT (Italian Italy)
+>     pt-BR (Portuguese Brazil)
+>     es-ES (Spanish Spain)
+>     es-MX (Spanish Mexico)
 
 ### And for this countries:
-* CA (Canada)
-* FR (France)
-* DE (Germany)
-* IN (Indonesia)
-* IT (Italy)
-* BR (Brazil)
-* ES (Spain)
-* MX (Mexico)
+>     CA (Canada)
+>     FR (France)
+>     DE (Germany)
+>     IN (Indonesia)
+>     IT (Italy)
+>     BR (Brazil)
+>     ES (Spain)
+>     MX (Mexico)
 
-Don't mix those countries and languages as they belong together.<br>
+Don't mix those countries and languages as they are matching pairs<br>
 
-At the moment it does not always work as some data is not translated or not available in the chosen language, but that might change if IMDb adds it.<br>
+At the moment it does not always work as some data is not translated or not available in the chosen language<br>
 So far it only seems to affects this methods:
 *  title()
 *  photo() (Image is different and has localized text)
